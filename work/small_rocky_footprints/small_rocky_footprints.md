@@ -37,7 +37,7 @@ On the first pass after the storm, the ground 20–50 m around the reflector (th
 
 At 71 random points within 4.1 km of the reflector, the effect of rain is small on average. On tracks 142 and 77, a pair is wet when 20 mm or more of modeled rain falls in the 72 h before the later pass. A point's VV shifts by 0.15–0.26 dB more, on average, in wet pairs than in dry pairs.
 
-The hill's soil does in fact wet. Three samples following 3 mm of gauged rain give an average volumetric water content (water's share of soil volume) of 0.134 m³/m³, versus 0.011 m³/m³ two days before.
+The hill's soil does in fact retain some moisture. Three samples following 3 mm of gauged rain give an average volumetric water content (water's share of soil volume) of 0.134 m³/m³, versus 0.011 m³/m³ two days before.
 
 ![Shifts (each pass minus its track's median) in the ring (the ground 20–50 m around the reflector), 402 passes, January 2024 to 19 November 2026: VV, VH and the cross-pol ratio (VH minus VV). The bands and median line summarize the passes in a 75-day window. Dots are passes outside the light band. Track 77 (darkest) is nearest head-on. Gold marks the study window (25 September to 23 November 2026), gray the same days in earlier years. The blue triangle marks the 2 February 2026 storm.](figures/ring-shift.png){#fig-ring-shift fig-alt="Three stacked panels over 2024 to 2026, for VV, VH and the cross-pol ratio. In each, a gray band with a darker middle and a thin median line stays within about minus 2 and plus 2 dB, and maroon dots in three shades lie outside it. The largest dot in each panel is labeled with its value. A small blue triangle at the top of each panel marks the 2 February 2026 storm."}
 
