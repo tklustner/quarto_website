@@ -18,6 +18,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 
 - 2026-11-16 (typeface session). Search the old name everywhere before you swap it.
 - 2026-11-30 (publication session). After a handoff, check the old copy for edits.
+- 2026-11-30 (site layout session). Stage build output only after a clean exit.
 
 ## A. House conventions
 
@@ -71,3 +72,6 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 22. **The old copy stays open after publication, and edits land in it.** On 2026-11-30, minutes after small_rocky_footprints went live, the owner changed a sentence in the project draft, which the editor still had open; the pointer line at its top did not stop the edit, and the live page kept the old words. A `git status` at the next commit showed the changed draft. Until the session ends, check both copies before each report, and carry a draft edit to the site copy on the owner's word. It stops holding where the draft is deleted or made read-only. See `PUBLISHING.md`, "After publication".
 
 23. **A running preview can write an old page back into `docs/`.** On 2026-11-30 a `quarto preview`, started between two renders, rewrote `docs/charts/index.html` and `docs/search.json` after the push, with the entries just removed. The pushed commit was correct, but a later `git add docs` would have put the old page back. The cause inside Quarto is not known. Stop the preview before a render that you will commit, or check the staged page (`git show :docs/<page>`) before the commit.
+
+24. **A render that fails leaves `docs/` partly deleted.** On 2026-11-30 a `quarto render` stopped at page 19 of 20, because the fetch of the citation style (`csl: https://www.zotero.org/styles/nature`) was reset by the host. `git add docs` then staged 13 deletions, among them two published pages and `search.json`. An earlier failure the same day left the same kind of deletions while a preview ran; its cause was not recorded. This holds while the build writes into the committed folder and a page needs the network. Stage `docs/` only after a render that exits 0. After a failure, unstage, render once more, and check `git status` for deletions.
+
