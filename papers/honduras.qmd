@@ -1,7 +1,7 @@
 ---
 title: "Land use, coercion & resistance in Bajo Aguán"
 author: "Tim Klustner"
-date: 2026-06-10
+date: 2026-07-10
 bibliography: honduras.bib
 csl: https://www.zotero.org/styles/nature
 ---
