@@ -26,6 +26,13 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - **Titles.** Sentence case, with a capital after the colon: "The war-risk screen: Gleaning signal from noise in maritime conflict shipping" (owner, 2026-10-16). A title can appear in five places: the page front matter, `papers/index.qmd` or `work/index.qmd`, the "From:" credits in `charts/index.qmd`, the landing feature in `index.qmd`, and a Services proof list (`services/*.qmd`; tin_rival_weighing, 2026-10-28).
 - **Citations.** Superscript numbers (nature style), placed after the punctuation. In the legacy papers (afg, honduras, mich_guer, nshan, skivu) a cite may sit on the word it supports (`killed[@key] José`). Keep it there, so each source still covers the same claim.
 - **Terms.** "war-risk screen" in lower case (`116e0e6`). "Authentic", not "genuine", for signal validity (`voice_choices.md`, 2026-10-08). Foreign words and phrases found in a standard English dictionary (de jure, de facto) and Spanish terms are set in roman, not italic (owner, 2026-10-20).
+- **Radar terms** (owner, 2026-11-30). SAR is a kind of sensor, and a result from one mission at one resolution does not hold for all of them.
+  - Name Sentinel-1 in a sentence that states a result, a number, a date, a coverage or an open-access claim.
+  - Say SAR in a sentence about how such a sensor works, or in advice that holds for any of them.
+  - A plain question to a general reader may say radar, with Sentinel-1 named nearby.
+  - A writeup introduces "Sentinel-1 synthetic aperture radar (SAR)" at first mention. After that, a short label of a channel, product or measured quantity stays (SAR VV, SAR channel, SAR reading, SAR shift).
+  - Do not write "SAR radar".
+  - The title "SAR blindness" stays as a short name.
 - **Voice.**
   - `work/` pages use the methods-and-results register, first-person plural (register table in `CLAUDE.md`, "options for"). Exception: tin_rival_weighing keeps the analytic narrative of DC-Q35 after its move to `work/` (owner, 2026-10-28); the register follows the paper.
   - About is first person and varies its wording from the landing headline on purpose.
