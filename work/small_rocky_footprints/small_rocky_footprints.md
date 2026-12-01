@@ -21,7 +21,7 @@ Readers can drive four kinds of outcomes using these results:
 - **Building maps.** Average two radar tracks instead of requiring both to agree. At equal false alarms, averaging detects 38% of one-track 2 dB changes, not 15%.
 - **Testing maps.** Score these places separately, since our test misses most losses there. Where contrast is more than 1 dB over the limit, 88% of losses are detected.
 
-![The site (circled) just east of Taganga on Colombia's Caribbean coast, 19 September 2026 (Sentinel-2 true color, 10 m). The Caribbean Sea fills the west. Clouds and their shadows cover part of the northeast. The inset globe marks the location.](figures/site-optical.png){#fig-site fig-alt="Circular satellite crop of Taganga bay, Colombia, with the town on its east shore and the circled site on the hill to the east. A scale bar marks 1 km and a globe inset marks northern Colombia."}
+![The site (circled) just east of Taganga on Colombia's Caribbean coast, 19 September 2026 (Sentinel-2 true color, 10 m).](figures/site-optical.png){#fig-site fig-alt="Circular satellite crop of Taganga bay, Colombia, with the town on its east shore and the circled site on the hill to the east. A scale bar marks 1 km and a globe inset marks northern Colombia."}
 
 ## The hill: noise, and changes that clear it
 
@@ -116,15 +116,15 @@ Requiring two tracks to agree misses most changes that appear on only one. With 
 
 ### A1. Data and methods {#a1}
 
-| Set                                                           | Count | Make-up                                                                                                                                                                                        |
-| ------------------------------------------------------------- | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Points for injected changes                                   | 50    | 25 on a forested slope 94–413 m from the reflector; 25 on a scrub hillside 3.6–3.8 km away. At least 16 have no building within 30 m, and at least 2 include a building that changed           |
-| Points the soil moisture mask of Raml et al. drops[@raml2026] | 70    | of 71, including all 50 used for injected changes. Their correlation cut, run on our 10 m series                                                                                               |
-| Points for the rain effect                                    | 71    | 37 on built-up ground, 34 on other cover (ESA WorldCover 2021)                                                                                                                                 |
-| Structures drawn at random and labeled                        | 18    | 12 in the two areas with houses, 6 at the port of Santa Marta                                                                                                                                  |
-| With a dated change                                           | 10    | 7 with no visible change; 1 that keeps changing                                                                                                                                                |
-| Dated and testable                                            | 9     | enough passes on both sides of the date gap                                                                                                                                                    |
-| Labeled buildings (loss)                                      | 11    | 8 with a dated change, 3 with none visible                                                                                                                                                     |
+| Set                                                           | Count | Make-up                                                                                                                                                                              |
+| ------------------------------------------------------------- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Points for injected changes                                   | 50    | 25 on a forested slope 94–413 m from the reflector; 25 on a scrub hillside 3.6–3.8 km away. At least 16 have no building within 30 m, and at least 2 include a building that changed |
+| Points the soil moisture mask of Raml et al. drops[@raml2026] | 70    | of 71, including all 50 used for injected changes. Their correlation cut, run on our 10 m series                                                                                     |
+| Points for the rain effect                                    | 71    | 37 on built-up ground, 34 on other cover (ESA WorldCover 2021)                                                                                                                       |
+| Structures drawn at random and labeled                        | 18    | 12 in the two areas with houses, 6 at the port of Santa Marta                                                                                                                        |
+| With a dated change                                           | 10    | 7 with no visible change; 1 that keeps changing                                                                                                                                      |
+| Dated and testable                                            | 9     | enough passes on both sides of the date gap                                                                                                                                          |
+| Labeled buildings (loss)                                      | 11    | 8 with a dated change, 3 with none visible                                                                                                                                           |
 
 : A1a. Data sets. Soil is sampled only at the reflector plot, so how closely the ground at the points matches it is untested. {tbl-colwidths="[26,8,66]"}
 

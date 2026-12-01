@@ -6,7 +6,7 @@ title: "Methods"
 
 **[Sentinel-1 change detection limits for small structures](small_rocky_footprints/small_rocky_footprints.html)** <br>
 **November 2026** <br>
-Measures how much a small structure must shift its pixel before Sentinel-1 detects it: half of injected changes are detected at 1.7 dB. Where a structure's contrast with its surroundings is under its pixel's limit, only 14% of injected losses are detected.
+Measures how much a small structure must shift its pixel before Sentinel-1 detects it. Half of injected changes are detected at 1.7 dB. Detecting change depends on the noise surrounding the structure.
 
 **[Weighing rival explanations: Recounting Rwanda's 2025 tin excess](tin_rival_weighing/tin_rival_weighing.html)** <br>
 **October 2026** <br>
