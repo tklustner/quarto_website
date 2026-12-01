@@ -122,7 +122,7 @@ The cluster, in fact, was a vegetation trend north of the camp, unrelated to the
 
 Building footprint size predicted the outcome across all seven sites (@tbl-footprint, @fig-footprint). Alsen and Kobbei (wide-footprint, compound-cluster) presented authentic or borderline-authentic. No single-building footprint was positively detected, regardless of country, actor, or construction type.  
 
-![Measured SAR shift against footprint size, all seven sites. The single-structure sites sit inside the reference-period noise floor. Kobbei's compound cluster and the Alsen earthwork clear it. Fill indicates the outcome. Outline style indicates structure type, dotted through solid as the footprint grows. Footprint extent is approximate and the single-structure sites are spread on the x-axis for legibility. Shift is the largest absolute dB change across track and band at the tested coordinate.](figures/footprint-vs-shift.png){#fig-footprint}
+![Measured SAR shift against footprint size, all seven sites. The single-structure sites sit inside the reference-period noise floor. Kobbei's compound cluster and the Alsen earthwork clear it. Fill indicates the outcome. Outline style indicates structure type, dotted through solid as the footprint grows. Footprint extent is approximate and the single-structure sites are spread on the x-axis for legibility. Shift is the largest absolute dB change across track and band at the tested coordinate.](/charts/assets/sar_blindness_footprint_vs_shift.png){#fig-footprint}
 
 ### Detection floor
 

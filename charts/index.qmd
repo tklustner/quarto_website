@@ -30,6 +30,11 @@ title: "Data Visualizations"
 
 ## Maps
 
+**How much ground does one radar pixel blend around a 1.2 m corner reflector? Taganga, Colombia**<br>
+*SRTM hillshade, true scale except the reflector symbol · From: [Sentinel-1 change detection limits for small structures](../work/small_rocky_footprints/small_rocky_footprints.html)*
+
+![](/charts/assets/small_rocky_footprints_dem_site.png)
+
 **Where do mineral extraction sites overlap with conflict? South Kivu (2013–2024)**<br>
 *Aggregated event density + extraction sites · From: [Conflict, deforestation & mining in South Kivu](../papers/skivu.html)*
 
@@ -52,6 +57,31 @@ title: "Data Visualizations"
 
 ## Charts
 
+**Does a 1.2 m corner reflector show up in free satellite radar? Taganga, Colombia (August–November 2026)**<br>
+*Sentinel-1 VV contrast with surrounding ground, two aimed tracks and one control · From: [Sentinel-1 change detection limits for small structures](../work/small_rocky_footprints/small_rocky_footprints.html)*
+
+![](/charts/assets/small_rocky_footprints_reflector_contrast.png)
+
+**How large is the gap between declared tin ore exports and importers' records? Rwanda (June 2022–December 2025)**<br>
+*Mirror-trade comparison under successive corrections · From: [Weighing rival explanations: Recounting Rwanda's 2025 tin excess](../work/tin_rival_weighing/tin_rival_weighing.html)*
+
+![](/charts/assets/tin_rival_weighing_waterfall.png)
+
+**Does footprint size predict where radar misses a change? Sudan and Myanmar (2024–2026)**<br>
+*Measured SAR shift against footprint extent, seven sites · From: [SAR blindness: Wet soil, small footprints](../work/sar_blindness/sar_blindness.html)*
+
+![](/charts/assets/sar_blindness_footprint_vs_shift.png)
+
+**Does land degradation concentrate near refugee camps, or near the road? Cameroon-CAR border corridor**<br>
+*Distance-decay analysis, N10 highway vs. Gado/Lolo camps · From: [Displacement & land pressure in Cameroon-CAR borderlands](../papers/cam_car_border/cam_car_border.html)*
+
+![](/charts/assets/cam_car_border_distance_decay.png)
+
+**Do rainfall reversals predict land-conversion reversals? N10 corridor and Lolo camp (2018–2025)**<br>
+*Process-tracing timing diagnostic · From: [Displacement & land pressure in Cameroon-CAR borderlands](../papers/cam_car_border/cam_car_border.html)*
+
+![](/charts/assets/cam_car_border_reversal_diagnostic.png)
+
 **How did conflict tactics shift after the 2021 coup? North Shan (2018–2025)**<br>
 *Disaggregated event type over time · From: [Conflict, opium & territorial control in North Shan](../papers/nshan.html)*
 
@@ -67,24 +97,24 @@ title: "Data Visualizations"
 
 ![](/charts/assets/mich_guer_directional_network.png)
 
-**Does land degradation concentrate near refugee camps, or near the road? Cameroon-CAR border corridor**<br>
-*Distance-decay analysis, N10 highway vs. Gado/Lolo camps · From: [Displacement & land pressure in Cameroon-CAR borderlands](../papers/cam_car_border/cam_car_border.html)*
-
-![](/charts/assets/cam_car_border_distance_decay.png)
-
-**Do rainfall reversals predict land-conversion reversals? N10 corridor and Lolo camp (2018–2025)**<br>
-*Process-tracing timing diagnostic · From: [Displacement & land pressure in Cameroon-CAR borderlands](../papers/cam_car_border/cam_car_border.html)*
-
-![](/charts/assets/cam_car_border_reversal_diagnostic.png)
-
 ## Models
 
-**How well do Monte Carlo and logistic regression predict conflict intensity? South Kivu (2018-2024)**<br>
+**How small a change can Sentinel-1 detect at a single pixel? Taganga, Colombia**<br>
+*Injected changes of known size, detection rate and false alarms · From: [Sentinel-1 change detection limits for small structures](../work/small_rocky_footprints/small_rocky_footprints.html)*
+
+![](/charts/assets/small_rocky_footprints_injection_rate.png)
+
+**Is the timing of the mineral export rise more likely under foreign ore than under domestic alternatives? Rwanda**<br>
+*Simulated likelihood ratios, foreign ore against domestic alternatives · From: [Weighing rival explanations: Recounting Rwanda's 2025 tin excess](../work/tin_rival_weighing/tin_rival_weighing.html)*
+
+![](/charts/assets/tin_rival_weighing_timing.png)
+
+**How well do Monte Carlo and logistic regression predict conflict intensity? South Kivu (2018–2024)**<br>
 *Side-by-side model comparison · From: [Conflict, deforestation & mining in South Kivu](../papers/skivu.html)*
 
 ![](/charts/assets/skivu_MC_LogReg_sideBySide.png)
 
-**Does road proximity amplify mine proximity's effect on conflict risk? South Kivu (2018-2024)**<br>
+**Does road proximity amplify mine proximity's effect on conflict risk? South Kivu (2018–2024)**<br>
 *GAM interaction term · From: [Conflict, deforestation & mining in South Kivu](../papers/skivu.html)*
 
 ![](/charts/assets/skivu_roadMines_interaction_scatter.png)
