@@ -4,6 +4,18 @@ title: "Data Visualizations"
 <!-- Note: directory named 'charts/' (original scope);
      now serves as data viz hub (charts, maps, models) -->
 
+## Satellite Imagery
+
+**Can free satellite radar and optical imagery confirm a single airstrike's damage? Ras Isa oil terminal, Yemen (11–23 April 2025)**<br>
+*Optical + SAR VV/VH before/after composite · From: [The war-risk screen](../work/war_risk_check/war_risk_check.html)*
+
+![](/charts/assets/war_risk_check_r1_tank_composite.png){width="100%"}
+
+**What does a naive SAR change-detection scan actually return? Ras Isa oil terminal, Yemen (11–23 April 2025)**<br>
+*Raw damage-proxy heuristic across the full AOI · From: [The war-risk screen](../work/war_risk_check/war_risk_check.html)*
+
+![](/charts/assets/war_risk_check_naive_scan.png)
+
 ## Maps
 
 **How much ground does one radar pixel blend around a 1.2 m corner reflector? Taganga, Colombia**<br>
@@ -54,18 +66,6 @@ title: "Data Visualizations"
 *Simulated likelihood ratios, foreign ore against domestic alternatives · From: [Weighing rival explanations: Recounting Rwanda's 2025 tin excess](../work/tin_rival_weighing/tin_rival_weighing.html)*
 
 ![](/charts/assets/tin_rival_weighing_timing.png)
-
-## Satellite Imagery
-
-**Can free satellite radar and optical imagery confirm a single airstrike's damage? Ras Isa oil terminal, Yemen (11–23 April 2025)**<br>
-*Optical + SAR VV/VH before/after composite · From: [The war-risk screen](../work/war_risk_check/war_risk_check.html)*
-
-![](/charts/assets/war_risk_check_r1_tank_composite.png){width="100%"}
-
-**What does a naive SAR change-detection scan actually return? Ras Isa oil terminal, Yemen (11–23 April 2025)**<br>
-*Raw damage-proxy heuristic across the full AOI · From: [The war-risk screen](../work/war_risk_check/war_risk_check.html)*
-
-![](/charts/assets/war_risk_check_naive_scan.png)
 
 ## Animated
 

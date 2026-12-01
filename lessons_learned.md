@@ -31,7 +31,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - About says "armed groups", not the junta, and uses "Hablo español" (`voice_choices.md`, 2026-10-07).
 - **Section names.** The navbar and page titles say Cases (`papers/`) and Methods (`work/`); the folders keep their names so URLs do not change (owner, 2026-10-28).
 - **Pulled quotes.** The landing page quote matches its source line word for word (`75020e3`).
-- **List order.** In every list of papers or checks on the site (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check. On the Data Visualizations page, sections are ordered by their newest source writeup and entries are newest first within each section; two sections with the same date keep their order (owner, 2026-11-30).
+- **List order.** In every list of papers or checks on the site (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check. On the Data Visualizations page, Satellite Imagery is the first section because it is the most striking and unusual to look at. The other sections are ordered by their newest source writeup, and entries are newest first within each section; two sections with the same date keep their order (owner, 2026-11-30).
 
 ## B. Lessons
 
