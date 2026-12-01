@@ -29,8 +29,8 @@ The CD method below relies solely on open Sentinel-1 and Sentinel-2 data. We det
 | #   | Country / adm1 / adm2            | AOI                                 | Active-violence window | Violence type               | Reference and inference periods / n                         | SAR reading                                                              |
 | --- | -------------------------------- | ----------------------------------- | ---------------------- | --------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------ |
 | 1.1 | Sudan / North Darfur / Al Fasher | Alsen berm crossing, El Fasher      | 14–24 Jul 2025         | Berm/earthwork construction | 12 mo pre / 1 mo post; ref_n = 15, inf_n = 5                | VV t = +6.76, df = 4.55, p = 0.0015; VH t = +6.99, df = 8.97, p = 0.0001 |
-| 1.2 | Sudan / North Darfur / Al Fasher | Kobbei, El Fasher                   | 31 Mar –12 Jun 2024     | Arson/razing of compounds   | 12 mo pre / 1 mo post; inf_n = 2                            | VV t = −3.44, df = 2.2, p = 0.066; VH t = −2.61, df = 1.8, p = 0.132     |
-| 1.3 | Sudan / North Darfur / Al Fasher | Naivasha Market, Abu Shouk IDP camp | 30 Aug –10 Sep 2025     | Artillery shelling          | 12 mo pre / 1 mo post; inf_n = 2                            | VV t = +0.23, df = 3.4, p = 0.832; VH t = +0.42, df = 3.6, p = 0.697     |
+| 1.2 | Sudan / North Darfur / Al Fasher | Kobbei, El Fasher                   | 31 Mar –12 Jun 2024    | Arson/razing of compounds   | 12 mo pre / 1 mo post; inf_n = 2                            | VV t = −3.44, df = 2.2, p = 0.066; VH t = −2.61, df = 1.8, p = 0.132     |
+| 1.3 | Sudan / North Darfur / Al Fasher | Naivasha Market, Abu Shouk IDP camp | 30 Aug –10 Sep 2025    | Artillery shelling          | 12 mo pre / 1 mo post; inf_n = 2                            | VV t = +0.23, df = 3.4, p = 0.832; VH t = +0.42, df = 3.6, p = 0.697     |
 | 1.4 | Sudan / East Darfur / Ad Du'ayn  | El Daein Teaching Hospital          | 20–21 Mar 2026         | Aerial bombing              | 8 mo pre / 2 mo post; ref_n = 15, inf_n = 5                 | VV t = +0.75, df = 9.4, p = 0.469; VH t = +0.85, df = 9.5, p = 0.416     |
 | 2.1 | Myanmar / Sagaing / Tamu         | Kanan (church/school/houses)        | 7 Jan 2024             | Airstrike                   | 8 mo pre / 2 mo post; ref_n = 20/18 (ASC/DESC), inf_n = 5/4 | At raster peak: VV t = −2.41/−2.85, p = 0.0414/0.0331; VH ns             |
 | 2.2 | Myanmar / Sagaing / Kawlin       | Nan Khan                            | 9 Apr 2025             | Airstrike                   | 8 mo pre / 2 mo post; ref_n = 12/11 (ASC/DESC), inf_n = 4/5 | VV t = −0.84/−0.58, p = 0.4255/0.5757                                    |
@@ -150,7 +150,11 @@ Across two case sets, Sentinel-1 returned one clear positive from seven events. 
 
 Given the soil-moisture and building footprint confounds demonstrated above, two checks are worth doing before using SAR for CD: is optical truly blocked by weather (not just hard to reach) and how big is the damaged area.
 
-Single buildings never show up in this project's Sentinel-1 data, no matter their construction. A contiguous 19.3 km earthwork did. If SAR detects nothing, check what it measured: how many images, their distribution between wet and dry seasons, and long temporal gaps in coverage. Sentinel-1 coverage over much of Sudan, including the capital Khartoum, was blacked out between August 2022 and April 2025, from the end of the ESA's Sentinel-1B mission to the start of Sentinel-1C. In Sudan in this period, ACLED recorded at least 28,700 people killed and 12 million forcibly displaced. Within the blackout swath, open-access Sentinel-1 imagery captures exactly zero instances of this violence.
+Single buildings never show up in this project's Sentinel-1 data, no matter their construction. A contiguous 19.3 km earthwork did. If SAR detects nothing, check what it measured: how many images, their distribution between wet and dry seasons, and long temporal gaps in coverage. 
+
+Sentinel-1 coverage over much of Sudan, including the capital Khartoum, was blacked out between December 2021 and April 2025, from the failure of the ESA's Sentinel-1B satellite to the start of Sentinel-1C (outside a single pass over Khartoum in August 2022). 
+
+In Sudan in this period, ACLED recorded at least 28,700 people killed and 12 million forcibly displaced. Within the blackout swath, open-access Sentinel-1 imagery captures exactly zero instances of this violence.
 
 ## Appendix: Data and parameters
 
