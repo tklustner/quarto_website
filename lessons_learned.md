@@ -19,6 +19,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - 2026-11-16 (typeface session). Search the old name everywhere before you swap it.
 - 2026-11-30 (publication session). After a handoff, check the old copy for edits.
 - 2026-11-30 (site layout session). Stage build output only after a clean exit.
+- 2026-11-30 (site layout session, close-out). When a fact changes, recheck what it explains.
 
 ## A. House conventions
 
@@ -85,3 +86,4 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 
 25. **A render builds every saved source, so `git add docs` can publish an edit the owner has not approved.** On 2026-11-30 the owner was editing `services/index.qmd` while a home-page change was rendered. `git add -A docs` committed and pushed the built Services page with a middle version of its sentence. The first repair then staged `docs/search.json` as the preview had rewritten it again, because a failed check did not stop the shell command. The next push cancelled both deploys, so neither version went live; both stay in the git history. This holds whenever `docs/` is committed and someone edits during the work. Before staging, look in `git status` for a modified source outside the commit. If there is one, do not stage all of `docs/`: render a clean checkout of the commit, or wait. Join each check to its commit with `&&`.
 
+26. **A corrected value strands the words that depended on it.** On 2026-11-30 the start of the Sudan Sentinel-1 gap moved from August 2022 to December 2021. The same sentence still gave "the end of the ... mission" as the cause, which belonged to the old date: the mission end was announced in August 2022, and the satellite stopped in December 2021. The next sentence, read again only because its neighbor changed, gives a displacement count to ACLED, which does not record displacement ([[tightening.md]], sudan-toll-source). Mechanism: a value carries causes, counts and comparisons that were built on it; a search for the value finds its copies and misses these, because they do not contain it. It stops holding for a value that no other statement is derived from, such as a label. What to do: after you change a fact, read the whole paragraph, list each cause, count and comparison that used the old value, and check each against a source.
