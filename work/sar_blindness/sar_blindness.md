@@ -8,21 +8,21 @@ csl: https://www.zotero.org/styles/nature
 
 ## Executive summary
 
-We sought berms in the desert. The reports said they were there, 31 km of newly built earthen walls encircling El Fasher city (North Darfur, Sudan). The reports specify the date construction began on the berms (9 May 2025), how long the 22 km "semi-circle" segment took to complete (9 May –19 August 2025), that a gap remains around Al-Salaam IDP camp and that it is shrinking.[@yalehrl2025] The berms help the paramilitary group Rapid Support Forces (RSF) create a "literal kill box" around the city. We aimed two satellite sensors – synthetic aperture radar (SAR; Sentinel-1) and multispectral optical (Sentinel-2) – at El Fasher. At 10 m optical resolution, the berms appear as thin dark lines (@fig-alsen-berm).
+We sought berms in the desert. The reports said they were there, 31 km of newly built earthen walls encircling El Fasher city (North Darfur, Sudan). The reports specify the date construction began on the berms (9 May 2025), how long the 22 km "semi-circle" segment took to complete (9 May –19 August 2025), that a gap remains around Al-Salaam IDP camp and that it is shrinking.[@yalehrl2025] The berms help the paramilitary group Rapid Support Forces (RSF) create a "literal kill box" around the city. We aimed two satellite sensors – Sentinel-1 synthetic aperture radar (SAR) and Sentinel-2 multispectral optical – at El Fasher. At 10 m optical resolution, the berms appear as thin dark lines (@fig-alsen-berm).
 
 ![The Alsen berm segment before and after construction (Sentinel-1 and Sentinel-2, 1–31 July 2025). Optical true color, then SAR VV, then SAR VH. Before over after. The berm (circled) presents as a thin dark line in the optical panel and a bright line in SAR VV, where the fresh earthwork roughens the surface. The razed villages along its route read as dark patches.](figures/alsen-berm-composite.png){#fig-alsen-berm}
 
 SAR is touted as the gold standard in open-access change-detection (CD), particularly change caused by violence.[@ballinger2025] Combined with access to Very High Resolution (VHR) satellite imagery unavailable to the public, SAR is a centerpiece of CD methods in conflict zones, from Mariupol to Gaza.[@dietrich2025; @ballinger2025] Distinguishing disrupted earth from desert is surely plausible.
 
-We ran the same underlying SAR data through five different methods: raw differencing, baseline normalization, significance testing, multi-scale resampling, and texture analysis. Only the fifth, the Pixel-Wise T-Test (PWTT) of @ballinger2025, produced a statistically defensible positive.
+We ran the same underlying Sentinel-1 data through five different methods: raw differencing, baseline normalization, significance testing, multi-scale resampling, and texture analysis. Only the fifth, the Pixel-Wise T-Test (PWTT) of @ballinger2025, produced a statistically defensible positive.
 
 A second case set, Myanmar's Sagaing Region, retests the footprint problem against three airstrike locations. Two returned nulls. The third was unresolved.
 
-The combined case sets underscore two crucial shortcomings of SAR for CD:
+The combined case sets underscore two crucial shortcomings of Sentinel-1 for CD:
 
 - **Confounded by soil moisture.** When rain changes soil moisture, soil moisture changes what the radar sees. This means recent rain can appear identical to an authentic change event.[@wagner1998; @stanyer2025]
 
-- **Lower sensitivity to single-structure damage.** SAR needs a wide, contiguous footprint to register CD. Single buildings, however they are constructed, rarely separate from background noise during testing.[@aimaiti2022]
+- **Lower sensitivity to single-structure damage.** Sentinel-1 needs a wide, contiguous footprint to register CD. Single buildings, however they are constructed, rarely separate from background noise during testing.[@aimaiti2022]
 
 The CD method below relies solely on open Sentinel-1 and Sentinel-2 data. We detail the systematic signal processing and verification problems encountered in implementing this purely sensor-based method.
 
@@ -50,7 +50,7 @@ The method below uses only open Sentinel-1 and Sentinel-2 data: no VHR, no in-co
 
 *Problem*: For the Naivasha market bombardment (1.3), we initially pulled available scenes from 2016 to August 2025 without checking whether the temporal distribution of scenes was skewed. "Skewed" understates the problem: track 65 descending contains 25–31 scenes from 2016 to 2021, followed by a complete gap in 2022–23, and sparse 1–3 annual scenes since 2023.
 
-We only caught this problem when building the reference period, which gave n = 3 SAR scenes total in the 12 months prior to the start of shelling. This scene sparsity left degrees of freedom df = 2: a t-distribution so fat-tailed that even the inference period shift barely cleared p < 0.05. The reference period reading could not be distinguished from background at all.
+We only caught this problem when building the reference period, which gave n = 3 Sentinel-1 scenes total in the 12 months prior to the start of shelling. This scene sparsity left degrees of freedom df = 2: a t-distribution so fat-tailed that even the inference period shift barely cleared p < 0.05. The reference period reading could not be distinguished from background at all.
 
 *Solution*: We built a standalone check `--track-density` that runs before any initial data pull. `--track-density` reports scene count, longest interior gap, and percentage of AOI covered, for the exact AOI and RIW in question. Retrospective calculations for Naivasha's own track are noted in the above paragraph. If an AOI's reference period includes fewer than ~10 scenes, or if the reference period contains a data gap over 90 days, stop before running a statistical test.
 
@@ -138,7 +138,7 @@ These four are the second kind. Alsen, an independently confirmed change run thr
 
 ## Limitations and open questions
 
-- This project presents SAR calibration evidence for a small positive-control case set (7 tests) with specific soil-moisture and built environment characteristics, rather than a generalizable profile.
+- This project presents Sentinel-1 calibration evidence for a small positive-control case set (7 tests) with specific soil-moisture and built environment characteristics, rather than a generalizable profile.
 - **10 m resolution ceiling in dense fabric.** Visual crosscheck at 30 m resolution often cannot resolve a candidate either way.
 - **Typology confounded with footprint.** Kobbei (vernacular, wider) was detected; El Daein (formal, small) was not. The relevant missing test here was for wide-footprint formal construction.
 - Resolving Kanan (2.1) requires VHR this project does not use.
@@ -146,11 +146,11 @@ These four are the second kind. Alsen, an independently confirmed change run thr
 
 ## What this means
 
-Across two case sets, open SAR returned one clear positive from seven events. This low detection rate is a fact about SAR's limitations at these footprints and sample sizes, not a result about the ground. The investigated events happened. Where open SAR is the only instrument with coverage, its silence is not evidence of absence and must not be treated as such.
+Across two case sets, Sentinel-1 returned one clear positive from seven events. This low detection rate is a fact about Sentinel-1's limitations at these footprints and sample sizes, not a result about the ground. The investigated events happened. Where Sentinel-1 is the only instrument with coverage, its silence is not evidence of absence and must not be treated as such.
 
 Given the soil-moisture and building footprint confounds demonstrated above, two checks are worth doing before using SAR for CD: is optical truly blocked by weather (not just hard to reach) and how big is the damaged area.
 
-Single buildings never show up in this project's SAR data, no matter their construction. A contiguous 19.3 km earthwork did. If SAR detects nothing, check what it measured: how many images, their distribution between wet and dry seasons, and long temporal gaps in coverage. SAR coverage over much of Sudan, including the capital Khartoum, was blacked out between August 2022 and April 2025, from the end of the ESA's Sentinel-1B mission to the start of Sentinel-1C. In Sudan in this period, ACLED recorded at least 28,700 people killed and 12 million forcibly displaced. Within the blackout swath, open-access SAR imagery captures exactly zero instances of this violence.
+Single buildings never show up in this project's Sentinel-1 data, no matter their construction. A contiguous 19.3 km earthwork did. If SAR detects nothing, check what it measured: how many images, their distribution between wet and dry seasons, and long temporal gaps in coverage. Sentinel-1 coverage over much of Sudan, including the capital Khartoum, was blacked out between August 2022 and April 2025, from the end of the ESA's Sentinel-1B mission to the start of Sentinel-1C. In Sudan in this period, ACLED recorded at least 28,700 people killed and 12 million forcibly displaced. Within the blackout swath, open-access Sentinel-1 imagery captures exactly zero instances of this violence.
 
 ## Appendix: Data and parameters
 

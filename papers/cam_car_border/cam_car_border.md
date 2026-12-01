@@ -46,7 +46,7 @@ Three distinct RS signals indicate land degradation disproportionately concentra
 
 While mining permits cover 57% of corridor land, mining is barely elevated around the N10 (67.6%, 1.2x clearing rate). There is also no protected area near the N10 corridor. Since the nearest park is 62 km away, a conservation-designation explanation is unlikely.
 
-A supplementary sweep of the N10 corridor using synthetic aperture radar (SAR; Sentinel-1, 2015-2026)[@sentinel1_sar] found no visual evidence of new roadside construction across 125 km of sampled points. While this result undercuts large-scale roadside buildup as a land degradation driver along the N10, SAR is less able to distinguish minute features, such as small-scale land conversion activities, informal storage structures, or low-density settlement.
+A supplementary sweep of the N10 corridor using Sentinel-1 synthetic aperture radar (SAR; 2015–2026)[@sentinel1_sar] found no visual evidence of new roadside construction across 125 km of sampled points. While this result undercuts large-scale roadside buildup as a land degradation driver along the N10, Sentinel-1 is less able to distinguish minute features, such as small-scale land conversion activities, informal storage structures, or low-density settlement.
 
 ![Cumulative annual forest-loss timeline (2001-2025) comparing the N10 road corridor, Gado camp, and Lolo camp against the AOI-wide baseline, with the 2013 Séléka coup and 2014 camp-opening marked.](figures/hansen_forest_loss_timeline.png){#fig-hansen-timeline}
 

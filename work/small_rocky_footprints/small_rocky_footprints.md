@@ -16,7 +16,7 @@ We measure how much a small structure must shift its pixel before Sentinel-1 det
 
 Readers can drive four kinds of outcomes using these results:
 
-- **Planning field work.** Before any damage, use free radar to find places where contrast is under the pixel's limit. Most losses there would go undetected, so send field teams or costly imagery there first. These places hold 63% of injected losses and 86% of missed losses.
+- **Planning field work.** Before any damage, use free Sentinel-1 radar to find places where contrast is under the pixel's limit. Most losses there would go undetected, so send field teams or costly imagery there first. These places hold 63% of injected losses and 86% of missed losses.
 - **Reporting results.** In these places, report "no change detected" as unknown, not as intact. Only 14% of injected losses are detected there.
 - **Building maps.** Average two radar tracks instead of requiring both to agree. At equal false alarms, averaging detects 38% of one-track 2 dB changes, not 15%.
 - **Testing maps.** Score these places separately, since our test misses most losses there. Where contrast is more than 1 dB over the limit, 88% of losses are detected.
@@ -103,7 +103,7 @@ This study does not find one decibel value that holds for every building. Instea
 
 Requiring two tracks to agree misses most changes that appear on only one. With 2 dB injected into one track, the stronger track detects it 49% of the time; this rate is 15% when requiring detection on both tracks, with the same rate of false alarms. Averaging the two tracks detects the 2 dB injection 38% of the time. When both tracks carry the 2 dB change, all three ways of combining the tracks detect it on 72–83% of dates. The average is highest. Taking the stronger track is a form of Ballinger's rule ([Appendix A5](#a5)).[@ballinger2024]
 
-"No change detected" does not mean a building is intact. At the 50 random points, we take contrast (how much brighter than its surroundings) and limit (change detected half the time) from early passes and use the second measure. Under the limit, a later injected total loss is detected 14% of the time. More than 1 dB over it, the rate is 88%. Over all injected dates, the rate is 37% ([Appendix A6](#a6)). Pixels whose contrast is under their limit hold 63% of the injected dates and 86% of the missed losses. Before any damage, users can use free radar to find where a loss would likely go undetected, and send field teams or costly imagery there first.
+"No change detected" does not mean a building is intact. At the 50 random points, we take contrast (how much brighter than its surroundings) and limit (change detected half the time) from early passes and use the second measure. Under the limit, a later injected total loss is detected 14% of the time. More than 1 dB over it, the rate is 88%. Over all injected dates, the rate is 37% ([Appendix A6](#a6)). Pixels whose contrast is under their limit hold 63% of the injected dates and 86% of the missed losses. Before any damage, users can use free Sentinel-1 radar to find where a loss would likely go undetected, and send field teams or costly imagery there first.
 
 ## References
 

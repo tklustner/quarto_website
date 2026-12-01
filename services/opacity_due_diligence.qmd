@@ -18,7 +18,7 @@ A concise memo with maps and charts, covering divergence analysis across behavio
 ## Proof
 
 - [Sentinel-1 change detection limits for small structures](/work/small_rocky_footprints/small_rocky_footprints.html): how small a change radar can detect, and when "no change" means unknown.
-- [SAR blindness: Wet soil, small footprints](/work/sar_blindness/sar_blindness.html): a test of what free radar misses, from single buildings to a 19.3 km earthwork.
+- [SAR blindness: Wet soil, small footprints](/work/sar_blindness/sar_blindness.html): a test of what free Sentinel-1 radar misses, from single buildings to a 19.3 km earthwork.
 - [Land use, coercion & resistance in Bajo Aguán](/papers/honduras.html): one firm, traced through conflict events, forest loss, and Spanish-language reporting.
 - [Detecting coercion without visible enforcement: Evidence from Afghanistan's opium ban](/papers/afg.html): enforcement events, satellite signals, and cultivation statistics compared by province.
 

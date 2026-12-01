@@ -8,13 +8,13 @@ title: "Data Visualizations"
 
 **Can free satellite radar and optical imagery confirm a single airstrike's damage?**<br>
 Ras Isa oil terminal, Yemen (11–23 April 2025)<br>
-*Optical + SAR VV/VH before/after composite · From: [The war-risk screen: Gleaning signal from noise in maritime conflict shipping](../work/war_risk_check/war_risk_check.html)*
+*Sentinel-2 optical and Sentinel-1 VV/VH, before and after · From: [The war-risk screen: Gleaning signal from noise in maritime conflict shipping](../work/war_risk_check/war_risk_check.html)*
 
 ![](/charts/assets/war_risk_check_r1_tank_composite.png){width="100%"}
 
 **What does a naive SAR change-detection scan actually return?**<br>
 Ras Isa oil terminal, Yemen (11–23 April 2025)<br>
-*Raw damage-proxy heuristic across the full AOI · From: [The war-risk screen: Gleaning signal from noise in maritime conflict shipping](../work/war_risk_check/war_risk_check.html)*
+*Raw Sentinel-1 damage-proxy heuristic across the full AOI · From: [The war-risk screen: Gleaning signal from noise in maritime conflict shipping](../work/war_risk_check/war_risk_check.html)*
 
 ![](/charts/assets/war_risk_check_naive_scan.png)
 
