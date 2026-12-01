@@ -382,7 +382,7 @@
     "href": "index.html",
     "title": "Tim Klustner",
     "section": "",
-    "text": "Tim Klustner\n\nConflict geographer detecting coercion where actors can manipulate the record. Running SAR calibration experiments in Taganga, Colombia.\n\n\nFeatured – The war-risk screen\n\n\n\n“The war-risk screen cuts the projected cost for running the Ras Isa case by 88%.” Read the full paper\nAvailable for contract analysis, field data systems, and geospatial pipelines: satellite to street level. Get in touch"
+    "text": "Tim Klustner\n\nConflict geographer detecting coercion where actors can manipulate the record. Running SAR calibration experiments in Taganga, Colombia.\n\n\nFeatured – Sentinel-1 change detection limits for small structures\n\n\n\n“We measure how much a small structure must shift its pixel before Sentinel-1 detects it.” Read the full paper\nAvailable for contract analysis, field data systems, and geospatial pipelines: satellite to street level. Get in touch"
   },
   {
     "objectID": "papers/index.html",
@@ -396,7 +396,7 @@
     "href": "services/index.html",
     "title": "Services",
     "section": "",
-    "text": "I produce analysis and tools for organizations where standard data sources are not enough.\nMirror-trade check – Test of a supplier’s declared mineral volumes against customs records and the trade records of partner countries: one origin country, one mineral.\nWar-risk screen – Open-imagery screen of reported strike damage at a port or terminal, before commercial imagery is bought: one strike, one site.\nOpacity due diligence – Adaptive evaluation of satellite, event, and financial signals for a case of interest: one entity, one area, bounded time period.\nOpacity monitoring – The same adaptive evaluation, sustained across multiple areas and time periods, for persistently opaque information environments.\nGround truth infrastructure – Build and deploy SMS-based field reporting infrastructure for underconnected communities."
+    "text": "Analysis and tools for organizations where standard data sources are not enough.\nMirror-trade check – Test of a supplier’s declared mineral volumes against customs records and the trade records of partner countries: one origin country, one mineral.\nWar-risk screen – Open-imagery screen of reported strike damage at a port or terminal, before commercial imagery is bought: one strike, one site.\nOpacity due diligence – Adaptive evaluation of satellite, event, and financial signals for a case of interest: one entity, one area, bounded time period.\nOpacity monitoring – The same adaptive evaluation, sustained across multiple areas and time periods, for persistently opaque information environments.\nGround truth infrastructure – Build and deploy SMS-based field reporting infrastructure for underconnected communities."
   },
   {
     "objectID": "services/opacity_due_diligence.html",
