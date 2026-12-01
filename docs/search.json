@@ -242,7 +242,7 @@
     "href": "services/opacity_monitoring.html#proof",
     "title": "Opacity Monitoring",
     "section": "Proof",
-    "text": "Proof\n\nSentinel-1 change detection limits for small structures: at 50 random points in Colombia, half of injected changes are detected at 1.7 dB, given up to six months of radar passes on each side of the change. Where a structure’s contrast with its surroundings is under the detection limit of its pixel, report “no change detected” as unknown, not as intact.\nSAR blindness: Wet soil, small footprints\nDisplacement & land pressure in Cameroon-CAR borderlands: since 2014, forest between 500 m and 2 km from the N10 highway is cleared at 2.1 times the corridor-wide rate. From 2015 to 2025, population within 2 km of the highway grew more slowly than the corridor average.\nLand use, coercion & resistance in Bajo Aguán\nDetecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban\n\n\nReach me at tim@timklustner.com"
+    "text": "Proof\n\nSentinel-1 change detection limits for small structures: how small a change radar can detect, and when “no change” means unknown.\nSAR blindness: Wet soil, small footprints: a test of what free radar misses, from single buildings to a 19.3 km earthwork.\nDisplacement & land pressure in Cameroon-CAR borderlands: population and forest-loss signals compared across a highway and two camps over time.\nLand use, coercion & resistance in Bajo Aguán: one firm, traced through conflict events, forest loss, and Spanish-language reporting.\nDetecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban: enforcement events, satellite signals, and cultivation statistics compared by province.\n\n\nReach me at tim@timklustner.com"
   },
   {
     "objectID": "services/mirror_trade_check.html",
@@ -431,14 +431,14 @@
     "href": "services/opacity_due_diligence.html#what-you-get",
     "title": "Opacity Due Diligence",
     "section": "What you get",
-    "text": "What you get\nA written memo (2,000–3,500 words), including 2–3 maps and signal charts, covering divergence analysis across behavioral, environmental, and financial data streams, for one firm. All causal claims include an explicit uncertainty statement. Spanish-language primary source integration available for qualifying geographies."
+    "text": "What you get\nA concise memo with maps and charts, covering divergence analysis across behavioral, environmental, and financial data streams, for one firm. All causal claims include an explicit uncertainty statement. Spanish-language primary source integration available for qualifying geographies."
   },
   {
     "objectID": "services/opacity_due_diligence.html#proof",
     "href": "services/opacity_due_diligence.html#proof",
     "title": "Opacity Due Diligence",
     "section": "Proof",
-    "text": "Proof\n\nSentinel-1 change detection limits for small structures: at 50 random points in Colombia, half of injected changes are detected at 1.7 dB, given up to six months of radar passes on each side of the change. Where a structure’s contrast with its surroundings is under the detection limit of its pixel, report “no change detected” as unknown, not as intact.\nSAR blindness: Wet soil, small footprints\nLand use, coercion & resistance in Bajo Aguán\nDetecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban\n\n\nReach me at tim@timklustner.com"
+    "text": "Proof\n\nSentinel-1 change detection limits for small structures: how small a change radar can detect, and when “no change” means unknown.\nSAR blindness: Wet soil, small footprints: a test of what free radar misses, from single buildings to a 19.3 km earthwork.\nLand use, coercion & resistance in Bajo Aguán: one firm, traced through conflict events, forest loss, and Spanish-language reporting.\nDetecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban: enforcement events, satellite signals, and cultivation statistics compared by province.\n\n\nReach me at tim@timklustner.com"
   },
   {
     "objectID": "services/war_risk_screen.html",
