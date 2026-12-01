@@ -21,7 +21,7 @@ Readers can drive four kinds of outcomes using these results:
 - **Building maps.** Average two radar tracks instead of requiring both to agree. At equal false alarms, averaging detects 38% of one-track 2 dB changes, not 15%.
 - **Testing maps.** Score these places separately, since our test misses most losses there. Where contrast is more than 1 dB over the limit, 88% of losses are detected.
 
-![The site (circled) just east of Taganga on Colombia's Caribbean coast, 19 September 2026 (Sentinel-2 true color, 10 m).](/charts/assets/small_rocky_footprints_site_optical.png){#fig-site fig-alt="Circular satellite crop of Taganga bay, Colombia, with the town on its east shore and the circled site on the hill to the east. A scale bar marks 1 km and a globe inset marks northern Colombia."}
+![The site (circled) just east of Taganga on Colombia's Caribbean coast, 19 September 2026 (Sentinel-2 true color, 10 m).](figures/site-optical.png){#fig-site fig-alt="Circular satellite crop of Taganga bay, Colombia, with the town on its east shore and the circled site on the hill to the east. A scale bar marks 1 km and a globe inset marks northern Colombia."}
 
 ## The hill: noise, and changes that clear it
 

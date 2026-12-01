@@ -11,10 +11,10 @@ about:
 
 <p class="featured-header">Featured – Sentinel-1 change detection limits for small structures</p>
 
-![](/charts/assets/small_rocky_footprints_site_optical.png)
+![](/charts/assets/small_rocky_footprints_dem_site.png)
 
 ::: {.text-center}
-*"We measure how much a small structure must shift its pixel before Sentinel-1 detects it."*<br>
+*"A pixel's limit, the change size detected half the time, is 1.7 dB."*<br>
 *[Read the full paper](/work/small_rocky_footprints/small_rocky_footprints.html)*
 
 Available for contract analysis, field data systems, and geospatial pipelines: satellite to street level. [Get in touch](mailto:tim@timklustner.com)
