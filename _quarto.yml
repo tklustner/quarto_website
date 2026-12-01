@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  # Stops the render when a list or figure entry breaks the layout rules.
+  pre-render: check_layout.py
   # Internal docs, not site pages.
   render:
     - "*.qmd"

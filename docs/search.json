@@ -333,42 +333,42 @@
     "href": "charts/index.html",
     "title": "Data Visualizations",
     "section": "",
-    "text": "Can free satellite radar and optical imagery confirm a single airstrike’s damage? Ras Isa oil terminal, Yemen (11–23 April 2025) Optical + SAR VV/VH before/after composite · From: The war-risk screen\n\nWhat does a naive SAR change-detection scan actually return? Ras Isa oil terminal, Yemen (11–23 April 2025) Raw damage-proxy heuristic across the full AOI · From: The war-risk screen"
+    "text": "Can free satellite radar and optical imagery confirm a single airstrike’s damage? Ras Isa oil terminal, Yemen (11–23 April 2025) Optical + SAR VV/VH before/after composite · From: The war-risk screen: Gleaning signal from noise in maritime conflict shipping\n\nWhat does a naive SAR change-detection scan actually return? Ras Isa oil terminal, Yemen (11–23 April 2025) Raw damage-proxy heuristic across the full AOI · From: The war-risk screen: Gleaning signal from noise in maritime conflict shipping"
   },
   {
     "objectID": "charts/index.html#satellite-imagery",
     "href": "charts/index.html#satellite-imagery",
     "title": "Data Visualizations",
     "section": "",
-    "text": "Can free satellite radar and optical imagery confirm a single airstrike’s damage? Ras Isa oil terminal, Yemen (11–23 April 2025) Optical + SAR VV/VH before/after composite · From: The war-risk screen\n\nWhat does a naive SAR change-detection scan actually return? Ras Isa oil terminal, Yemen (11–23 April 2025) Raw damage-proxy heuristic across the full AOI · From: The war-risk screen"
+    "text": "Can free satellite radar and optical imagery confirm a single airstrike’s damage? Ras Isa oil terminal, Yemen (11–23 April 2025) Optical + SAR VV/VH before/after composite · From: The war-risk screen: Gleaning signal from noise in maritime conflict shipping\n\nWhat does a naive SAR change-detection scan actually return? Ras Isa oil terminal, Yemen (11–23 April 2025) Raw damage-proxy heuristic across the full AOI · From: The war-risk screen: Gleaning signal from noise in maritime conflict shipping"
   },
   {
     "objectID": "charts/index.html#maps",
     "href": "charts/index.html#maps",
     "title": "Data Visualizations",
     "section": "Maps",
-    "text": "Maps\nHow much ground does one radar pixel blend around a 1.2 m corner reflector? Taganga, Colombia SRTM hillshade, true scale except the reflector symbol · From: Sentinel-1 change detection limits for small structures\n\nDoes road proximity predict cartel violence? Michoacán & Guerrero (2018–2025) Binned proximity analysis · From: Infrastructure of violence in Michoacán & Guerrero"
+    "text": "Maps\nHow much ground does one radar pixel blend around a 1.2 m corner reflector? Taganga, Colombia (September–November 2026) SRTM hillshade, true scale except the reflector symbol · From: Sentinel-1 change detection limits for small structures\n\nDoes road proximity predict cartel violence? Michoacán & Guerrero (2018–2025) Binned proximity analysis · From: Mapping the infrastructure of violence in Michoacán and Guerrero"
   },
   {
     "objectID": "charts/index.html#charts",
     "href": "charts/index.html#charts",
     "title": "Data Visualizations",
     "section": "Charts",
-    "text": "Charts\nDoes a 1.2 m corner reflector show up in free satellite radar? Taganga, Colombia (August–November 2026) Sentinel-1 VV contrast with surrounding ground, two aimed tracks and one control · From: Sentinel-1 change detection limits for small structures\n\nHow large is the gap between declared tin ore exports and importers’ records? Rwanda (June 2022–December 2025) Mirror-trade comparison under successive corrections · From: Weighing rival explanations: Recounting Rwanda’s 2025 tin excess\n\nDoes footprint size predict where radar misses a change? Sudan and Myanmar (2024–2026) Measured SAR shift against footprint extent, seven sites · From: SAR blindness: Wet soil, small footprints\n\nDoes land degradation concentrate near refugee camps, or near the road? Cameroon-CAR border corridor Distance-decay analysis, N10 highway vs. Gado/Lolo camps · From: Displacement & land pressure in Cameroon-CAR borderlands\n\nDo rainfall reversals predict land-conversion reversals? N10 corridor and Lolo camp (2018–2025) Process-tracing timing diagnostic · From: Displacement & land pressure in Cameroon-CAR borderlands"
+    "text": "Charts\nDoes a 1.2 m corner reflector show up in free satellite radar? Taganga, Colombia (August–November 2026) Sentinel-1 VV contrast with surrounding ground, two aimed tracks and one control · From: Sentinel-1 change detection limits for small structures\n\nHow large is the gap between declared tin ore exports and importers’ records? Rwanda (June 2022–December 2025) Mirror-trade comparison under successive corrections · From: Weighing rival explanations: Recounting Rwanda’s 2025 tin excess\n\nDoes footprint size predict where radar misses a change? Sudan and Myanmar (2024–2026) Measured SAR shift against footprint extent, seven sites · From: SAR blindness: Wet soil, small footprints\n\nDoes land degradation concentrate near refugee camps, or near the road? Cameroon-CAR border corridor (2013–2025) Distance-decay analysis, N10 highway vs. Gado/Lolo camps · From: Displacement & land pressure in Cameroon-CAR borderlands\n\nDo rainfall reversals predict land-conversion reversals? N10 corridor and Lolo camp (2018–2025) Process-tracing timing diagnostic · From: Displacement & land pressure in Cameroon-CAR borderlands"
   },
   {
     "objectID": "charts/index.html#models",
     "href": "charts/index.html#models",
     "title": "Data Visualizations",
     "section": "Models",
-    "text": "Models\nHow small a change can Sentinel-1 detect at a single pixel? Taganga, Colombia Injected changes of known size, detection rate and false alarms · From: Sentinel-1 change detection limits for small structures\n\nIs the timing of the mineral export rise more likely under foreign ore than under domestic alternatives? Rwanda Simulated likelihood ratios, foreign ore against domestic alternatives · From: Weighing rival explanations: Recounting Rwanda’s 2025 tin excess"
+    "text": "Models\nHow small a change can Sentinel-1 detect at a single pixel? Taganga, Colombia (2018–2026) Injected changes of known size, detection rate and false alarms · From: Sentinel-1 change detection limits for small structures\n\nIs the timing of the mineral export rise more likely under foreign ore than under domestic alternatives? Rwanda (2023–2026) Simulated likelihood ratios, foreign ore against domestic alternatives · From: Weighing rival explanations: Recounting Rwanda’s 2025 tin excess"
   },
   {
     "objectID": "charts/index.html#animated",
     "href": "charts/index.html#animated",
     "title": "Data Visualizations",
     "section": "Animated",
-    "text": "Animated\nDoes conflict track opium cultivation or transit routes? North Shan (2018–2025) Fatality-scaled hex grid animation · From: Conflict, opium & territorial control in North Shan"
+    "text": "Animated\nDoes conflict track opium cultivation or transit routes? North Shan (2018–2025) Fatality-scaled hex grid animation · From: Conflict, opium & territorial control in North Shan State"
   },
   {
     "objectID": "about.html",
@@ -389,14 +389,7 @@
     "href": "papers/index.html",
     "title": "Cases",
     "section": "",
-    "text": "Displacement & land pressure in Cameroon-CAR borderlands Why land degradation in a forced displacement corridor concentrates around a highway, not human settlements.\nLand use, coercion & resistance in Bajo Aguán Calculating the extent of coercive agroindustrial land control by measuring the absence of organized resistance.\nDetecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban  Evaluating whether observed compliance is coerced using satellite and cultivation data.\nInfrastructure of violence in Michoacán & Guerrero How transit corridors drive cartel violence; road networks as conflict infrastructure.\nConflict, opium & territorial control in North Shan Why armed groups increasingly target transit routes over opium cultivation zones."
-  },
-  {
-    "objectID": "papers/index.html#working-papers",
-    "href": "papers/index.html#working-papers",
-    "title": "Cases",
-    "section": "",
-    "text": "Displacement & land pressure in Cameroon-CAR borderlands Why land degradation in a forced displacement corridor concentrates around a highway, not human settlements.\nLand use, coercion & resistance in Bajo Aguán Calculating the extent of coercive agroindustrial land control by measuring the absence of organized resistance.\nDetecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban  Evaluating whether observed compliance is coerced using satellite and cultivation data.\nInfrastructure of violence in Michoacán & Guerrero How transit corridors drive cartel violence; road networks as conflict infrastructure.\nConflict, opium & territorial control in North Shan Why armed groups increasingly target transit routes over opium cultivation zones."
+    "text": "Displacement & land pressure in Cameroon-CAR borderlands August 2026 Why land degradation in a forced displacement corridor concentrates around a highway, not human settlements.\nLand use, coercion & resistance in Bajo Aguán June 2026 Calculating the extent of coercive agroindustrial land control by measuring the absence of organized resistance.\nDetecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban June 2026 Evaluating whether observed compliance is coerced using satellite and cultivation data.\nMapping the infrastructure of violence in Michoacán and Guerrero June 2025 How transit corridors drive cartel violence; road networks as conflict infrastructure.\nConflict, opium & territorial control in North Shan State June 2025 Why armed groups increasingly target transit routes over opium cultivation zones."
   },
   {
     "objectID": "services/index.html",

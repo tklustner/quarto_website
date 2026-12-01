@@ -6,71 +6,83 @@ title: "Data Visualizations"
 
 ## Satellite Imagery
 
-**Can free satellite radar and optical imagery confirm a single airstrike's damage? Ras Isa oil terminal, Yemen (11–23 April 2025)**<br>
-*Optical + SAR VV/VH before/after composite · From: [The war-risk screen](../work/war_risk_check/war_risk_check.html)*
+**Can free satellite radar and optical imagery confirm a single airstrike's damage?**<br>
+Ras Isa oil terminal, Yemen (11–23 April 2025)<br>
+*Optical + SAR VV/VH before/after composite · From: [The war-risk screen: Gleaning signal from noise in maritime conflict shipping](../work/war_risk_check/war_risk_check.html)*
 
 ![](/charts/assets/war_risk_check_r1_tank_composite.png){width="100%"}
 
-**What does a naive SAR change-detection scan actually return? Ras Isa oil terminal, Yemen (11–23 April 2025)**<br>
-*Raw damage-proxy heuristic across the full AOI · From: [The war-risk screen](../work/war_risk_check/war_risk_check.html)*
+**What does a naive SAR change-detection scan actually return?**<br>
+Ras Isa oil terminal, Yemen (11–23 April 2025)<br>
+*Raw damage-proxy heuristic across the full AOI · From: [The war-risk screen: Gleaning signal from noise in maritime conflict shipping](../work/war_risk_check/war_risk_check.html)*
 
 ![](/charts/assets/war_risk_check_naive_scan.png)
 
 ## Maps
 
-**How much ground does one radar pixel blend around a 1.2 m corner reflector? Taganga, Colombia**<br>
+**How much ground does one radar pixel blend around a 1.2 m corner reflector?**<br>
+Taganga, Colombia (September–November 2026)<br>
 *SRTM hillshade, true scale except the reflector symbol · From: [Sentinel-1 change detection limits for small structures](../work/small_rocky_footprints/small_rocky_footprints.html)*
 
 ![](/charts/assets/small_rocky_footprints_dem_site.png)
 
-**Does road proximity predict cartel violence? Michoacán & Guerrero (2018–2025)**<br>
-*Binned proximity analysis · From: [Infrastructure of violence in Michoacán & Guerrero](../papers/mich_guer.html)*
+**Does road proximity predict cartel violence?**<br>
+Michoacán & Guerrero (2018–2025)<br>
+*Binned proximity analysis · From: [Mapping the infrastructure of violence in Michoacán and Guerrero](../papers/mich_guer.html)*
 
 ![](/charts/assets/mich_guer_binned_road_proximity.png)
 
 ## Charts
 
-**Does a 1.2 m corner reflector show up in free satellite radar? Taganga, Colombia (August–November 2026)**<br>
+**Does a 1.2 m corner reflector show up in free satellite radar?**<br>
+Taganga, Colombia (August–November 2026)<br>
 *Sentinel-1 VV contrast with surrounding ground, two aimed tracks and one control · From: [Sentinel-1 change detection limits for small structures](../work/small_rocky_footprints/small_rocky_footprints.html)*
 
 ![](/charts/assets/small_rocky_footprints_reflector_contrast.png)
 
-**How large is the gap between declared tin ore exports and importers' records? Rwanda (June 2022–December 2025)**<br>
+**How large is the gap between declared tin ore exports and importers' records?**<br>
+Rwanda (June 2022–December 2025)<br>
 *Mirror-trade comparison under successive corrections · From: [Weighing rival explanations: Recounting Rwanda's 2025 tin excess](../work/tin_rival_weighing/tin_rival_weighing.html)*
 
 ![](/charts/assets/tin_rival_weighing_waterfall.png)
 
-**Does footprint size predict where radar misses a change? Sudan and Myanmar (2024–2026)**<br>
+**Does footprint size predict where radar misses a change?**<br>
+Sudan and Myanmar (2024–2026)<br>
 *Measured SAR shift against footprint extent, seven sites · From: [SAR blindness: Wet soil, small footprints](../work/sar_blindness/sar_blindness.html)*
 
 ![](/charts/assets/sar_blindness_footprint_vs_shift.png)
 
-**Does land degradation concentrate near refugee camps, or near the road? Cameroon-CAR border corridor**<br>
+**Does land degradation concentrate near refugee camps, or near the road?**<br>
+Cameroon-CAR border corridor (2013–2025)<br>
 *Distance-decay analysis, N10 highway vs. Gado/Lolo camps · From: [Displacement & land pressure in Cameroon-CAR borderlands](../papers/cam_car_border/cam_car_border.html)*
 
 ![](/charts/assets/cam_car_border_distance_decay.png)
 
-**Do rainfall reversals predict land-conversion reversals? N10 corridor and Lolo camp (2018–2025)**<br>
+**Do rainfall reversals predict land-conversion reversals?**<br>
+N10 corridor and Lolo camp (2018–2025)<br>
 *Process-tracing timing diagnostic · From: [Displacement & land pressure in Cameroon-CAR borderlands](../papers/cam_car_border/cam_car_border.html)*
 
 ![](/charts/assets/cam_car_border_reversal_diagnostic.png)
 
 ## Models
 
-**How small a change can Sentinel-1 detect at a single pixel? Taganga, Colombia**<br>
+**How small a change can Sentinel-1 detect at a single pixel?**<br>
+Taganga, Colombia (2018–2026)<br>
 *Injected changes of known size, detection rate and false alarms · From: [Sentinel-1 change detection limits for small structures](../work/small_rocky_footprints/small_rocky_footprints.html)*
 
 ![](/charts/assets/small_rocky_footprints_injection_rate.png)
 
-**Is the timing of the mineral export rise more likely under foreign ore than under domestic alternatives? Rwanda**<br>
+**Is the timing of the mineral export rise more likely under foreign ore than under domestic alternatives?**<br>
+Rwanda (2023–2026)<br>
 *Simulated likelihood ratios, foreign ore against domestic alternatives · From: [Weighing rival explanations: Recounting Rwanda's 2025 tin excess](../work/tin_rival_weighing/tin_rival_weighing.html)*
 
 ![](/charts/assets/tin_rival_weighing_timing.png)
 
 ## Animated
 
-**Does conflict track opium cultivation or transit routes? North Shan (2018–2025)**<br>
-*Fatality-scaled hex grid animation · From: [Conflict, opium & territorial control in North Shan](../papers/nshan.html)*
+**Does conflict track opium cultivation or transit routes?**<br>
+North Shan (2018–2025)<br>
+*Fatality-scaled hex grid animation · From: [Conflict, opium & territorial control in North Shan State](../papers/nshan.html)*
 
 ![](/charts/assets/nshan_clipped_gif.gif)
 

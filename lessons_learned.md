@@ -22,7 +22,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 ## A. House conventions
 
 - **Formatting.** Citations, figures, folder layout and the pre-flight checklist are in `PUBLISHING.md`. Dashes, units and statistics notation are in `CLAUDE.md` point 0. Both files sit one level above this repo.
-- **Titles.** Sentence case, with a capital after the colon: "The war-risk screen: Gleaning signal from noise in maritime conflict shipping" (owner, 2026-10-16). A Services proof link uses the paper's title as its link text (owner, 2026-11-30). A title can appear in five places: the page front matter, `papers/index.qmd` or `work/index.qmd`, the "From:" credits in `charts/index.qmd`, the landing feature in `index.qmd`, and a Services proof list (`services/*.qmd`; tin_rival_weighing, 2026-10-28).
+- **Titles.** Sentence case, with a capital after the colon: "The war-risk screen: Gleaning signal from noise in maritime conflict shipping" (owner, 2026-10-16). A title can appear in five places: the page front matter, `papers/index.qmd` or `work/index.qmd`, the "From:" credits in `charts/index.qmd`, the landing feature in `index.qmd`, and a Services proof list (`services/*.qmd`; tin_rival_weighing, 2026-10-28).
 - **Citations.** Superscript numbers (nature style), placed after the punctuation. In the legacy papers (afg, honduras, mich_guer, nshan, skivu) a cite may sit on the word it supports (`killed[@key] José`). Keep it there, so each source still covers the same claim.
 - **Terms.** "war-risk screen" in lower case (`116e0e6`). "Authentic", not "genuine", for signal validity (`voice_choices.md`, 2026-10-08). Foreign words and phrases found in a standard English dictionary (de jure, de facto) and Spanish terms are set in roman, not italic (owner, 2026-10-20).
 - **Voice.**
@@ -31,7 +31,13 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - About says "armed groups", not the junta, and uses "Hablo español" (`voice_choices.md`, 2026-10-07).
 - **Section names.** The navbar and page titles say Cases (`papers/`) and Methods (`work/`); the folders keep their names so URLs do not change (owner, 2026-10-28).
 - **Pulled quotes.** The landing page quote matches its source line word for word (`75020e3`).
-- **List order.** In every list of papers or checks on the site (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check. On the Data Visualizations page, Satellite Imagery is the first section because it is the most striking and unusual to look at. The other sections are ordered by their newest source writeup, and entries are newest first within each section; two sections with the same date keep their order (owner, 2026-11-30).
+- **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
+  - Order: in every list of papers or checks (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check (not checked by the script).
+  - Link text for a writeup is its front-matter `title:`, in the Cases and Methods lists, the Data Visualizations "From:" credits and the Services proof lists. The landing page feature header may use the part before the colon.
+  - A Cases or Methods entry is: linked title; month and year (from `date:`); blurb. Each of the first two lines ends in `<br>`.
+  - A list page has subheaders only when it holds two or more kinds (Methods: Checks, Systems; Cases: none).
+  - A Data Visualizations entry is: the question, bold; the place, then the data period as a date range in parentheses, on every entry (owner, 2026-11-30); the method and "From:" credit, italic; the image.
+  - On that page, Satellite Imagery is the first section because it is the most striking and unusual to look at. The other sections are ordered by their newest source writeup, and entries are newest first within each section; two sections with the same date keep their order.
 
 ## B. Lessons
 
