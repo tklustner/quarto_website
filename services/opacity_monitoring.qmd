@@ -17,9 +17,11 @@ calibration baseline.
 
 ## Proof
 
-- [Reading a sensor null correctly: SAR change-detection calibration](/work/sar_blindness/sar_blindness.html)
-- [Absent Violence Operationalization #1: Bajo Aguán](/papers/honduras.html)
-- [Absent Violence Calibration Case: Afghanistan](/papers/afg.html)
+- [Sentinel-1 change detection limits for small structures](/work/small_rocky_footprints/small_rocky_footprints.html): at 50 random points in Colombia, half of injected changes are detected at 1.7 dB, given up to six months of radar passes on each side of the change. Where a structure's contrast with its surroundings is under the detection limit of its pixel, report "no change detected" as unknown, not as intact.
+- [SAR blindness: Wet soil, small footprints](/work/sar_blindness/sar_blindness.html)
+- [Displacement & land pressure in Cameroon-CAR borderlands](/papers/cam_car_border/cam_car_border.html): since 2014, forest between 500 m and 2 km from the N10 highway is cleared at 2.1 times the corridor-wide rate. From 2015 to 2025, population within 2 km of the highway grew more slowly than the corridor average.
+- [Land use, coercion & resistance in Bajo Aguán](/papers/honduras.html)
+- [Detecting coercion without visible enforcement: Evidence from Afghanistan's opium ban](/papers/afg.html)
 
 ---
 

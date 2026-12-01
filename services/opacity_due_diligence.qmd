@@ -17,9 +17,10 @@ A written memo (2,000–3,500 words), including 2–3 maps and signal charts, co
 
 ## Proof
 
-- [Reading a sensor null correctly: SAR change-detection calibration](/work/sar_blindness/sar_blindness.html)
-- [Absent Violence Operationalization #1: Bajo Aguán](/papers/honduras.html)
-- [Absent Violence Calibration Case: Afghanistan](/papers/afg.html)
+- [Sentinel-1 change detection limits for small structures](/work/small_rocky_footprints/small_rocky_footprints.html): at 50 random points in Colombia, half of injected changes are detected at 1.7 dB, given up to six months of radar passes on each side of the change. Where a structure's contrast with its surroundings is under the detection limit of its pixel, report "no change detected" as unknown, not as intact.
+- [SAR blindness: Wet soil, small footprints](/work/sar_blindness/sar_blindness.html)
+- [Land use, coercion & resistance in Bajo Aguán](/papers/honduras.html)
+- [Detecting coercion without visible enforcement: Evidence from Afghanistan's opium ban](/papers/afg.html)
 
 ---
 
