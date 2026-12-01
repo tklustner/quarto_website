@@ -32,6 +32,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - About says "armed groups", not the junta, and uses "Hablo español" (`voice_choices.md`, 2026-10-07).
 - **Section names.** The navbar and page titles say Cases (`papers/`) and Methods (`work/`); the folders keep their names so URLs do not change (owner, 2026-10-28).
 - **Pulled quotes.** The landing page quote matches its source line word for word (`75020e3`).
+- **Landing feature** (owner, 2026-11-30). The feature is the newest writeup by `date:`, unless the owner says otherwise, so that a repeat visitor sees a current page. Header, image, quote and link change together. The image comes from that writeup and sits in `charts/assets/`. `check_layout.py` does not check this rule, because the owner can keep an older feature.
 - **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
   - Order: in every list of papers or checks (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check (not checked by the script).
   - Link text for a writeup is its front-matter `title:`, in the Cases and Methods lists, the Data Visualizations "From:" credits and the Services proof lists. The landing page feature header may use the part before the colon.
