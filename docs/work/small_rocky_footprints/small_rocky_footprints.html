@@ -1,0 +1,1850 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Tim Klustner">
+<meta name="dcterms.date" content="2026-11-30">
+
+<title>Sentinel-1 change detection limits for small structures – TK</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-ea1ee3dc2778062def22f5c703313675.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">TK</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../papers/index.html"> 
+<span class="menu-text">Cases</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../charts/index.html"> 
+<span class="menu-text">Data Visualizations</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../work/index.html"> 
+<span class="menu-text">Methods</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../services/index.html"> 
+<span class="menu-text">Services</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Sentinel-1 change detection limits for small structures</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Tim Klustner </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">November 30, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>From 25 September 2026, Sentinel-1 synthetic aperture radar (SAR) on track 142 observes a 1.2 m corner reflector of aluminum tape over drywall on a hill above Taganga, Colombia (<a href="#fig-site" class="quarto-xref">Figure&nbsp;1</a>). While in place, the reflector returns to the two tracks it faces between 10 and 40 times as much backscatter as the ground around it. When the reflector is removed, the next three passes of these tracks give just 1.1 to 2.4 times as much.</p>
+<p>While SAR damage maps can help target humanitarian aid, reconstruction and field surveys, reliable change detection of structures smaller than a 10 m Sentinel-1 pixel remains elusive.<span class="citation" data-cites="dietrich2024 ballinger2024"><sup><a href="#ref-dietrich2024" role="doc-biblioref">1</a>,<a href="#ref-ballinger2024" role="doc-biblioref">2</a></sup></span> Dietrich et al.&nbsp;keep only severe labels “to maximize the chances that these damages produce discernible changes in the SAR imagery”, and report labels missed on their Chernihiv map, “likely because the affected building volume was too small to be visible at Sentinel-1 resolution”.<span class="citation" data-cites="dietrich2024"><sup><a href="#ref-dietrich2024" role="doc-biblioref">1</a></sup></span> Ballinger likewise names Sentinel-1 pixel resolution as a constraint for detecting damage to small structures.<span class="citation" data-cites="ballinger2024"><sup><a href="#ref-ballinger2024" role="doc-biblioref">2</a></sup></span></p>
+<p>We measure how much a small structure must shift its pixel before Sentinel-1 detects it. At 50 random points within 4 km of the reflector, we inject changes of known size and test if they are detected by Sentinel-1. A pixel’s limit, the change size detected half the time, is 1.7 dB. In general, a loss is detected this often only where a structure’s contrast with its surroundings is at least its pixel’s limit.</p>
+<p>Readers can drive four kinds of outcomes using these results:</p>
+<ul>
+<li><strong>Planning field work.</strong> Before any damage, use free radar to find places where contrast is under the pixel’s limit. Most losses there would go undetected, so send field teams or costly imagery there first. These places hold 63% of injected losses and 86% of missed losses.</li>
+<li><strong>Reporting results.</strong> In these places, report “no change detected” as unknown, not as intact. Only 14% of injected losses are detected there.</li>
+<li><strong>Building maps.</strong> Average two radar tracks instead of requiring both to agree. At equal false alarms, averaging detects 38% of one-track 2 dB changes, not 15%.</li>
+<li><strong>Testing maps.</strong> Score these places separately, since our test misses most losses there. Where contrast is more than 1 dB over the limit, 88% of losses are detected.</li>
+</ul>
+<div id="fig-site" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Circular satellite crop of Taganga bay, Colombia, with the town on its east shore and the circled site on the hill to the east. A scale bar marks 1 km and a globe inset marks northern Colombia.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-site-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/site-optical.png" class="img-fluid figure-img" alt="Circular satellite crop of Taganga bay, Colombia, with the town on its east shore and the circled site on the hill to the east. A scale bar marks 1 km and a globe inset marks northern Colombia.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-site-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The site (circled) just east of Taganga on Colombia’s Caribbean coast, 19 September 2026 (Sentinel-2 true color, 10 m). The Caribbean Sea fills the west. Clouds and their shadows cover part of the northeast. The inset globe marks the location.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="the-hill-noise-and-changes-that-clear-it" class="level2">
+<h2 class="anchored" data-anchor-id="the-hill-noise-and-changes-that-clear-it">The hill: noise, and changes that clear it</h2>
+<p>A SAR sensor sends microwave pulses at the ground and records the echo, called backscatter. The resulting image is composed of 10 m pixels. Each pixel blends the backscatter from about 20 × 22 m of ground (the radar resolution), so neighboring pixels share backscatter. We give a pixel’s value in decibels (dB). +3 dB is about twice the backscatter power, +10 dB ten times. SAR change detection compares these values between passes (satellite flyovers) over the same site. Sentinel-1 passes over the hill on three tracks (orbit paths), numbered 142, 77 and 69 (<a href="#a1">Appendix A1</a>). Sentinel-1 records two versions of the backscatter, called VV (sent and received vertically) and VH (sent vertically, received horizontally). Unless noted, we use VV.</p>
+<section id="rain" class="level3">
+<h3 class="anchored" data-anchor-id="rain">Rain</h3>
+<p>On 2 February 2026, heavy rain falls on Santa Marta, about 3.2 km from Taganga. Radio Nacional quotes official reports of 130.7 mm for the city in the 24 h from 07:00 that morning.<span class="citation" data-cites="radionacional2026"><sup><a href="#ref-radionacional2026" role="doc-biblioref">3</a></sup></span> In Open-Meteo’s archive, the ECMWF IFS model estimates 240.8 mm in a land grid cell about 4.2 km from the site. The ERA5 reanalysis estimates 23.8 mm in the grid cell that holds the site (<a href="#fig-rain" class="quarto-xref">Figure&nbsp;2</a>; <a href="#a2">Appendix A2</a>). With no gauge on the hill then, we take the largest value to test the strongest case for rain.</p>
+<div id="fig-rain" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Line chart of daily rain in mm over 2024 to 2026 from two sources. ERA5, in light blue, has more tall spikes than the IFS model, in dark blue, and 3 of its days run off the top of the axis at 60 mm. One IFS day, in February 2026, also runs off the top. Two gray bands mark the same days in 2024 and 2025, and a gold band at the right edge marks the study window.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-rain-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/rain-daily.png" class="img-fluid figure-img" alt="Line chart of daily rain in mm over 2024 to 2026 from two sources. ERA5, in light blue, has more tall spikes than the IFS model, in dark blue, and 3 of its days run off the top of the axis at 60 mm. One IFS day, in February 2026, also runs off the top. Two gray bands mark the same days in 2024 and 2025, and a gold band at the right edge marks the study window.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-rain-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Daily rain at the site, January 2024 to November 2026, from two sources through Open-Meteo: the ECMWF IFS model (dark blue, one grid cell 4.2 km from the site) and the ERA5 reanalysis (light blue, the grid cell that holds the site). The axis stops at 60 mm. IFS passes it only on 2 February 2026 (241 mm). ERA5 passes it on 3 days, the largest 145 mm on 27 November 2024. Officials report 130.7 mm of city rain from 07:00 on 2 February to 07:00 on 3 February.<span class="citation" data-cites="radionacional2026"><sup><a href="#ref-radionacional2026" role="doc-biblioref">3</a></sup></span> The gray bands mark 25 September to 23 November in 2024 and 2025; the gold band is the same days in 2026, the study window. Both series end on 22 November.
+</figcaption>
+</figure>
+</div>
+<p>On the first pass after the storm, the ground 20–50 m around the reflector (the ring) shifts by +1.73 dB on track 77 and +0.64 dB on track 69 from the pass before (<a href="#fig-dem" class="quarto-xref">Figure&nbsp;4</a>; <a href="#fig-ring-shift" class="quarto-xref">Figure&nbsp;3</a>). Dry pairs, with under 1 mm of modeled rain in the 72 h before each pass, shift as much in 2 of 22 on 77 and 9 of 27 on 69.</p>
+<p>At 71 random points within 4.1 km of the reflector, the effect of rain is small on average. On tracks 142 and 77, a pair is wet when 20 mm or more of modeled rain falls in the 72 h before the later pass. A point’s VV shifts by 0.15–0.26 dB more, on average, in wet pairs than in dry pairs.</p>
+<p>The hill’s soil does in fact wet. Three samples following 3 mm of gauged rain give an average volumetric water content (water’s share of soil volume) of 0.134 m³/m³, versus 0.011 m³/m³ two days before.</p>
+<div id="fig-ring-shift" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Three stacked panels over 2024 to 2026, for VV, VH and the cross-pol ratio. In each, a gray band with a darker middle and a thin median line stays within about minus 2 and plus 2 dB, and maroon dots in three shades lie outside it. The largest dot in each panel is labeled with its value. A small blue triangle at the top of each panel marks the 2 February 2026 storm.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-ring-shift-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/ring-shift.png" class="img-fluid figure-img" alt="Three stacked panels over 2024 to 2026, for VV, VH and the cross-pol ratio. In each, a gray band with a darker middle and a thin median line stays within about minus 2 and plus 2 dB, and maroon dots in three shades lie outside it. The largest dot in each panel is labeled with its value. A small blue triangle at the top of each panel marks the 2 February 2026 storm.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ring-shift-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Shifts (each pass minus its track’s median) in the ring (the ground 20–50 m around the reflector), 402 passes, January 2024 to 19 November 2026: VV, VH and the cross-pol ratio (VH minus VV). The bands and median line summarize the passes in a 75-day window. Dots are passes outside the light band. Track 77 (darkest) is nearest head-on. Gold marks the study window (25 September to 23 November 2026), gray the same days in earlier years. The blue triangle marks the 2 February 2026 storm.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="ground-area" class="level3">
+<h3 class="anchored" data-anchor-id="ground-area">Ground area</h3>
+<p>Beyond 30 m, more ground dilutes a change at one structure (<a href="#fig-cell-size" class="quarto-xref">Figure&nbsp;5</a>; <a href="#a3">Appendix A3</a>). We compare the brightest pixel (the brightest touching an 8 m reflector circle) with squares from 30 m to 4 ha, averaged in power. Each shift is set against a pass-to-pass band. This band shows typical variation and covers 95% of shifts between consecutive passes before the reflector’s placement. Removing the reflector shifts the brightest pixel by −10.6 dB, far outside its 3.9 dB band.</p>
+<div id="fig-dem" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Hillshade map of the hill with contour lines, 500 m wide. A green ring surrounds a gray square (the 30 m elevation pixel), a purple outline (the radar resolution) and, at the center, a gold reflector triangle with a small caret on its uphill side. Small triangles on the ring, one on the west side labeled 77 and one on the east side labeled 142 and 69, mark the bearings to the satellite. A double-headed arrow at the upper left runs between the words uphill and Taganga.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-dem-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/dem-site.png" class="img-fluid figure-img" alt="Hillshade map of the hill with contour lines, 500 m wide. A green ring surrounds a gray square (the 30 m elevation pixel), a purple outline (the radar resolution) and, at the center, a gold reflector triangle with a small caret on its uphill side. Small triangles on the ring, one on the west side labeled 77 and one on the east side labeled 142 and 69, mark the bearings to the satellite. A double-headed arrow at the upper left runs between the words uphill and Taganga.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-dem-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: The site on an elevation hillshade (SRTM, 20 m contours), at true scale except the reflector symbol. Around the reflector are the radar resolution (the ground one pixel blends), a 30 m elevation pixel and the ring (the ground 20–50 m around the reflector). Triangles on the ring mark the bearing to the satellite. Local incidence (the angle between the radar beam and the line normal to the ground; 0° is head-on) is 17° on track 77 (nearest head-on), 57° on 142 and 70° on 69.
+</figcaption>
+</figure>
+</div>
+<p>Over 1 ha, the shift is only −0.4 dB, inside a 1.3 dB band. Zooming out gives a steadier picture, but a single small change tends to get lost in it.</p>
+<p>The reflector is an exception, shifting its pixel by more than 10 dB. No dated change at a structure passes 2.5 dB. The reflector’s shift remains outside the band up to 4 ha on track 142 and 1 ha on track 69. The February storm follows the opposite pattern. On track 77, its shift is outside the band only at 4 ha (+2.1 dB against 1.1 dB).</p>
+<p>For the reflector, a 30 m square does about as well as the brightest pixel. The brightest pixel’s band is still wide, about 4 dB. We therefore compare up to six months of passes on each side of a change.</p>
+<div id="fig-cell-size" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two panels of dots over five ground areas, each dot drawn on a gray box. On the left the size of the shift falls with area, from 10.6 dB at the brightest pixel to 0.2 dB at 4 ha, and only the first two dots are filled. On the right the shift increases with area, from 0.2 dB to 2.1 dB, while the boxes get shorter from 30 m on, and only the 4 ha dot is filled.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-cell-size-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/cell-size.png" class="img-fluid figure-img" alt="Two panels of dots over five ground areas, each dot drawn on a gray box. On the left the size of the shift falls with area, from 10.6 dB at the brightest pixel to 0.2 dB at 4 ha, and only the first two dots are filled. On the right the shift increases with area, from 0.2 dB to 2.1 dB, while the boxes get shorter from 30 m on, and only the 4 ha dot is filled.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cell-size-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: The reflector’s removal (left, track 142) and the storm of 2 February 2026 (right, track 77) over five ground areas, Sentinel-1 VV. Each dot is the shift between two passes in one area: the brightest pixel, a square centered on the reflector (averaged in power) or the ring (the ground 20–50 m around it). Each gray box is the pass-to-pass band (95% of shifts between consecutive passes, January 2024 to 22 September 2026, before the reflector’s placement).
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="the-limit-changes-of-known-size" class="level2">
+<h2 class="anchored" data-anchor-id="the-limit-changes-of-known-size">The limit: changes of known size</h2>
+<p>To measure a single pixel’s detection limit, we inject (add by computer) changes of known size and try to detect them. We use 50 points drawn at random in two areas with houses, a forested slope near the reflector and a scrub hillside 3.6–3.8 km away. At each point we follow the brightest pixel touching an 8 m circle on it (<a href="#a1">Appendix A1</a>).</p>
+<p>On tracks 142 and 77, we inject a change into each point’s VV series from a random date on, up or down, at 20 dates per series. The shift is the mean of up to six months after this date minus up to six months before, after removing each calendar month’s mean and shared noise among 38 steady points (those whose backscatter varies least) on each pass.</p>
+<p>A pixel’s noise is how much the same before-and-after difference varies when we pick other dates. At buildings and oil tanks where nothing visibly changes, the difference varies 1.4 times as much as this measure predicts. We therefore multiply each pixel’s noise by 1.4. We chose this number without using the 50 random points, so their false alarms (detections where nothing changed) are a fair test of it.</p>
+<p>We also draw 18 structures at random in these areas and at the nearby port of Santa Marta, and date their changes on Google Earth. The 11 labeled buildings are those in the two areas with one dated change (8) or none visible (3). Their median noise, 0.58 dB, is close to the points’ 0.62 dB.</p>
+<p>Google’s Open Buildings model estimates a footprint for 9 of the 11 buildings, ranging from 24 to 273 m².<span class="citation" data-cites="sirko2021"><sup><a href="#ref-sirko2021" role="doc-biblioref">4</a></sup></span> All 9 are smaller in area than the radar resolution (20 × 22 m), and 5 are smaller than one 10 m Sentinel-1 pixel.</p>
+<p>The limit (the injected change detected half the time) across all points is 1.7 dB. In the noisiest third of pixels, it is 2.5 dB. At 3 dB, the detection rate is 89%. With no change, 2.8% of dates raise a false alarm (<a href="#fig-injection" class="quarto-xref">Figure&nbsp;6</a>).</p>
+<p>Detection follows the size of a change relative to the pixel’s limit. At 0.5–1, 1–1.5 and 1.5–2 times this limit, 21%, 63% and 91% of changes are detected. Removing the shared noise among the steady points on each pass, including area-wide rain, changes the limit little, from 1.75 to 1.71 dB.</p>
+<div id="fig-injection" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Line chart of the share of dates detected against the injected change in dB. The line rises from 3% at 0 dB to 99% at 5 dB and crosses 50% near 1.7 dB. From 0.5 dB up, a line for the quietest third of pixels runs above it and a line for the noisiest third below it; at 2 dB they reach 87% and 32%.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-injection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/injection-rate.png" class="img-fluid figure-img" alt="Line chart of the share of dates detected against the injected change in dB. The line rises from 3% at 0 dB to 99% at 5 dB and crosses 50% near 1.7 dB. From 0.5 dB up, a line for the quietest third of pixels runs above it and a line for the noisiest third below it; at 2 dB they reach 87% and 32%.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-injection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6: Share of random dates on which a change of known size is detected, from 0 to 5 dB. A 0 dB change gives the false-alarm rate. The limit (the change detected half the time) is marked. The thin lines show the quietest and noisiest thirds of pixels. By area, a 2 dB change is detected on 76% of dates on the forested slope near the reflector and on 48% on the scrub hillside, with false alarms of 2.8% and 2.9%. The nearer pixels are quieter, with a median noise of 0.56 dB against 0.74 dB.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="two-checks-labeled-changes-and-the-reflector" class="level2">
+<h2 class="anchored" data-anchor-id="two-checks-labeled-changes-and-the-reflector">Two checks: labeled changes and the reflector</h2>
+<p>Of 9 dated, testable changes at the 18 structures, one is detected. The other 8 shift their pixel by less than 1.7 dB. A new house is constructed. A roof breaks into pieces. Neither is detected. A building that visibly changes can leave no detectable shift in its pixel.</p>
+<p>The single detection is a constructed addition to an existing house, +2.4 dB on track 77 in a quiet pixel. The broken roof shifts its pixel up by at most 1.6 dB and is not detected (<a href="#a4">Appendix A4</a>). We also run the same before-and-after comparison 24 times at buildings and oil tanks where nothing visibly changes. The test detects a change twice, both at the port. We had used these comparisons to adjust the test, so they are not a fair measure of its false-alarm rate. The random points do give a fair measure, at 2.8%.</p>
+<p>On the aimed tracks 142 and 69, the reflector’s contrast with the ring (its brightest pixel minus the ring) is 10–16 dB while in place, and at most 4 dB before (<a href="#fig-reflector" class="quarto-xref">Figure&nbsp;7</a>). On track 77, from behind the reflector, this contrast stays between 1.9 and 5.4 dB throughout. On the three passes of the aimed tracks after the removal, contrast with the ring is 0.6–3.8 dB. Of tracks 142 and 77, only 142 detects the removal. Here the stronger single track does better than requiring both. Neither check measures the limit, as no authentic change here has a known size near 1.7 dB.</p>
+<div id="fig-reflector" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Line chart of contrast with the ring in dB from August to November 2026 for three radar tracks, with gray lines for five logged changes; the control track is dotted. The two aimed tracks jump from under 4 dB to between 10 and 16 dB in late September and stay there until mid November, then drop to between 0.6 and 3.8 dB; the control track stays between 1.9 and 5.4 dB.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-reflector-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/reflector-contrast.png" class="img-fluid figure-img" alt="Line chart of contrast with the ring in dB from August to November 2026 for three radar tracks, with gray lines for five logged changes; the control track is dotted. The two aimed tracks jump from under 4 dB to between 10 and 16 dB in late September and stay there until mid November, then drop to between 0.6 and 3.8 dB; the control track stays between 1.9 and 5.4 dB.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-reflector-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7: Contrast with the ring (the brightest pixel minus the ground 20–50 m around the reflector) on each pass, 15 August to 25 November 2026, Sentinel-1 VV. Tracks 142 and 69 are aimed at the reflector. Track 77 (dotted) is the control (not aimed). It is nearest head-on, so its contrast is not like for like with theirs. Gray lines mark logged changes at the reflector.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="which-building-losses-can-be-detected" class="level2">
+<h2 class="anchored" data-anchor-id="which-building-losses-can-be-detected">Which building losses can be detected</h2>
+<p>A dB limit (the change detected half the time) alone does not determine whether a given building’s loss can be detected. In this study, the deciding factor is how much brighter the building is than its surroundings, measured against its pixel’s noise.</p>
+<p>A 1.7 dB fall at a structure removes a third of its pixel’s backscatter. A completely demolished building can remove from a pixel only what brightness it added while intact. We take a building’s surroundings level as the median of the brightest pixel in each of eight more 8 m circles, 32 m away. A building’s contrast with its surroundings is its pixel minus this level. If a demolition leaves the building ground similar to its surroundings, the pixel falls no lower than the surroundings level. We call a fall to this level a total loss.</p>
+<p>This argument covers total loss only, since partial damage can also raise backscatter.<span class="citation" data-cites="dietrich2024 ballinger2024"><sup><a href="#ref-dietrich2024" role="doc-biblioref">1</a>,<a href="#ref-ballinger2024" role="doc-biblioref">2</a></sup></span> We observe no building demolition. We do observe one structure’s removal: the reflector. On the first track 142 pass after removal, the pixel is 0.6 dB brighter than the ring but 1.9 dB darker than the median of its surroundings. Before the reflector’s placement, nine passes in ten ranged from 2.0 dB darker than this median to 2.7 dB brighter. We cannot say why from one pass.</p>
+<p>From random dates we inject a total loss into the three buildings with no visible change. Depending on the building, this loss is detected on 0–70% of dates. We also try a second, darker measure of the surroundings using the lower quartile of the same eight pixels, between the second and third darkest. With this adjustment, the range is 30–100% of dates. An injected 2 dB change in the three together is detected on 84%. Even a total loss can go undetected.</p>
+<div id="fig-loss" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Dot chart on a dB axis with eleven rows, one per building. Each row has a dark and a light dot joined by a line, and an upright mark. Two dark dots and seven light dots are filled, to the right of their mark. In the top row both dots are more than 4 dB, far right of the mark. In the bottom row the mark is near 7 dB, far right of both dots.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-loss-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/loss-contrast.png" class="img-fluid figure-img" alt="Dot chart on a dB axis with eleven rows, one per building. Each row has a dark and a light dot joined by a line, and an upright mark. Two dark dots and seven light dots are filled, to the right of their mark. In the top row both dots are more than 4 dB, far right of the mark. In the bottom row the mark is near 7 dB, far right of both dots.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-loss-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8: Contrast with surroundings and limit for the labeled buildings, Sentinel-1 VV, one row per building. Dots give the standing building’s contrast, with the surroundings taken as their median (dark) or by the second measure (light). The upright mark is the limit (the change in this pixel detected half the time). Where a dot is filled, a loss of backscatter can be detected half the time. Where it is open, losing all that the building adds is detected less than half the time. Each row takes the track where the light-dot contrast most exceeds, or comes closest to, the limit. Every row is on track 77 except the one marked track 69. A changed building’s noise comes from passes on both sides of its change. On tracks 142 and 77 alone, 2 and 6 buildings reach their limit. Noise from standing passes only leaves these totals the same and changes some of the buildings.
+</figcaption>
+</figure>
+</div>
+<p>For a 1.7 dB fall detected half the time, a building 10 dB brighter than its surroundings must lose 36% of its backscatter. At 3 dB brighter, 65%. With each building’s own noise and the median surroundings, 2 of 11 buildings can reach their limit by losing backscatter on at least one of the three tracks. With the second measure, 7 can. On their best track, they need to lose 27–86% of their backscatter. For the other 4–9, losing everything they add is detected less than half the time on each track.</p>
+<p>This study does not find one decibel value that holds for every building. Instead, whether a loss is detected depends on the pixel’s noise and on how much brighter the building is than its surroundings. If the ground left after a loss matches the surroundings, the loss is detected half the time only where the building’s contrast with them is at least its pixel’s limit (<a href="#fig-loss" class="quarto-xref">Figure&nbsp;8</a>). This rule can be tested on labeled damage maps because neither the contrast nor the limit needs a damage label. Missed detections should concentrate where contrast is under the limit.</p>
+</section>
+<section id="no-change-detected" class="level2">
+<h2 class="anchored" data-anchor-id="no-change-detected">‘No change detected’</h2>
+<p>Requiring two tracks to agree misses most changes that appear on only one. With 2 dB injected into one track, the stronger track detects it 49% of the time; this rate is 15% when requiring detection on both tracks, with the same rate of false alarms. Averaging the two tracks detects the 2 dB injection 38% of the time. When both tracks carry the 2 dB change, all three ways of combining the tracks detect it on 72–83% of dates. The average is highest. Taking the stronger track is a form of Ballinger’s rule (<a href="#a5">Appendix A5</a>).<span class="citation" data-cites="ballinger2024"><sup><a href="#ref-ballinger2024" role="doc-biblioref">2</a></sup></span></p>
+<p>“No change detected” does not mean a building is intact. At the 50 random points, we take contrast (how much brighter than its surroundings) and limit (change detected half the time) from early passes and use the second measure. Under the limit, a later injected total loss is detected 14% of the time. More than 1 dB over it, the rate is 88%. Over all injected dates, the rate is 37% (<a href="#a6">Appendix A6</a>). Pixels whose contrast is under their limit hold 63% of the injected dates and 86% of the missed losses. Before any damage, users can use free radar to find where a loss would likely go undetected, and send field teams or costly imagery there first.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<div id="refs" class="references csl-bib-body" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-dietrich2024" class="csl-entry" role="listitem">
+<div class="csl-left-margin">1. </div><div class="csl-right-inline">Dietrich, O. <em>et al.</em> <a href="https://doi.org/10.1038/s43247-025-02183-7">An open-source tool for mapping war destruction at scale in <span>Ukraine</span> using <span>Sentinel-1</span> time series</a>. <em>Communications Earth &amp; Environment</em> <strong>6</strong>, 215 (2025).</div>
+</div>
+<div id="ref-ballinger2024" class="csl-entry" role="listitem">
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">Ballinger, O. <a href="https://doi.org/10.1016/j.rse.2025.115025">Open access battle damage detection via pixel-wise <span>T-Test</span> on <span>Sentinel-1</span> imagery</a>. <em>Remote Sensing of Environment</em> <strong>331</strong>, 115025 (2025).</div>
+</div>
+<div id="ref-radionacional2026" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">Perez, L. <a href="https://radionacional.co/noticias-colombia/lluvias-en-santa-marta-declaran-calamidad-publica-por-emergencias">Lluvias en <span>Santa Marta</span>: <span>Declaran</span> calamidad p<span>ú</span>blica por emergencias</a>. (2026).</div>
+</div>
+<div id="ref-sirko2021" class="csl-entry" role="listitem">
+<div class="csl-left-margin">4. </div><div class="csl-right-inline">Sirko, W. <em>et al.</em> Continental-scale building detection from high resolution satellite imagery. (2021) doi:<a href="https://doi.org/10.48550/arXiv.2107.12283">10.48550/arXiv.2107.12283</a>.</div>
+</div>
+<div id="ref-raml2026" class="csl-entry" role="listitem">
+<div class="csl-left-margin">5. </div><div class="csl-right-inline">Raml, B., Wagner, W., Bauer-Marschallinger, B., Melzer, T. &amp; Vreugdenhil, M. <a href="https://doi.org/10.1109/TGRS.2026.3749045"><span>Sentinel-1</span> soil moisture retrievals in subsurface scattering areas</a>. <em>IEEE Transactions on Geoscience and Remote Sensing</em> <strong>64</strong>, 4420719 (2026).</div>
+</div>
+</div>
+<!-- appendix: built by build_appendix.py; do not edit by hand -->
+</section>
+<section id="appendix" class="level2">
+<h2 class="anchored" data-anchor-id="appendix">Appendix</h2>
+<section id="a1" class="level3">
+<h3 class="anchored" data-anchor-id="a1">A1. Data and methods</h3>
+<table class="caption-top table">
+<caption>A1a. Data sets. Soil is sampled only at the reflector plot, so how closely the ground at the points matches it is untested.</caption>
+<colgroup>
+<col style="width: 26%">
+<col style="width: 8%">
+<col style="width: 66%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Set</th>
+<th>Count</th>
+<th>Make-up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Points for injected changes</td>
+<td>50</td>
+<td>25 on a forested slope 94–413 m from the reflector; 25 on a scrub hillside 3.6–3.8 km away. At least 16 have no building within 30 m, and at least 2 include a building that changed</td>
+</tr>
+<tr class="even">
+<td>Points the soil moisture mask of Raml et al.&nbsp;drops<span class="citation" data-cites="raml2026"><sup><a href="#ref-raml2026" role="doc-biblioref">5</a></sup></span></td>
+<td>70</td>
+<td>of 71, including all 50 used for injected changes. Their correlation cut, run on our 10 m series</td>
+</tr>
+<tr class="odd">
+<td>Points for the rain effect</td>
+<td>71</td>
+<td>37 on built-up ground, 34 on other cover (ESA WorldCover 2021)</td>
+</tr>
+<tr class="even">
+<td>Structures drawn at random and labeled</td>
+<td>18</td>
+<td>12 in the two areas with houses, 6 at the port of Santa Marta</td>
+</tr>
+<tr class="odd">
+<td>With a dated change</td>
+<td>10</td>
+<td>7 with no visible change; 1 that keeps changing</td>
+</tr>
+<tr class="even">
+<td>Dated and testable</td>
+<td>9</td>
+<td>enough passes on both sides of the date gap</td>
+</tr>
+<tr class="odd">
+<td>Labeled buildings (loss)</td>
+<td>11</td>
+<td>8 with a dated change, 3 with none visible</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A1b. Site and soil.</caption>
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Quantity at the reflector plot</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Elevation (SRTM)</td>
+<td>98 m</td>
+</tr>
+<tr class="even">
+<td>Slope, downhill compass bearing (SRTM)</td>
+<td>25°, 284°</td>
+</tr>
+<tr class="odd">
+<td>Depth to rock</td>
+<td>mean 2.7 cm, 1.6–3.5 cm (9 probes)</td>
+</tr>
+<tr class="even">
+<td>Stone share by mass, over a 3 mm sieve</td>
+<td>34–45%</td>
+</tr>
+<tr class="odd">
+<td>Dry bulk density</td>
+<td>0.97–1.18 g/cm³</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A1c. Radar tracks. Incidence is measured from the vertical on flat ground; local incidence from the line normal to the slope.</caption>
+<colgroup>
+<col style="width: 12%">
+<col style="width: 22%">
+<col style="width: 22%">
+<col style="width: 16%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Track</th>
+<th>Orbit direction</th>
+<th>Pass time (UTC)</th>
+<th>Incidence</th>
+<th>Local incidence at the plot</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>142</td>
+<td>descending</td>
+<td>about 10:48</td>
+<td>32°</td>
+<td>57°</td>
+</tr>
+<tr class="even">
+<td>77</td>
+<td>ascending</td>
+<td>about 23:07</td>
+<td>36°</td>
+<td>17°</td>
+</tr>
+<tr class="odd">
+<td>69</td>
+<td>descending</td>
+<td>about 10:40</td>
+<td>46°</td>
+<td>70°</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A1d. Detection rule.</caption>
+<colgroup>
+<col style="width: 22%">
+<col style="width: 78%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Part of the test</th>
+<th>Setting</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Data</td>
+<td>Sentinel-1 IW GRD, VV, sigma-nought in dB, terrain-corrected with the SRTM 30 m elevation model; no radiometric terrain flattening</td>
+</tr>
+<tr class="even">
+<td>Value of a point</td>
+<td>brightest pixel in a circle of radius 8 m, which can differ between passes. A power average of the same pixels gives a limit of 1.6 dB, against 1.7 dB</td>
+</tr>
+<tr class="odd">
+<td>Shared noise</td>
+<td>subtract the noise that 38 steady points share on each pass, none within 30 m of the target. Limit with it removed and kept: 1.71 and 1.75 dB; false alarms 2.8% and 3.1%</td>
+</tr>
+<tr class="even">
+<td>Season</td>
+<td>subtract the series’ mean for each calendar month</td>
+</tr>
+<tr class="odd">
+<td>Shift</td>
+<td>mean of up to 182 days after the change minus up to 182 days before</td>
+</tr>
+<tr class="even">
+<td>Noise</td>
+<td>standard deviation of the same difference elsewhere in the series (at least 10 positions), times 1.41</td>
+</tr>
+<tr class="odd">
+<td>Noise multiplier</td>
+<td>set on 48 comparisons without change</td>
+</tr>
+<tr class="even">
+<td>Change tested for</td>
+<td>0.5–2 dB, up or down</td>
+</tr>
+<tr class="odd">
+<td>Detection</td>
+<td>data at least twice as likely under a change as under none; with several tracks, each carries a change with probability 0.5</td>
+</tr>
+<tr class="even">
+<td>Injected changes</td>
+<td>0.5–5 dB at 20 random dates per series, tracks 142 and 77</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Data and code.</strong> Sentinel-1 GRD images come from the Copernicus program through the <a href="https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD">Google Earth Engine collection COPERNICUS/S1_GRD</a>. Rain comes from the <a href="https://open-meteo.com/">Open-Meteo</a> archive and land cover from <a href="https://esa-worldcover.org/">ESA WorldCover 2021</a>. Building footprints come from <a href="https://sites.research.google/gr/open-buildings/">Google Open Buildings v3</a>. Building changes are judged by eye from Google Earth images. The code, labels and soil samples are not yet public.</p>
+</section>
+<section id="a2" class="level3">
+<h3 class="anchored" data-anchor-id="a2">A2. Rain</h3>
+<table class="caption-top table">
+<caption>A2a. Sources for the storm. ECMWF IFS and ERA5 come through Open-Meteo.</caption>
+<colgroup>
+<col style="width: 24%">
+<col style="width: 18%">
+<col style="width: 36%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Rain on 2 February 2026 (mm)</th>
+<th>Place</th>
+<th>Largest other day since 2024</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Official city reports<span class="citation" data-cites="radionacional2026"><sup><a href="#ref-radionacional2026" role="doc-biblioref">3</a></sup></span></td>
+<td>130.7</td>
+<td>Santa Marta, 07:00 on 2 February to 07:00 on 3 February</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>ECMWF IFS</td>
+<td>240.8</td>
+<td>one grid cell 4.2 km from the site</td>
+<td>44.4 mm, 1 November 2024</td>
+</tr>
+<tr class="odd">
+<td>ERA5</td>
+<td>23.8</td>
+<td>the grid cell that holds the site</td>
+<td>144.9 mm, 27 November 2024</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A2b. VV shift of the ground ring, 20–50 m around the reflector, across the storm. A dry pair has under 1 mm of modeled rain in the 72 h before each pass. Track 142 is left out, since its pass on 2 February comes before the modeled downpour. The following pair ends on the next pass, 9 February.</caption>
+<colgroup>
+<col style="width: 10%">
+<col style="width: 22%">
+<col style="width: 20%">
+<col style="width: 28%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Track</th>
+<th>Storm pair (2026)</th>
+<th>Ring shift (dB)</th>
+<th>Dry pairs shifting as much</th>
+<th>Following pair (dB)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>77</td>
+<td>28 Jan to 3 Feb</td>
+<td>+1.73</td>
+<td>2 of 22</td>
+<td>−2.07</td>
+</tr>
+<tr class="even">
+<td>69</td>
+<td>28 Jan to 3 Feb</td>
+<td>+0.64</td>
+<td>9 of 27</td>
+<td>+0.58</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A2c. How much more the VV value of a random point shifts between two passes after rain. The value is the mean size of the shift in wet pairs minus that in dry pairs. A wet pair has 20 mm or more of modeled rain in the 72 h before the later pass. The interval resamples pairs in blocks of five.</caption>
+<colgroup>
+<col style="width: 10%">
+<col style="width: 14%">
+<col style="width: 12%">
+<col style="width: 22%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Track</th>
+<th>Ground</th>
+<th>Points</th>
+<th>Pairs: dry, wet</th>
+<th>Wet minus dry (dB)</th>
+<th>95% interval (dB)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>142</td>
+<td>built-up</td>
+<td>37</td>
+<td>62, 31</td>
+<td>0.26</td>
+<td>0.15–0.41</td>
+</tr>
+<tr class="even">
+<td>142</td>
+<td>other</td>
+<td>34</td>
+<td>62, 31</td>
+<td>0.15</td>
+<td>0.05–0.27</td>
+</tr>
+<tr class="odd">
+<td>77</td>
+<td>built-up</td>
+<td>37</td>
+<td>79, 43</td>
+<td>0.23</td>
+<td>0.13–0.33</td>
+</tr>
+<tr class="even">
+<td>77</td>
+<td>other</td>
+<td>34</td>
+<td>79, 43</td>
+<td>0.17</td>
+<td>0.07–0.27</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A2d. Volumetric water content of the soil at three positions in the reflector plot (m³/m³), from gravimetric bags and the bulk density of each position.</caption>
+<thead>
+<tr class="header">
+<th>Date (2026)</th>
+<th>Probe position</th>
+<th>Uphill</th>
+<th>Downhill</th>
+<th>Site mean</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>12 October</td>
+<td>0.072</td>
+<td>0.143</td>
+<td>0.111</td>
+<td>0.109</td>
+</tr>
+<tr class="even">
+<td>29 October</td>
+<td>0.057</td>
+<td>0.111</td>
+<td>0.241</td>
+<td>0.136</td>
+</tr>
+<tr class="odd">
+<td>31 October</td>
+<td>0.049</td>
+<td>0.043</td>
+<td>0.128</td>
+<td>0.073</td>
+</tr>
+<tr class="even">
+<td>2 November</td>
+<td>0.019</td>
+<td>0.012</td>
+<td>0.001</td>
+<td>0.011</td>
+</tr>
+<tr class="odd">
+<td>4 November</td>
+<td>0.135</td>
+<td>0.134</td>
+<td>0.134</td>
+<td>0.134</td>
+</tr>
+<tr class="even">
+<td>6 November</td>
+<td>0.091</td>
+<td>0.076</td>
+<td>0.060</td>
+<td>0.075</td>
+</tr>
+<tr class="odd">
+<td>8 November</td>
+<td>0.033</td>
+<td>0.039</td>
+<td>0.036</td>
+<td>0.036</td>
+</tr>
+<tr class="even">
+<td>10 November</td>
+<td>0.024</td>
+<td>0.010</td>
+<td>0.016</td>
+<td>0.017</td>
+</tr>
+<tr class="odd">
+<td>12 November</td>
+<td>0.000</td>
+<td>0.012</td>
+<td>0.007</td>
+<td>0.006</td>
+</tr>
+<tr class="even">
+<td>13 November</td>
+<td>0.002</td>
+<td>0.011</td>
+<td>0.007</td>
+<td>0.007</td>
+</tr>
+<tr class="odd">
+<td>16 November</td>
+<td>0.008</td>
+<td>0.003</td>
+<td>0.008</td>
+<td>0.006</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a3" class="level3">
+<h3 class="anchored" data-anchor-id="a3">A3. Ground area</h3>
+<table class="caption-top table">
+<caption>A3. Shift and pass-to-pass band (dB) by ground area, VV, for each event and track. Each entry gives the shift, then the band. The band is the size that 95% of shifts between consecutive passes stayed under before the reflector’s placement, the event’s own pair left out. A bold entry is outside its band. The ring here is averaged in power, and in table A2b in dB, so the two give different storm shifts.</caption>
+<colgroup>
+<col style="width: 20%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ground area</th>
+<th>Removal, 142</th>
+<th>Placement, 142</th>
+<th>Placement, 69</th>
+<th>Storm, 77</th>
+<th>Storm, 69</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Brightest pixel</td>
+<td><strong>−10.6 / 3.9</strong></td>
+<td><strong>+12.9 / 3.9</strong></td>
+<td><strong>+11.5 / 3.7</strong></td>
+<td>+0.2 / 4.2</td>
+<td>+1.4 / 3.8</td>
+</tr>
+<tr class="even">
+<td>30 m</td>
+<td><strong>−6.2 / 2.6</strong></td>
+<td><strong>+9.1 / 2.6</strong></td>
+<td><strong>+10.0 / 2.9</strong></td>
+<td>+1.3 / 4.2</td>
+<td>+0.8 / 2.9</td>
+</tr>
+<tr class="odd">
+<td>1 ha</td>
+<td>−0.4 / 1.3</td>
+<td><strong>+2.2 / 1.3</strong></td>
+<td><strong>+1.9 / 1.4</strong></td>
+<td>+1.4 / 1.8</td>
+<td>+1.0 / 1.4</td>
+</tr>
+<tr class="even">
+<td>4 ha</td>
+<td>−0.2 / 0.8</td>
+<td><strong>+1.0 / 0.8</strong></td>
+<td>+0.6 / 0.9</td>
+<td><strong>+2.1 / 1.1</strong></td>
+<td>+0.8 / 0.9</td>
+</tr>
+<tr class="odd">
+<td>Ring, 20–50 m</td>
+<td>+0.4 / 1.4</td>
+<td>+0.1 / 1.4</td>
+<td>+0.4 / 1.4</td>
+<td>+1.6 / 2.0</td>
+<td>+0.4 / 1.4</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a4" class="level3">
+<h3 class="anchored" data-anchor-id="a4">A4. Labeled structures</h3>
+<table class="caption-top table">
+<caption>A4a. The labeled structures and their observed changes, VV. Track columns give the shift in dB, with the pixel’s noise in brackets, where this track can test the change. Slope: the forested slope. Scrub: the scrub hillside. Detection combines the tracks. The 18 structures were drawn at random. A change is dated only to the gap between two Google Earth images, so up to six months on each side of this gap are compared. Scrub 6, damaged between 5 and 16 December 2018, is in the noisiest third on both tracks. Its VV rises, so it cannot test how far a fall can go.</caption>
+<colgroup>
+<col style="width: 11%">
+<col style="width: 33%">
+<col style="width: 11%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Structure</th>
+<th>Change on Google Earth</th>
+<th>Date gap (days)</th>
+<th>Track 142</th>
+<th>Track 77</th>
+<th>Track 69</th>
+<th>Detected</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Slope 2</td>
+<td>new house</td>
+<td>380</td>
+<td>+0.8 (0.39)</td>
+<td>+0.9 (0.51)</td>
+<td>−0.2 (0.62)</td>
+<td>no</td>
+</tr>
+<tr class="even">
+<td>Slope 4</td>
+<td>house grows from one roof panel to four</td>
+<td>455</td>
+<td>–</td>
+<td>+0.5 (0.63)</td>
+<td>–</td>
+<td>no</td>
+</tr>
+<tr class="odd">
+<td>Slope 7</td>
+<td>addition to a house</td>
+<td>455</td>
+<td>–</td>
+<td>+2.4 (0.55)</td>
+<td>–</td>
+<td>yes</td>
+</tr>
+<tr class="even">
+<td>Slope 10</td>
+<td>no visible change</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>Slope 11</td>
+<td>foundation and woodwork appear</td>
+<td>462</td>
+<td>+0.1 (0.70)</td>
+<td>+0.7 (0.58)</td>
+<td>+0.4 (0.47)</td>
+<td>no</td>
+</tr>
+<tr class="even">
+<td>Slope 19</td>
+<td>brick foundation becomes a roofed house</td>
+<td>462</td>
+<td>+1.2 (1.26)</td>
+<td>−0.2 (0.61)</td>
+<td>+0.1 (0.99)</td>
+<td>no</td>
+</tr>
+<tr class="odd">
+<td>Scrub 1</td>
+<td>roof replaced or re-centered</td>
+<td>668</td>
+<td>−0.8 (0.34)</td>
+<td>−0.4 (0.51)</td>
+<td>–</td>
+<td>no</td>
+</tr>
+<tr class="even">
+<td>Scrub 4</td>
+<td>corrugated roof built</td>
+<td>455</td>
+<td>–</td>
+<td>+0.5 (1.82)</td>
+<td>–</td>
+<td>no</td>
+</tr>
+<tr class="odd">
+<td>Scrub 5</td>
+<td>no visible change</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>Scrub 6</td>
+<td>roof panel breaks into pieces (damage)</td>
+<td>11</td>
+<td>+1.6 (0.99)</td>
+<td>+0.9 (0.88)</td>
+<td>–</td>
+<td>no</td>
+</tr>
+<tr class="odd">
+<td>Scrub 8</td>
+<td>no visible change</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>Scrub 9</td>
+<td>roof keeps changing, no single date</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>Port 1</td>
+<td>oil tank appears</td>
+<td>309</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>not testable</td>
+</tr>
+<tr class="even">
+<td>Port 2</td>
+<td>no visible change (oil tank)</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>Port 3</td>
+<td>no visible change (oil tank)</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>Port 4</td>
+<td>canopies added over a loading rack</td>
+<td>178</td>
+<td>–</td>
+<td>−0.1 (0.86)</td>
+<td>–</td>
+<td>no</td>
+</tr>
+<tr class="odd">
+<td>Port 5</td>
+<td>no visible change (oil tank)</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="even">
+<td>Port 6</td>
+<td>no visible change (oil tank)</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A4b. Comparisons across a dated change beside comparisons at structures with no visible change, tracks 142 and 77, each track and comparison counted alone. Shift sizes are without sign. The noise multiplier was set on comparisons without change, so their detections cannot test false alarms.</caption>
+<colgroup>
+<col style="width: 11%">
+<col style="width: 18%">
+<col style="width: 12%">
+<col style="width: 11%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 11%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Area</th>
+<th>Kind of comparison</th>
+<th>Structures</th>
+<th>Comparisons</th>
+<th>Median shift (dB)</th>
+<th>Largest shift (dB)</th>
+<th>Detections</th>
+<th>Most times as likely under a change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Houses</td>
+<td>across a dated change</td>
+<td>8</td>
+<td>13</td>
+<td>0.84</td>
+<td>2.43</td>
+<td>1</td>
+<td>25.3</td>
+</tr>
+<tr class="even">
+<td>Houses</td>
+<td>no visible change</td>
+<td>3</td>
+<td>15</td>
+<td>0.39</td>
+<td>0.99</td>
+<td>0</td>
+<td>1.1</td>
+</tr>
+<tr class="odd">
+<td>Port</td>
+<td>across a dated change</td>
+<td>1</td>
+<td>1</td>
+<td>0.12</td>
+<td>0.12</td>
+<td>0</td>
+<td>0.6</td>
+</tr>
+<tr class="even">
+<td>Port</td>
+<td>no visible change</td>
+<td>3</td>
+<td>9</td>
+<td>0.94</td>
+<td>2.24</td>
+<td>2</td>
+<td>4.1</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A4c. Contrast and limit of the 11 labeled buildings, VV, on the track drawn in <a href="#fig-loss" class="quarto-xref">Figure&nbsp;8</a>. This is the track where lower-quartile contrast most exceeds, or comes closest to, the limit. Median and lower quartile name the measure of the surroundings. Backscatter to lose is the share of the building’s backscatter whose loss lowers its pixel by the limit. A dash means that losing everything it adds is detected less than half the time.</caption>
+<colgroup>
+<col style="width: 13%">
+<col style="width: 9%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 15%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Building</th>
+<th>Track</th>
+<th>Noise (dB)</th>
+<th>Limit (dB)</th>
+<th>Contrast, median (dB)</th>
+<th>Contrast, lower quartile (dB)</th>
+<th>Backscatter to lose, median</th>
+<th>Backscatter to lose, lower quartile</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Slope 2</td>
+<td>77</td>
+<td>0.51</td>
+<td>1.26</td>
+<td>0.9</td>
+<td>2.2</td>
+<td>–</td>
+<td>62%</td>
+</tr>
+<tr class="even">
+<td>Slope 4</td>
+<td>77</td>
+<td>0.63</td>
+<td>1.55</td>
+<td>−0.4</td>
+<td>1.5</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>Slope 7</td>
+<td>77</td>
+<td>0.55</td>
+<td>1.35</td>
+<td>2.1</td>
+<td>2.7</td>
+<td>70%</td>
+<td>57%</td>
+</tr>
+<tr class="even">
+<td>Slope 10</td>
+<td>77</td>
+<td>0.45</td>
+<td>1.13</td>
+<td>0.0</td>
+<td>1.4</td>
+<td>–</td>
+<td>86%</td>
+</tr>
+<tr class="odd">
+<td>Slope 11</td>
+<td>69</td>
+<td>0.47</td>
+<td>1.17</td>
+<td>−0.4</td>
+<td>2.1</td>
+<td>–</td>
+<td>61%</td>
+</tr>
+<tr class="even">
+<td>Slope 19</td>
+<td>77</td>
+<td>0.61</td>
+<td>1.50</td>
+<td>−0.1</td>
+<td>0.9</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>Scrub 1</td>
+<td>77</td>
+<td>0.51</td>
+<td>1.26</td>
+<td>−0.5</td>
+<td>3.4</td>
+<td>–</td>
+<td>47%</td>
+</tr>
+<tr class="even">
+<td>Scrub 4</td>
+<td>77</td>
+<td>1.82</td>
+<td>7.21</td>
+<td>0.7</td>
+<td>2.8</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>Scrub 5</td>
+<td>77</td>
+<td>0.48</td>
+<td>1.20</td>
+<td>4.2</td>
+<td>10.3</td>
+<td>39%</td>
+<td>27%</td>
+</tr>
+<tr class="even">
+<td>Scrub 6</td>
+<td>77</td>
+<td>0.88</td>
+<td>2.30</td>
+<td>−2.7</td>
+<td>1.6</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr class="odd">
+<td>Scrub 8</td>
+<td>77</td>
+<td>0.79</td>
+<td>2.01</td>
+<td>1.2</td>
+<td>2.8</td>
+<td>–</td>
+<td>78%</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a5" class="level3">
+<h3 class="anchored" data-anchor-id="a5">A5. Two tracks</h3>
+<table class="caption-top table">
+<caption>A5. Share of dates on which a 2 dB change is detected, by the rule that combines tracks 142 and 77, at 50 points. Each rule has its own threshold, set to raise false alarms on 2.8% of dates without change. The last row needs to know which track carries the change. With one threshold on both tracks and independent noise, requiring both detects a change on one track on at most about 17% of dates at any size. Measured on one track, pooled, it detects 16% at 3 dB and 16% at 5 dB.</caption>
+<colgroup>
+<col style="width: 32%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Rule</th>
+<th>2 dB on: track 142 only</th>
+<th>2 dB on: track 77 only</th>
+<th>2 dB on: one track, pooled</th>
+<th>2 dB on: both tracks</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stronger track</td>
+<td>47%</td>
+<td>51%</td>
+<td>49%</td>
+<td>72%</td>
+</tr>
+<tr class="even">
+<td>Average of the two</td>
+<td>37%</td>
+<td>40%</td>
+<td>38%</td>
+<td>83%</td>
+</tr>
+<tr class="odd">
+<td>Require both</td>
+<td>15%</td>
+<td>15%</td>
+<td>15%</td>
+<td>79%</td>
+</tr>
+<tr class="even">
+<td>Combined evidence, as in table A1d</td>
+<td>48%</td>
+<td>52%</td>
+<td>50%</td>
+<td>81%</td>
+</tr>
+<tr class="odd">
+<td>The changed track alone</td>
+<td>61%</td>
+<td>64%</td>
+<td>62%</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="a6" class="level3">
+<h3 class="anchored" data-anchor-id="a6">A6. Tests on later passes</h3>
+<table class="caption-top table">
+<caption>A6a. Tests on later passes. Each building is judged on the first half of its standing passes; the largest fall its surroundings allow is then injected into the second half. A case is one building on one track (8 buildings have records long enough). Compare the first column with the second, and the third with the fourth. The second and fourth are the scores from judging every case the same way. Under half means that the fall is detected on under half of dates. Noise is not corrected for record length.</caption>
+<colgroup>
+<col style="width: 16%">
+<col style="width: 22%">
+<col style="width: 18%">
+<col style="width: 24%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Surroundings</th>
+<th>Judged out of reach early: under half later</th>
+<th>All cases: under half later</th>
+<th>Judged in reach early: at least half later</th>
+<th>All cases: at least half later</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Median</td>
+<td>10 of 11</td>
+<td>13 of 16</td>
+<td>2 of 5</td>
+<td>3 of 16</td>
+</tr>
+<tr class="even">
+<td>Lower quartile</td>
+<td>4 of 5</td>
+<td>10 of 16</td>
+<td>5 of 11</td>
+<td>6 of 16</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A6b. Buildings that can reach their limit on tracks 142 and 77, with the noise taken two ways. The standing-pass noise is corrected for record length. Equal totals do not mean the same buildings.</caption>
+<colgroup>
+<col style="width: 22%">
+<col style="width: 24%">
+<col style="width: 28%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Surroundings</th>
+<th>Noise from all passes</th>
+<th>Noise from standing passes only</th>
+<th>Records too short to judge</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Median</td>
+<td>2 of 11</td>
+<td>2 of 11</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>Lower quartile</td>
+<td>6 of 11</td>
+<td>6 of 11</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<table class="caption-top table">
+<caption>A6c. Tests on later passes at the 50 random points. Contrast and limit come from the first half of each series; a total loss is then injected into dates in the second half. A case is one point on one track (142 and 77). The 1 dB margin was chosen from the buildings’ tests on later passes, before it was tried on these points.</caption>
+<colgroup>
+<col style="width: 19%">
+<col style="width: 24%">
+<col style="width: 28%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Surroundings</th>
+<th>Contrast against the limit</th>
+<th>Injected dates detected</th>
+<th>Cases detected on at least half of dates</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Median</td>
+<td>Under</td>
+<td>6% (712 of 11614)</td>
+<td>1 of 94</td>
+</tr>
+<tr class="even">
+<td>Median</td>
+<td>0–1 dB over</td>
+<td>35% (128 of 368)</td>
+<td>0 of 3</td>
+</tr>
+<tr class="odd">
+<td>Median</td>
+<td>More than 1 dB over</td>
+<td>100% (368 of 368)</td>
+<td>3 of 3</td>
+</tr>
+<tr class="even">
+<td>Median</td>
+<td>All cases</td>
+<td>10% (1208 of 12350)</td>
+<td>4 of 100</td>
+</tr>
+<tr class="odd">
+<td>Lower quartile</td>
+<td>Under</td>
+<td>14% (1100 of 7803)</td>
+<td>2 of 63</td>
+</tr>
+<tr class="even">
+<td>Lower quartile</td>
+<td>0–1 dB over</td>
+<td>63% (1473 of 2334)</td>
+<td>13 of 19</td>
+</tr>
+<tr class="odd">
+<td>Lower quartile</td>
+<td>More than 1 dB over</td>
+<td>88% (1939 of 2213)</td>
+<td>16 of 18</td>
+</tr>
+<tr class="even">
+<td>Lower quartile</td>
+<td>All cases</td>
+<td>37% (4512 of 12350)</td>
+<td>31 of 100</td>
+</tr>
+</tbody>
+</table>
+<!-- /appendix -->
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+    document.querySelectorAll('img').forEach(img => {
+        img.addEventListener('click', () => {
+            const overlay = document.createElement('div');
+            overlay.style.cssText = `
+            position:fixed; top:0; left:0; width:100%; height:100%;
+            background:rgba(0,0,0,0.85); display:flex;
+            align-items:center; justify-content:center;
+            z-index:9999; cursor:zoom-out;
+        `;
+            const enlarged = document.createElement('img');
+            enlarged.src = img.src;
+            enlarged.style.cssText = `max-width:90%; max-height:90vh; object-fit:contain;`;
+            overlay.appendChild(enlarged);
+            overlay.addEventListener('click', () => overlay.remove());
+            document.body.appendChild(overlay);
+        });
+    });
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
