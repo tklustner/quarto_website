@@ -20,6 +20,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - 2026-11-30 (publication session). After a handoff, check the old copy for edits.
 - 2026-11-30 (site layout session). Stage build output only after a clean exit.
 - 2026-11-30 (site layout session, close-out). When a fact changes, recheck what it explains.
+- 2026-12-07 (Myanmar tin). Records run late: check the source itself.
 
 ## A. House conventions
 
