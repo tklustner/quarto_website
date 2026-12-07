@@ -5,18 +5,25 @@ $link-color: #7FC4D6;
 $navbar-bg: #1C1D16;
 $navbar-fg: #D8D9CC;
 $navbar-hl: #7FC4D6;
+$code-bg: #2F3027;
+$code-color: #D8D9CC;
 
 /*-- scss:rules --*/
 :root { --tk-muted: #A8A994; }
 
+// Figures with a black background, by file name. Add a new one here.
+$black-figs: '[src*="war_risk_check_"], [src*="ras-isa-"], [src*="alsen-berm"], [src*="rule3-raw"]';
+
 // Light figures on the dark page: dimmed, with an even margin in their own sage.
 // The click-to-zoom copy sits outside <main>, so it stays at full brightness.
-// The black satellite composites are left as they are.
-main img:not([src*="war_risk_check"]) {
+main img:not(#{$black-figs}) {
   filter: brightness(0.88);
   background: #EDEEE3;
   padding: 8px;
   border-radius: 4px;
 }
+
+// Black figures: screen turns black into the page color and keeps the order from dark to light.
+main img:is(#{$black-figs}) { mix-blend-mode: screen; }
 
 h2, .quarto-title-block { border-bottom-color: #45463A !important; }
