@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+$body-bg: #23241C;      // the figures' olive hue, dark
+$body-color: #D8D9CC;
+$link-color: #7FC4D6;
+$navbar-bg: #1C1D16;
+$navbar-fg: #D8D9CC;
+$navbar-hl: #7FC4D6;
+
+/*-- scss:rules --*/
+:root { --tk-muted: #A8A994; }
+
+// Light figures on the dark page: dimmed, with an even margin in their own sage.
+// The click-to-zoom copy sits outside <main>, so it stays at full brightness.
+// The black satellite composites are left as they are.
+main img:not([src*="war_risk_check"]) {
+  filter: brightness(0.88);
+  background: #EDEEE3;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+h2, .quarto-title-block { border-bottom-color: #45463A !important; }

@@ -47,7 +47,11 @@ format:
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
     include-after-body: scripts.html
-    theme: darkly
+    # Two modes with a navbar switch; the one listed first is the default (owner, 2026-12-07).
+    # Colors live in the two .scss files; styles.css refers to them.
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [cosmo, theme-dark.scss]
     css: styles.css
     toc: false
     smooth-scroll: true

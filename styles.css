@@ -12,11 +12,11 @@ a[role="doc-noteref"] {
     font-size: 0.75em;
 }
 
-/* Lighten body text if too heavy */
+/* Body text */
 body {
     font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
-    font-weight: 300;
-    color: #d0d0d0;
+    font-weight: 400;
+    color: var(--bs-body-color);
 }
 
 /* Figure captions */
@@ -24,7 +24,7 @@ body {
 figcaption {
     font-family: inherit;
     font-size: 0.85em;
-    color: #a0a0a0;
+    color: var(--tk-muted);
     font-style: italic;
     margin-top: 0.4em;
 }
@@ -41,7 +41,7 @@ h2,
 h3 {
     font-size: 1.15em;
     font-weight: 600;
-    color: #e8e8e8;
+    color: var(--bs-body-color);
     margin-top: 1.8em;
     margin-bottom: 0.5em;
 }
@@ -51,13 +51,13 @@ p strong,
 li strong,
 figcaption strong {
     font-weight: 600;
-    color: #e8e8e8;
+    color: var(--bs-body-color);
 }
 
 /* Target italic paragraphs that are figure titles */
 p>em:only-child {
     font-size: 0.9em;
-    color: #c0c0c0;
+    color: var(--tk-muted);
 }
 
 img {
@@ -68,7 +68,7 @@ img {
     font-size: 1em;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: #888;
+    color: var(--tk-muted);
     text-align: left;
 }
 
