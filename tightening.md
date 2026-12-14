@@ -12,12 +12,12 @@ Internal doc, not a site page (excluded in `_quarto.yml`). Open gaps only; a clo
 
 ## If picking next
 
-Written 2026-11-30.
+Written 2026-12-14.
 
 1. [sudan-toll-source](tightening.md#sudan-toll-source): a live attribution error. Open both source pages, then change one sentence (20 minutes).
 2. [sudan-gap-scope](tightening.md#sudan-gap-scope), same paragraph.
 3. The yes-or-no items: [paper-dates-june-2025](tightening.md#paper-dates-june-2025), [r1-composite-width](tightening.md#r1-composite-width).
-4. At the next publication: [update-website-first-run](tightening.md#update-website-first-run).
+4. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
 
 ## Open
 
