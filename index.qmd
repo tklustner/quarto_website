@@ -7,11 +7,11 @@ about:
 
 # Tim Klustner
 
-<p class="description">Conflict geographer detecting coercion where actors can manipulate the record. Running SAR calibration experiments in Taganga, Colombia.</p>
+<p class="description">Conflict geographer detecting coercion where actors can manipulate the record.</p>
 
 <p class="featured-header">Featured – Dating a mine halt and restart</p>
 
-![](/charts/assets/myanmar_tin_claimed_closure_pair.png)
+![](/charts/assets/myanmar_tin_claimed_closure_pair.png){fig-alt="Two circular true-color Sentinel-2 images of the Man Maw mine area, 6.6 km across, side by side: 22 May 2023, ten weeks before the halt, on the left and 2 December 2026, 40 months after it, on the right. A 1 km scale bar stands at the lower left. Pale bare ground shows in both images, and the vegetation is darker in the 2026 image."}
 
 ::: {.text-center}
 *"The channels are consistent with a partial restart of mining at Man Maw between March and November 2025."*<br>
