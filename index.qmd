@@ -9,13 +9,13 @@ about:
 
 <p class="description">Conflict geographer detecting coercion where actors can manipulate the record. Running SAR calibration experiments in Taganga, Colombia.</p>
 
-<p class="featured-header">Featured – Sentinel-1 change detection limits for small structures</p>
+<p class="featured-header">Featured – Dating a mine halt and restart</p>
 
-![](/charts/assets/small_rocky_footprints_dem_site.png)
+![](/charts/assets/myanmar_tin_claimed_closure_pair.png)
 
 ::: {.text-center}
-*"A pixel's limit, the change size detected half the time, is 1.7 dB."*<br>
-*[Read the full paper](/work/small_rocky_footprints/small_rocky_footprints.html)*
+*"The channels are consistent with a partial restart of mining at Man Maw between March and November 2025."*<br>
+*[Read the full paper](/work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html)*
 
 Available for contract analysis, field data systems, and geospatial pipelines: satellite to street level. [Get in touch](mailto:tim@timklustner.com)
 :::

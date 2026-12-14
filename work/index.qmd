@@ -6,7 +6,7 @@ title: "Methods"
 
 **[Dating a mine halt and restart: Man Maw, Myanmar](myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html)** <br>
 **December 2026** <br>
-Dates the 2023 halt of Myanmar's largest tin mine in five public channels. InSAR coherence registers it in month 3, customs in month 9 and night light in month 16. A restart registers between March and November 2025.
+Dates the 2023 halt of Myanmar's largest tin mine in five public channels. InSAR coherence registers it in month 3, customs in month 9 and night light in month 16. The channels are consistent with a partial restart between March and November 2025.
 
 **[Sentinel-1 change detection limits for small structures](small_rocky_footprints/small_rocky_footprints.html)** <br>
 **November 2026** <br>

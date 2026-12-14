@@ -93,13 +93,13 @@ In rival A, work stops at the pit and across the site. In B, the pit works as be
 
 Each channel gives one score from −2 to +2 to each rival, including 0 (evidence that does not affect a rival's weighing) (@fig-rivals).
 
-![](figures/fig8.png){#fig-rivals fig-alt="A grid of dots, one row per channel and one column per rival. A is stopped, B is pit worked as before and C is pit stopped, work elsewhere on site. China customs, Thailand customs, night light and optical regrowth show no change for any rival. China border trade raises A (+1) and lowers B (−1). InSAR coherence at the pit raises A and C and lowers B. Optical new bare ground lowers A and B and raises C. The sharp image of 2026 lowers A and raises C. Totals, with channels that fail alike counted once: A 0, B −3, C +3."}
+![](/charts/assets/myanmar_tin_claimed_closure_rivals.png){#fig-rivals fig-alt="A grid of dots, one row per channel and one column per rival. A is stopped, B is pit worked as before and C is pit stopped, work elsewhere on site. China customs, Thailand customs, night light and optical regrowth show no change for any rival. China border trade raises A (+1) and lowers B (−1). InSAR coherence at the pit raises A and C and lowers B. Optical new bare ground lowers A and B and raises C. The sharp image of 2026 lowers A and raises C. Totals, with channels that fail alike counted once: A 0, B −3, C +3."}
 
 Crisis Group concludes Man Maw is in a "slow restart", and customs weight agrees.[@horsey2026] China imported 39,600 t of tin ore from Myanmar in the first half of 2026 against 35,100 t in all of 2025.
 
 The channels considered here are consistent with continued work around the pit, but not the pit itself. InSAR coherence shows idle ground there in 7 of 11 pairs of 2025–26. The new clearings lie to its west (@fig-sites).
 
-![](figures/fig6.png){#fig-sites fig-alt="Thirty circular chips of true-color Sentinel-2 images, one column per site and one row per scene: 23 November 2022 before the halt, then 28 November 2023, 12 December 2024, 27 November 2025 and 2 December 2026. The six sites sit under five category headers: pit E1 (10.3 ha), dump S3 (5.9 ha), new bare ground C5 (1.6 ha), bare ground with no change seen R3 (3.8 ha), and two sites cleared after the halt, W51 (2.1 ha) and W131 (0.9 ha). Each chip is a circle 760 m across with the site outlined in gray. The pit is bare in every scene. W51 and W131 are green in November 2022 and bare on 28 November 2023."}
+![](/charts/assets/myanmar_tin_claimed_closure_sites.png){#fig-sites fig-alt="Thirty circular chips of true-color Sentinel-2 images, one column per site and one row per scene: 23 November 2022 before the halt, then 28 November 2023, 12 December 2024, 27 November 2025 and 2 December 2026. The six sites sit under five category headers: pit E1 (10.3 ha), dump S3 (5.9 ha), new bare ground C5 (1.6 ha), bare ground with no change seen R3 (3.8 ha), and two sites cleared after the halt, W51 (2.1 ha) and W131 (0.9 ha). Each chip is a circle 760 m across with the site outlined in gray. The pit is bare in every scene. W51 and W131 are green in November 2022 and bare on 28 November 2023."}
 
 ## 5. Limits {#sec-limits}
 
@@ -111,7 +111,7 @@ Given these limits, the channels do not suggest the mine is producing at regular
 
 The surface around Man Maw indeed changes (@fig-pair). New bare ground stops at the pit and idle ground shows no regrowth by March 2024, while 2.1 ha was cleared 1.8–2.1 km west of the pit after September 2023. By 2026 the western clearings hold roofed halls, a conveyor and a tailings basin. These changes fit work elsewhere on the site (rival C) as well as a stop (rival A).
 
-![](figures/fig-pair.png){#fig-pair fig-alt="Two circular true-color Sentinel-2 images of the Man Maw mine area, 6.6 km across, side by side: 22 May 2023, ten weeks before the halt, on the left and 2 December 2026, 40 months after it, on the right. A 1 km scale bar stands at the lower left. Pale bare ground shows in both images, and the vegetation is darker in the 2026 image."}
+![](/charts/assets/myanmar_tin_claimed_closure_pair.png){#fig-pair fig-alt="Two circular true-color Sentinel-2 images of the Man Maw mine area, 6.6 km across, side by side: 22 May 2023, ten weeks before the halt, on the left and 2 December 2026, 40 months after it, on the right. A 1 km scale bar stands at the lower left. Pale bare ground shows in both images, and the vegetation is darker in the 2026 image."}
 
 An analyst might close this question using archive very-high-resolution (VHR) scenes over the plant from August 2023 to March 2024 and April to October 2025, focusing on its roofs and the clearings west of the pit (@fig-sites).
 
