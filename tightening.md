@@ -57,8 +57,4 @@ The Alsen berm composite is 1524 px wide, under the 1800 px minimum, so the Data
 
 ### legacy-alt-text
 
-15 figures on honduras, afg, mich_guer and nshan have no alt text, and no Data Visualizations image has any. Proposal: draft alt text from each image and caption (as `fig-alt`), and approve all of it in one table. `inventory.py` of `update website` lists the writeup figures.
-
-### update-website-first-run
-
-`update website` has not run end to end. Its inventory script was tested on a scratch clone with planted faults. Proposal: run it at the next publication, and add each surface that it misses to the skill.
+15 figures on honduras, afg, mich_guer and nshan have no alt text, and no Data Visualizations image from before 2026-12-14 has any. Proposal: draft alt text from each image and caption (as `fig-alt`), and approve all of it in one table. `inventory.py` of `update website` lists the writeup figures.
