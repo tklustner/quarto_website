@@ -17,6 +17,7 @@ calibration baseline.
 
 ## Proof
 
+- [Dating a mine halt and restart: Man Maw, Myanmar](/work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html): how long five public records take to show one mine's halt, and what else could explain each.
 - [Sentinel-1 change detection limits for small structures](/work/small_rocky_footprints/small_rocky_footprints.html): how small a change radar can detect, and when "no change" means unknown.
 - [SAR blindness: Wet soil, small footprints](/work/sar_blindness/sar_blindness.html): a test of what free Sentinel-1 radar misses, from single buildings to a 19.3 km earthwork.
 - [Displacement & land pressure in Cameroon-CAR borderlands](/papers/cam_car_border/cam_car_border.html): population and forest-loss signals compared across a highway and two camps over time.

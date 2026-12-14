@@ -6,7 +6,7 @@ title: "Data Visualizations"
 
 ## Satellite Imagery
 
-**Which Man Maw tin mine sites stayed bare, and which were cleared, after its halt?**<br>
+**Which Man Maw tin mine sites stayed bare, and which were cleared, after its mining halt?**<br>
 Man Maw, Wa State, Myanmar (23 November 2022–2 December 2026)<br>
 *Sentinel-2 true color, six sites in five dry-season scenes · From: [Dating a mine halt and restart: Man Maw, Myanmar](../work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html)*
 
