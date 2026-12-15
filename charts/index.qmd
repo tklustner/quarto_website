@@ -6,6 +6,12 @@ title: "Data Visualizations"
 
 ## Satellite Imagery
 
+**Where are the sites that the Man Maw tin mine analysis tracks?**<br>
+Man Maw, Wa State, Myanmar (23 November 2022–2 December 2026)<br>
+*Sentinel-2 true color, 22 May 2023 scene, 15 sites outlined by eye in five categories · From: [Dating a mine halt and restart: Man Maw, Myanmar](../work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html)*
+
+![](/charts/assets/myanmar_tin_claimed_closure_key_sites.png){fig-alt="A circular true-color Sentinel-2 image of the Man Maw mine area from 22 May 2023, 6.6 km across, with 15 key sites outlined in gray and each named by a chip in the color of its category. The pit, E1, lies near the center. Dumps S1 and S2 lie about 1 km west of it and S3 about 1 km east. New bare ground (C5, C6, C8, C10) and bare ground with no change seen (R1, R2, R3, R5) lie around it. The sites cleared after the halt (W50, W51, W131) lie 2 to 3 km to the west. A key stands to the right of the circle, and a 1 km scale bar stands at its lower left."}
+
 **Which Man Maw tin mine sites stayed bare, and which were cleared, after its mining halt?**<br>
 Man Maw, Wa State, Myanmar (23 November 2022–2 December 2026)<br>
 *Sentinel-2 true color, six sites in five dry-season scenes · From: [Dating a mine halt and restart: Man Maw, Myanmar](../work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html)*
