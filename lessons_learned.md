@@ -75,7 +75,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - **About page** (owner, 2026-12-30). The first sentence with "Hablo español.", then the turning globe, whole in the window with no scroll. No email line: the menu's "Get in touch" button does that. It shades each country the owner worked in or for, and the tip holds the places, dates and activities. No other text shows.
   - The unseen list in `about.qmd` is the source. It stays in the page for screen readers and search engines, and its dates are the owner's.
   - The dotted line is work done in one place for another, and the tip at its far end says so ("Kazakhstan (via Chicago)").
-  - A tip gives the place in bold, then its years, then one bullet for each activity; no pipes (owner, 2026-12-30).
+  - A tip gives the place in bold, then its years, then one bullet for each activity; no pipes (owner, 2026-12-30). The globe is close to a running CV: new field work gets an entry.
   - It starts over the Atlantic (`home` in `about_globe.js`).
 - **Every stylesheet and script that the site owns is linked by its content hash** (owner, 2026-12-30). A browser keeps a file for 10 minutes, so a returning visitor used to get a new page with the old styles. `stamp_assets.py` adds the hash after every render, for any such file, so a new one needs nothing.
 - **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
