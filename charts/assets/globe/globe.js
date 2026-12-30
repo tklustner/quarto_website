@@ -1,5 +1,5 @@
-// The turning globe of the Cases and Data Visualizations pages. Each page's own script (cases_globe.js,
-// charts_globe.js) says which countries to shade and what a country does. Map: Natural Earth, 1:110m.
+// The turning globe of the Cases, Data Visualizations and About pages. Each page's own script (cases_globe.js,
+// charts_globe.js, about_globe.js) says which countries to shade and what a country does. Map: Natural Earth, 1:110m.
 const GLOBE_DIR = new URL(".", document.currentScript.src);
 const STILL = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -7,16 +7,19 @@ const STILL = matchMedia("(prefers-reduced-motion: reduce)").matches;
 // countries: [{ name, instrument }], names as in the map file.
 // onPoint(name, event): the reader points at a country; name is null when they leave it.
 // onPick(name, event): a click or a tap. waits(): true while something outside the globe holds it still.
-async function siteGlobe(host, { countries, onPoint, onPick, waits }) {
+// The rest is for the About page. more: features to shade beside the countries of the map file. link: [from, to], two
+// points joined by a dotted line. home and tilt: the view at first. label: the text for a screen reader.
+async function siteGlobe(host, { countries, onPoint, onPick, waits, more = [], link, home, tilt = -14,
+    label = "Globe with the country of each case shaded. The list on this page holds the same cases." }) {
     // Longitude in the middle at first: the Pacific, so that the turn brings in the Americas, Africa and Asia (owner,
     // 2026-12-30). A globe that never turns starts over Asia, where most cases are in view.
-    const HOME = STILL ? 78 : -130;
-    const TILT = -14;     // the globe turns left and right only
+    const HOME = home ?? (STILL ? 78 : -130);
+    const TILT = tilt;    // the globe turns left and right only
     const MS_TURN = 600;
     const SPIN = 0.006;   // degrees a millisecond: one slow turn a minute
     const world = await (await fetch(new URL("countries-110m.json", GLOBE_DIR))).json();
     const land = topojson.merge(world, world.objects.countries.geometries);
-    const shapes = topojson.feature(world, world.objects.countries).features.flatMap(feature => {
+    const shapes = [...topojson.feature(world, world.objects.countries).features, ...more].flatMap(feature => {
         const country = countries.find(c => c.name === feature.properties.name);
         return country ? [{ feature, ...country }] : [];
     });
@@ -28,7 +31,7 @@ async function siteGlobe(host, { countries, onPoint, onPick, waits }) {
     };
     const svg = add(host, "svg", {
         viewBox: "0 0 440 440", role: "img",
-        "aria-label": "Globe with the country of each case shaded. The list on this page holds the same cases.",
+        "aria-label": label,
     });
     host.prepend(svg);
     const projection = d3.geoOrthographic().translate([220, 220]).scale(216).clipAngle(90);
@@ -39,6 +42,7 @@ async function siteGlobe(host, { countries, onPoint, onPick, waits }) {
     // An unseen shape with a wide edge sits under each country, so that a small one is easy to point at.
     for (const shape of shapes) shape.target = add(disc, "path", { class: "target" });
     for (const shape of shapes) shape.mark = add(disc, "path", { class: shape.instrument ? "case instrument" : "case" });
+    const line = link && add(disc, "path", { class: "link" });
 
     let yaw = -HOME;
     let aim = null;  // the turn toward a country, while it runs
@@ -51,6 +55,7 @@ async function siteGlobe(host, { countries, onPoint, onPick, waits }) {
             target.setAttribute("d", d);
             mark.setAttribute("d", d);
         }
+        if (line) line.setAttribute("d", path({ type: "LineString", coordinates: link }) || "");
     };
 
     disc.addEventListener("pointerdown", event => { drag = { x: event.clientX, yaw }; dragged = false; aim = null; });
@@ -89,10 +94,10 @@ async function siteGlobe(host, { countries, onPoint, onPick, waits }) {
     if (!STILL) requestAnimationFrame(step);
 
     return {
-        // Turn to these countries.
-        face(names) {
+        // Turn to these countries, or to the longitude `to`.
+        face(names, to) {
             const features = shapes.filter(s => names.includes(s.name)).map(s => s.feature);
-            const goal = -d3.geoCentroid({ type: "FeatureCollection", features })[0];
+            const goal = -(to ?? d3.geoCentroid({ type: "FeatureCollection", features })[0]);
             const by = ((goal - yaw) % 360 + 540) % 360 - 180;
             if (STILL) { yaw += by; draw(); } else aim = { from: yaw, by, start: performance.now() };
         },

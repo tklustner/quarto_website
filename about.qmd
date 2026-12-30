@@ -1,13 +1,25 @@
 ---
 title: About
-about:
-    template: solana
-
 ---
 
-I use disagreements between data sources to find what official numbers miss, above all where actors can manipulate what is reported about them. Recent cases include Punjab's official count of farm fires, Rwanda's tin exports, and the halt of Myanmar's largest tin mine. Earlier cases include a single agroindustrial firm in coastal Honduras, the national government of Afghanistan, opium cultivation under competing armed groups in northern Myanmar, and soil degradation along a displacement corridor in eastern Cameroon.
+I use disagreements between data sources to find what official numbers miss, above all where actors can manipulate what is reported about them.
 
-Since 2015 I've worked across Africa, Asia, Latin America, and the American South in teaching, social work, manual labor, and program design. Examples include co-founding a teacher-training program in Egypt (2017–2020) and developing cybersecurity curricula and training for USAID in Kazakhstan (2022). Hablo español.
+<!-- The list is the source: about_globe.js shades its places. Newest first. -->
+```{=html}
+<div id="places">
+<div class="globe"></div>
+<ul>
+<li tabindex="0" data-shapes="Illinois|Kazakhstan" data-link="-87.63,41.88 67,48" data-years="2020–2023"><b>Chicago</b><small>2020–2023 | Second-language service programming</small><small>Cybersecurity curriculum design for Kazakhstan</small></li>
+<li tabindex="0" data-shapes="Louisiana" data-years="2019–2020"><b>New Orleans</b><small>2019–2020 | Social casework</small></li>
+<li tabindex="0" data-shapes="Egypt" data-years="2017–2020"><b>Cairo</b><small>2017–2018 | English instruction (university)</small><small>2017–2020 | Teacher training</small></li>
+<li tabindex="0" data-shapes="Mississippi" data-years="2016–2018"><b>Mississippi</b><small>2016–2018 | English instruction (youth)</small></li>
+</ul>
+</div>
+<script src="/charts/assets/globe/d3-array.min.js"></script>
+<script src="/charts/assets/globe/d3-geo.min.js"></script>
+<script src="/charts/assets/globe/topojson-client.min.js"></script>
+<script src="/charts/assets/globe/globe.js"></script>
+<script src="/charts/assets/globe/about_globe.js"></script>
+```
 
-Reach me at <tim@timklustner.com>
-
+Hablo español. Reach me at <tim@timklustner.com>
