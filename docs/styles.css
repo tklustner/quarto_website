@@ -125,6 +125,43 @@ img {
     }
 }
 
+/* Email panel (scripts.html): opens under any email link */
+#email-panel {
+    position: fixed;
+    inset: auto;
+    margin: 0;
+    padding: 0.8em 1em;
+    border: 1.5px solid var(--tk-button, currentColor);
+    border-radius: 14px;
+    background: var(--tk-page);
+    color: var(--tk-ink);
+}
+
+.email-row {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.email-address { user-select: all; }
+
+#email-panel button {
+    min-width: 5.5em;
+    padding: 0.2em 0.9em;
+    border: 1.5px solid var(--tk-button, currentColor);
+    border-radius: 999px;
+    background: var(--tk-button);
+    color: var(--tk-page);
+}
+
+.email-open {
+    margin-top: 0.5em;
+    font-size: 0.85em;
+    color: var(--tk-muted);
+}
+
+.email-open a { margin-left: 0.7em; }
+
 /* Landing page in one view, no scroll (owner, 2026-12-30). On a wide screen the column takes its width from the
    window height, so the figure shrinks to fit and every edge stays in line: 331px is the height of all but the
    figure, 1920/1134 the figure's shape (change it with the figure). The floor keeps the header on one line. */

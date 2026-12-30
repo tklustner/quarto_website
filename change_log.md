@@ -61,3 +61,4 @@ Written 2026-10-16 as a backfill from `git log` (owner-approved). One line per s
 - 2026-12-30 (contact button, owner): "Get in touch" is an outline button in the menu on every page and a solid one at the end of each offer page, in the text color of each theme; the "Available for…" line left the home page.
 - 2026-12-30 (contact button, owner): rounded; olive in light mode, the lightest gray of the palette in dark mode; moved to the far right corner of the menu, with search between it and the light/dark switch.
 - 2026-12-30 (landing page, owner): the whole home page fits one view with no scroll on a wide screen; the empty space at the top is gone and the figure scales with the window height.
+- 2026-12-30 (email links, owner): every email link opens a small panel (address, Copy, Gmail, Outlook, mail app) in place of the computer's mail app.

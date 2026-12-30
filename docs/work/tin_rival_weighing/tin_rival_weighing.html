@@ -1008,6 +1008,44 @@ Table&nbsp;5: Instrument checks on the simulations behind Section 6, run before 
         });
     });
 </script>
+<!-- Email links open a small panel, not the computer's mail app, which many visitors never set up (owner, 2026-12-30).
+     A browser with no popover support keeps the plain link. Styles: "Email panel" in styles.css. -->
+<div id="email-panel" popover="">
+    <div class="email-row"><span class="email-address"></span><button type="button">Copy</button></div>
+    <div class="email-open">Open in <a data-app="gmail" target="_blank" rel="noopener">Gmail</a> <a data-app="outlook" target="_blank" rel="noopener">Outlook</a> <a data-app="mail">Mail app</a></div>
+</div>
+<script>
+    (() => {
+        const panel = document.getElementById('email-panel');
+        if (!panel.showPopover) return;
+        const copy = panel.querySelector('button');
+        const app = name => panel.querySelector(`[data-app="${name}"]`);
+        let closedAt = 0;
+        panel.addEventListener('beforetoggle', e => { if (e.newState === 'closed') closedAt = Date.now(); });
+        window.addEventListener('scroll', () => panel.hidePopover(), { passive: true });
+
+        document.querySelectorAll('a[href^="mailto:"]').forEach(link => link.addEventListener('click', event => {
+            event.preventDefault();
+            if (Date.now() - closedAt < 300) return; // this click closed the panel
+            const address = link.getAttribute('href').slice('mailto:'.length);
+            panel.querySelector('.email-address').textContent = address;
+            copy.textContent = 'Copy';
+            app('gmail').href = `https://mail.google.com/mail/?view=cm&fs=1&to=${address}`;
+            app('outlook').href = `https://outlook.office.com/mail/deeplink/compose?to=${address}`;
+            app('mail').href = link.href;
+            panel.showPopover();
+            const at = link.getBoundingClientRect(), box = panel.getBoundingClientRect();
+            const below = at.bottom + 8, fits = below + box.height < innerHeight;
+            panel.style.top = `${fits ? below : at.top - box.height - 8}px`;
+            panel.style.left = `${Math.max(12, Math.min(at.left, innerWidth - box.width - 12))}px`;
+            copy.focus({ preventScroll: true });
+        }));
+
+        copy.addEventListener('click', () =>
+            navigator.clipboard.writeText(panel.querySelector('.email-address').textContent)
+                .then(() => { copy.textContent = 'Copied'; }));
+    })();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
