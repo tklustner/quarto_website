@@ -154,9 +154,9 @@ Given the soil-moisture and building footprint confounds demonstrated above, two
 
 Single buildings never show up in this project's Sentinel-1 data, no matter their construction. A contiguous 19.3 km earthwork did. If SAR detects nothing, check what it measured: how many images, their distribution between wet and dry seasons, and long temporal gaps in coverage. 
 
-Sentinel-1 coverage over much of Sudan, including the capital Khartoum, was blacked out between December 2021 and April 2025, from the failure of the ESA's Sentinel-1B satellite to the start of Sentinel-1C (outside a single pass over Khartoum in August 2022). 
+Sentinel-1 coverage over central Sudan, including the capital Khartoum, was blacked out between December 2021 and April 2025, from the failure of the ESA's Sentinel-1B satellite to the start of Sentinel-1C (outside a single pass in August 2022). 
 
-The war in Sudan begins in April 2023, inside this gap. ACLED records more than 28,700 reported deaths by November 2024,[@acled2024] and UNHCR more than 12.4 million people displaced by April 2025.[@unnews2025] Within the blackout swath, open-access Sentinel-1 imagery captures exactly zero instances of this violence.
+The war in Sudan begins in April 2023, inside this gap. ACLED records more than 28,700 reported deaths by November 2024,[@acled2024] and UNHCR more than 12.4 million people displaced by April 2025.[@unnews2025] Over Khartoum and Wad Madani, open-access Sentinel-1 has no image of the war's first 23 months.
 
 *To have a claim like this one checked: [Claim check](/services/claim_check.html) or <tim@timklustner.com>.*
 

@@ -2,7 +2,6 @@
 
 **Waiting on you** (2026-11-30):
 
-- [sudan-gap-scope](tightening.md#sudan-gap-scope): narrow the two coverage sentences to Khartoum and Wad Madani? (checked 2026-12-30: yes)
 - [paper-dates-june-2025](tightening.md#paper-dates-june-2025): are the June 2025 dates correct?
 - [camcar-road-input](tightening.md#camcar-road-input): measure the road input, or leave the claim?
 - [site-figures-short](tightening.md#site-figures-short): leave the older figures that have no build script as they are?
@@ -13,27 +12,11 @@ Internal doc, not a site page (excluded in `_quarto.yml`). Open gaps only; a clo
 
 Written 2026-12-30, after the Services and About pages. All 24 site pages pass `page_check.mjs`; ship with `ship_site.py` (both in `claude_skills/tools/`).
 
-1. [sudan-gap-scope](tightening.md#sudan-gap-scope): a live claim that is too wide. The check is done and the new sentences are drafted; the owner picks (5 minutes).
-2. The yes-or-no item: [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
-3. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
-4. [site-figures-short](tightening.md#site-figures-short): rebuild the two Honduras charts first (60 minutes, no Earth Engine).
+1. The yes-or-no item: [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
+2. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
+3. [site-figures-short](tightening.md#site-figures-short): rebuild the two Honduras charts first (60 minutes, no Earth Engine).
 
 ## Open
-
-### sudan-gap-scope
-
-> **Decision needed:** narrow the two coverage sentences as below?
-
-The [gap sentence](work/sar_blindness/sar_blindness.md#L157) says that "much of Sudan" was blacked out from December 2021 to April 2025, and the end of the [next paragraph](work/sar_blindness/sar_blindness.md#L159) says that the imagery captures "exactly zero instances of this violence". Checked on 2026-12-30 in the Copernicus catalogue (Sentinel-1 ground-range images, by day, one point per city):
-
-| City | Images, 24 Dec 2021 to 31 Mar 2025 | Of these, in the war |
-|---|---|---|
-| Khartoum | 1 (26 Aug 2022) | 0 |
-| Wad Madani | 1 (26 Aug 2022) | 0 |
-| El Fasher | 1 (5 Oct 2024) | 1 |
-| Nyala | 90 | 60 |
-
-So the gap holds for Khartoum and Wad Madani, and both sentences are too wide: Nyala was imaged throughout, and El Fasher once in the war. Proposal, sentence 1: "Sentinel-1 coverage over central Sudan, including the capital Khartoum, was blacked out between December 2021 and April 2025, from the failure of the ESA's Sentinel-1B satellite to the start of Sentinel-1C (outside a single pass in August 2022)." Sentence 2: "Over Khartoum and Wad Madani, open-access Sentinel-1 has no image of the war's first 23 months." Recommendation: yes.
 
 ### paper-dates-june-2025
 
