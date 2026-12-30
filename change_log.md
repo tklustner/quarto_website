@@ -63,3 +63,4 @@ Written 2026-10-16 as a backfill from `git log` (owner-approved). One line per s
 - 2026-12-30 (landing page, owner): the whole home page fits one view with no scroll on a wide screen; the empty space at the top is gone and the figure scales with the window height.
 - 2026-12-30 (email links, owner): every email link opens a small panel (address, Copy, Gmail, Outlook, mail app) in place of the computer's mail app.
 - 2026-12-30 (email links, owner): the panel is replaced: a click on any email link copies the address and shows a check mark with "Email copied" for 2 s.
+- 2026-12-30 (Honduras paper corrected; owner decision, desk d17; from a proposal_forge session): the claim of no resistance event for 23 months after January 2023 was wrong on the paper's own ACLED file, which holds four peasant protests; 12 text edits, a rebuilt Figure 2 (11 peasant protests, not 3), and a dated correction note at the end of the page.
