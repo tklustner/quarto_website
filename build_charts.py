@@ -6,17 +6,13 @@ The entries in charts/index.qmd are the source: write one as before (rules: less
 color come from the paper that its "From:" credit names. check_layout.py runs next and stops a malformed entry."""
 import re
 import sys
-from html import escape
 from pathlib import Path
 
-from PIL import Image, ImageSequence
-
-from build_cases import INSTRUMENT, KEY, known_countries, read_case
+from build_cases import card, drop_stale, known_countries, read_case, reel, thumb
 
 ROOT = Path(__file__).resolve().parent
 PAGE = ROOT / "charts/index.qmd"
 THUMBS = ROOT / "charts/assets/thumbs"  # holds only what this script makes
-THUMB_BOX = (520, 400)
 KIND = {"Satellite Imagery": "Satellite", "Charts": "Chart", "Maps": "Map", "Models": "Model", "Animated": "Animation"}
 ENTRY = re.compile(r"^\*\*(?P<question>[^*\n]+\?)\*\*<br>\n[^*\n]+<br>\n\*[^\n]+ · From: \[[^\]]+\]\((?P<link>[^)]+)\)\*\n\n"
                    r"!\[\]\(/(?P<image>charts/assets/[^)]+)\)", re.M)
@@ -28,26 +24,12 @@ def paper_of(link):
     return next(p for p in (base.with_suffix(".md"), base.with_suffix(".qmd")) if p.exists())
 
 
-def thumb(image):
-    """Make the small copy when it is missing or older than the figure; return its path. An animation gives its last frame."""
-    small = THUMBS / f"{image.stem}.jpg"
-    if not small.exists() or small.stat().st_mtime < image.stat().st_mtime:
-        with Image.open(image) as full:
-            for frame in ImageSequence.Iterator(full):
-                last = frame.convert("RGB")
-            last.thumbnail(THUMB_BOX)
-            last.save(small, quality=84)
-    return small
-
-
-def card(kind, entry, case):
+def figure(kind, entry, case):
     image = ROOT / entry["image"]
-    small = thumb(image)
-    color = ' class="instrument"' if case["category"] in INSTRUMENT else ""
+    small = THUMBS / f"{image.stem}.jpg"
+    thumb(image, small)
     places = ", ".join(c.replace("Central African Rep.", "CAR") for c in case["countries"])
-    return (f'<button{color} data-countries="{escape("|".join(case["countries"]))}" data-image="{image.name}">'
-            f'<img src="/{small.relative_to(ROOT)}" alt="" loading="lazy">'
-            f'<b>{escape(entry["question"].replace("'", "’"), quote=False)}</b><small>{kind} | {places}</small></button>')
+    return card("button", f'data-image="{image.name}"', case, small, entry["question"], f"{kind} | {places}")
 
 
 def deal(rows):
@@ -78,15 +60,9 @@ def main():
         sys.exit(f"build_charts failed: section {unknown} is not one of {list(KIND)}")
     rows = [(KIND[head], entry, read_case(paper_of(entry["link"]), known)[0])
             for head, text in zip(parts[1::2], parts[2::2]) for entry in ENTRY.finditer(text)]
-    cards = [card(*row) for row in deal(rows)]
-    for stale in {p.name for p in THUMBS.iterdir()} - {Path(e["image"]).stem + ".jpg" for _, e, _ in rows}:
-        (THUMBS / stale).unlink()
-    block = "\n".join([
-        "```{=html}", '<div id="viz">',
-        '<div class="reel"><button class="arrow" aria-label="Earlier figures" hidden>‹</button><div class="reel-strip">',
-        *cards, '</div><button class="arrow" aria-label="More figures">›</button></div>', KEY,
-        '<p class="globe-note" hidden><span></span> · <button>Show all</button></p>',
-        '<dialog><button class="close" aria-label="Close">×</button><div class="figure"></div></dialog>', "</div>", "```", ""])
+    cards = [figure(*row) for row in deal(rows)]
+    drop_stale(THUMBS, [Path(e["image"]).stem + ".jpg" for _, e, _ in rows])
+    block = reel("viz", "figure", cards, '<dialog><button class="close" aria-label="Close">×</button><div class="figure"></div></dialog>')
     new, n = MARKED.subn(lambda m: m[1] + block + m[2], page)
     if n != 1:
         sys.exit("build_charts failed: charts/index.qmd needs one pair of reel:start and reel:end markers")

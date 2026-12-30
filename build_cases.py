@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Write the list on the Cases page from the writeups' front matter. Quarto runs this before every render (_quarto.yml).
+"""Write the reel on the Cases page from the writeups. Quarto runs this before every render (_quarto.yml).
 
-Every writeup in papers/ and work/ is a case and needs `countries: [...]` and `category:`. Country names are those of the
-map file (Natural Earth). An error stops the render."""
+Every writeup in papers/ and work/ is a case and needs `countries: [...]`, `category:` and a figure: its first one is the
+small figure of the reel. Country names are those of the map file (Natural Earth). An error stops the render."""
 import difflib
 import json
 import re
@@ -10,6 +10,8 @@ import sys
 from datetime import date
 from html import escape
 from pathlib import Path
+
+from PIL import Image, ImageSequence
 
 ROOT = Path(__file__).resolve().parent
 PAGE = ROOT / "papers/index.qmd"
@@ -20,6 +22,9 @@ KEY = """<div class="globe">
 <p class="globe-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
 </div>"""
 OFF_SITE = {"index", "skivu"}
+THUMBS = ROOT / "charts/assets/case_thumbs"  # holds only what this script makes
+THUMB_BOX = (520, 400)
+FIGURE = re.compile(r"^!\[.*?\]\(([^)\s]+\.(?:png|jpe?g|gif))\)", re.M)
 MARKED = re.compile(r"(<!-- cases:start -->\n).*?(<!-- cases:end -->)", re.S)
 
 
@@ -30,7 +35,7 @@ def field(front, name):
 
 def read_case(path, known):
     """(case, errors) for one writeup."""
-    front = path.read_text().split("---", 2)[1]
+    _, front, text = path.read_text().split("---", 2)
     where = path.relative_to(ROOT)
     countries, category = field(front, "countries"), field(front, "category")
     if not countries or not category:
@@ -40,16 +45,50 @@ def read_case(path, known):
               for n in names if n not in known]
     if category not in CATEGORIES:
         errors.append(f"{where}: category {category!r} is not one of {CATEGORIES}")
+    first = FIGURE.search(text)
+    image = first and (ROOT / first[1].lstrip("/") if first[1].startswith("/") else path.parent / first[1])
+    if not image or not image.exists():
+        errors.append(f"{where}: a case needs a figure; found {first and first[1]}")
     return {"title": field(front, "title"), "date": date.fromisoformat(field(front, "date")), "countries": names,
-            "category": category, "href": "/" + str(where.with_suffix(".html"))}, errors
+            "category": category, "image": image, "href": "/" + str(where.with_suffix(".html"))}, errors
+
+
+def thumb(image, small):
+    """Make the small copy when it is missing or older than the figure. An animation gives its last frame."""
+    if not small.exists() or small.stat().st_mtime < image.stat().st_mtime:
+        with Image.open(image) as full:
+            for frame in ImageSequence.Iterator(full):
+                last = frame.convert("RGB")
+            last.thumbnail(THUMB_BOX)
+            last.save(small, quality=84)
+
+
+def drop_stale(folder, keep):
+    for name in {p.name for p in folder.iterdir()} - set(keep):
+        (folder / name).unlink()
+
+
+def card(tag, attributes, case, small, title, detail):
+    """One small figure of a reel: a link on the Cases page, a button on the Data Visualizations page."""
+    color = ' class="instrument"' if case["category"] in INSTRUMENT else ""
+    return (f'<{tag}{color} {attributes} data-countries="{escape("|".join(case["countries"]))}">'
+            f'<img src="/{small.relative_to(ROOT)}" alt="" loading="lazy">'
+            f'<b>{escape(title.replace("'", "’"), quote=False)}</b><small>{detail}</small></{tag}>')
+
+
+def reel(name, noun, cards, *rest):
+    """The page's block: the reel, the globe under it, and the line that a chosen country shows. Script: reel_globe.js."""
+    return "\n".join([
+        "```{=html}", f'<div id="{name}" data-noun="{noun}">',
+        f'<div class="reel"><button class="arrow" aria-label="Earlier {noun}s" hidden>‹</button><div class="reel-strip">',
+        *cards, f'</div><button class="arrow" aria-label="More {noun}s">›</button></div>', KEY,
+        '<p class="globe-note" hidden><span></span> · <button>Show all</button></p>', *rest, "</div>", "```", ""])
 
 
 def entry(case):
-    title = escape(case["title"].replace("'", "’"), quote=False)
-    kind = ' class="instrument"' if case["category"] in INSTRUMENT else ""
-    return (f'<li><a{kind} href="{case["href"]}" data-countries="{escape("|".join(case["countries"]))}">'
-            f'<span class="case-title">{title}</span>'
-            f'<small>{case["date"]:%B %Y} | <span class="case-category">{case["category"]}</span></small></a></li>')
+    small = THUMBS / f"{Path(case['href']).stem}.jpg"
+    thumb(case["image"], small)
+    return card("a", f'href="{case["href"]}"', case, small, case["title"], f'{case["date"]:%B %Y} | {case["category"]}')
 
 
 def known_countries():
@@ -65,8 +104,9 @@ def main():
     if errors:
         sys.exit("build_cases failed:\n  " + "\n  ".join(errors))
     cases = sorted((c for c, _ in read), key=lambda c: c["date"], reverse=True)
-    block = "\n".join(["```{=html}", '<div id="cases">', KEY, "<ul>", *map(entry, cases),
-                       "</ul>", "</div>", "```", ""])
+    THUMBS.mkdir(exist_ok=True)
+    block = reel("cases", "case", map(entry, cases))
+    drop_stale(THUMBS, [f"{Path(c['href']).stem}.jpg" for c in cases])
     old = PAGE.read_text()
     new, n = MARKED.subn(lambda m: m[1] + block + m[2], old)
     if n != 1:

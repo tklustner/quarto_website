@@ -1,5 +1,5 @@
-// The turning globe of the Cases, Data Visualizations and About pages. Each page's own script (cases_globe.js,
-// charts_globe.js, about_globe.js) says which countries to shade and what a country does. Map: Natural Earth, 1:110m.
+// The turning globe of the Cases, Data Visualizations and About pages. The page's script (reel_globe.js for
+// the first two, about_globe.js) says which countries to shade and what a country does. Map: Natural Earth, 1:110m.
 const GLOBE_DIR = new URL(".", document.currentScript.src);
 const STILL = matchMedia("(prefers-reduced-motion: reduce)").matches;
 

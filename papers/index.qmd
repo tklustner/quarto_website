@@ -1,30 +1,32 @@
 ---
 title: "Cases"
+page-layout: full
 aliases:
   - /work/index.html  # the former Methods page (owner, 2026-12-30)
 ---
 
-<!-- build_cases.py writes the part between the two markers before every render, from the title, date, countries and
-     category in each writeup's front matter. Do not edit it here. -->
+<!-- build_cases.py writes the part between the two markers before every render, from each writeup's title, date,
+     countries, category and first figure. Do not edit it here. -->
 <!-- cases:start -->
 ```{=html}
-<div id="cases">
+<div id="cases" data-noun="case">
+<div class="reel"><button class="arrow" aria-label="Earlier cases" hidden>‹</button><div class="reel-strip">
+<a href="/papers/punjab_haryana_state_line/punjab_haryana_state_line.html" data-countries="India"><img src="/charts/assets/case_thumbs/punjab_haryana_state_line.jpg" alt="" loading="lazy"><b>Punjab’s fire count fell 90%. Did the burning?</b><small>December 2026 | Compliance</small></a>
+<a href="/work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html" data-countries="Myanmar"><img src="/charts/assets/case_thumbs/myanmar_tin_claimed_closure.jpg" alt="" loading="lazy"><b>Dating a mine halt and restart: Man Maw, Myanmar</b><small>December 2026 | Supply chain</small></a>
+<a class="instrument" href="/work/small_rocky_footprints/small_rocky_footprints.html" data-countries="Colombia"><img src="/charts/assets/case_thumbs/small_rocky_footprints.jpg" alt="" loading="lazy"><b>Sentinel-1 change detection limits for small structures</b><small>November 2026 | Monitoring</small></a>
+<a href="/work/tin_rival_weighing/tin_rival_weighing.html" data-countries="Rwanda"><img src="/charts/assets/case_thumbs/tin_rival_weighing.jpg" alt="" loading="lazy"><b>Weighing rival explanations: Recounting Rwanda’s 2025 tin excess</b><small>October 2026 | Supply chain</small></a>
+<a href="/work/war_risk_check/war_risk_check.html" data-countries="Yemen"><img src="/charts/assets/case_thumbs/war_risk_check.jpg" alt="" loading="lazy"><b>The war-risk screen: Gleaning signal from noise in maritime conflict shipping</b><small>September 2026 | Security</small></a>
+<a class="instrument" href="/work/sar_blindness/sar_blindness.html" data-countries="Sudan|Myanmar"><img src="/charts/assets/case_thumbs/sar_blindness.jpg" alt="" loading="lazy"><b>SAR blindness: Wet soil, small footprints</b><small>August 2026 | Monitoring</small></a>
+<a href="/papers/cam_car_border/cam_car_border.html" data-countries="Cameroon|Central African Rep."><img src="/charts/assets/case_thumbs/cam_car_border.jpg" alt="" loading="lazy"><b>Displacement &amp; land pressure in Cameroon-CAR borderlands</b><small>August 2026 | Land use</small></a>
+<a href="/papers/honduras.html" data-countries="Honduras"><img src="/charts/assets/case_thumbs/honduras.jpg" alt="" loading="lazy"><b>Land use, coercion &amp; resistance in Bajo Aguán</b><small>July 2026 | Land use</small></a>
+<a href="/papers/afg.html" data-countries="Afghanistan"><img src="/charts/assets/case_thumbs/afg.jpg" alt="" loading="lazy"><b>Detecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban</b><small>June 2026 | Compliance</small></a>
+<a href="/papers/mich_guer.html" data-countries="Mexico"><img src="/charts/assets/case_thumbs/mich_guer.jpg" alt="" loading="lazy"><b>Mapping the infrastructure of violence in Michoacán and Guerrero</b><small>June 2025 | Security</small></a>
+<a href="/papers/nshan.html" data-countries="Myanmar"><img src="/charts/assets/case_thumbs/nshan.jpg" alt="" loading="lazy"><b>Conflict, opium &amp; territorial control in North Shan State</b><small>June 2025 | Security</small></a>
+</div><button class="arrow" aria-label="More cases">›</button></div>
 <div class="globe">
 <p class="globe-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
 </div>
-<ul>
-<li><a href="/papers/punjab_haryana_state_line/punjab_haryana_state_line.html" data-countries="India"><span class="case-title">Punjab’s fire count fell 90%. Did the burning?</span><small>December 2026 | <span class="case-category">Compliance</span></small></a></li>
-<li><a href="/work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html" data-countries="Myanmar"><span class="case-title">Dating a mine halt and restart: Man Maw, Myanmar</span><small>December 2026 | <span class="case-category">Supply chain</span></small></a></li>
-<li><a class="instrument" href="/work/small_rocky_footprints/small_rocky_footprints.html" data-countries="Colombia"><span class="case-title">Sentinel-1 change detection limits for small structures</span><small>November 2026 | <span class="case-category">Monitoring</span></small></a></li>
-<li><a href="/work/tin_rival_weighing/tin_rival_weighing.html" data-countries="Rwanda"><span class="case-title">Weighing rival explanations: Recounting Rwanda’s 2025 tin excess</span><small>October 2026 | <span class="case-category">Supply chain</span></small></a></li>
-<li><a href="/work/war_risk_check/war_risk_check.html" data-countries="Yemen"><span class="case-title">The war-risk screen: Gleaning signal from noise in maritime conflict shipping</span><small>September 2026 | <span class="case-category">Security</span></small></a></li>
-<li><a class="instrument" href="/work/sar_blindness/sar_blindness.html" data-countries="Sudan|Myanmar"><span class="case-title">SAR blindness: Wet soil, small footprints</span><small>August 2026 | <span class="case-category">Monitoring</span></small></a></li>
-<li><a href="/papers/cam_car_border/cam_car_border.html" data-countries="Cameroon|Central African Rep."><span class="case-title">Displacement &amp; land pressure in Cameroon-CAR borderlands</span><small>August 2026 | <span class="case-category">Land use</span></small></a></li>
-<li><a href="/papers/honduras.html" data-countries="Honduras"><span class="case-title">Land use, coercion &amp; resistance in Bajo Aguán</span><small>July 2026 | <span class="case-category">Land use</span></small></a></li>
-<li><a href="/papers/afg.html" data-countries="Afghanistan"><span class="case-title">Detecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban</span><small>June 2026 | <span class="case-category">Compliance</span></small></a></li>
-<li><a href="/papers/mich_guer.html" data-countries="Mexico"><span class="case-title">Mapping the infrastructure of violence in Michoacán and Guerrero</span><small>June 2025 | <span class="case-category">Security</span></small></a></li>
-<li><a href="/papers/nshan.html" data-countries="Myanmar"><span class="case-title">Conflict, opium &amp; territorial control in North Shan State</span><small>June 2025 | <span class="case-category">Security</span></small></a></li>
-</ul>
+<p class="globe-note" hidden><span></span> · <button>Show all</button></p>
 </div>
 ```
 <!-- cases:end -->
@@ -34,5 +36,5 @@ aliases:
 <script src="/charts/assets/globe/d3-geo.min.js"></script>
 <script src="/charts/assets/globe/topojson-client.min.js"></script>
 <script src="/charts/assets/globe/globe.js"></script>
-<script src="/charts/assets/globe/cases_globe.js"></script>
+<script src="/charts/assets/globe/reel_globe.js"></script>
 ```

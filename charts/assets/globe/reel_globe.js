@@ -1,7 +1,8 @@
-// The Data Visualizations page: a reel of small figures above the globe. build_charts.py writes the reel. The full
-// entries stay in the page, unseen, and one of them opens when the reader picks its small figure.
+// The Cases and Data Visualizations pages: a reel of small figures above the globe. build_cases.py and build_charts.py
+// write the reels. A card on Cases is a link to the case. On Data Visualizations the full entries stay in the page,
+// unseen, and one of them opens when the reader picks its small figure.
 (async () => {
-    const root = document.getElementById("viz");
+    const root = document.querySelector("#cases, #viz");
     const reel = root.querySelector(".reel-strip");
     const note = root.querySelector(".globe-note");
     const figures = [...reel.children].map(card => ({
@@ -11,7 +12,7 @@
     const full = name => name.replace(/Rep\.$/, "Republic");
     const glide = STILL ? "instant" : "smooth";
 
-    // One figure, large
+    // One figure, large (Data Visualizations)
     const dialog = root.querySelector("dialog");
     const open = card => {
         const image = document.querySelector(`main section img[src$="/${card.dataset.image}"]`);
@@ -21,7 +22,7 @@
         dialog.querySelector(".figure").replaceChildren(text, copy);
         dialog.showModal();
     };
-    dialog.addEventListener("click", event => {
+    dialog?.addEventListener("click", event => {
         if (event.target === dialog || event.target.closest("img, .close")) dialog.close();
     });
 
@@ -77,10 +78,10 @@
     const hover = matchMedia("(hover: hover)").matches ? ":hover, " : "";
     const globe = await siteGlobe(root.querySelector(".globe"), {
         countries: [...new Set(figures.flatMap(f => f.countries))].map(name => ({ name, instrument: of(name).every(f => f.instrument) })),
-        waits: () => chosen || dialog.open || reel.querySelector(`button:is(${hover}:focus-visible)`),
+        waits: () => chosen || dialog?.open || reel.querySelector(`${hover}:focus-visible`),
         onPoint(name, event) {
             const count = name && of(name).length;
-            if (name) siteTip.show(event, siteTip.line("div", full(name), count === 1 ? "1 figure" : `${count} figures`));
+            if (name) siteTip.show(event, siteTip.line("div", full(name), `${count} ${root.dataset.noun}${count === 1 ? "" : "s"}`));
             else siteTip.hide();
             if (name === pointed) return;
             pointed = name;
@@ -91,7 +92,7 @@
         onPick(name) { choose(chosen === name ? null : name); },
     });
     for (const { card, countries } of figures) {
-        card.addEventListener("click", () => open(card));
+        if (dialog) card.addEventListener("click", () => open(card));
         for (const type of ["mouseenter", "focus"]) card.addEventListener(type, () => { globe.face(countries); globe.mark(countries); });
         for (const type of ["mouseleave", "blur"]) card.addEventListener(type, () => { globe.stopTurn(); paint(); });
     }
