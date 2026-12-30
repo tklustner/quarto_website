@@ -1,4 +1,6 @@
 /*-- scss:defaults --*/
+$web-font-path: false;   // no import from Google Fonts; styles.css loads the font from fonts/
+$font-family-sans-serif: "Source Sans 3", "Source Sans Pro", sans-serif;
 $body-bg: #EDEEE3;      // plot_style.py GRAY background
 $body-color: #3A3B2B;   // GRAY primary
 $link-color: #0F4A62;

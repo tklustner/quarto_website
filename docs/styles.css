@@ -1,3 +1,112 @@
+/* Source Sans 3, served from this site so that a visit contacts no font server (owner, 2026-12-30). Weights as before. */
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/source-sans-3-greek-italic.woff2") format("woff2");
+    unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/source-sans-3-latin-ext-italic.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/source-sans-3-latin-italic.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url("fonts/source-sans-3-greek.woff2") format("woff2");
+    unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/source-sans-3-greek.woff2") format("woff2");
+    unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("fonts/source-sans-3-greek.woff2") format("woff2");
+    unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url("fonts/source-sans-3-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/source-sans-3-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("fonts/source-sans-3-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url("fonts/source-sans-3-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/source-sans-3-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: "Source Sans 3";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("fonts/source-sans-3-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* Fix line spacing with 1.2em font size */
 p {
     line-height: 1.7;
@@ -130,18 +239,18 @@ img {
 }
 
 /* Landing page in one view, no scroll (owner, 2026-12-30). On a wide screen the column takes its width from the
-   window height, so the figure shrinks to fit and every edge stays in line: 331px is the height of all but the
+   window height, so the figure shrinks to fit and every edge stays in line: 343px is the height of all but the
    figure, 1920/1134 the figure's shape (change it with the figure). The floor keeps the header on one line. */
 @media (min-width: 992px) {
     .quarto-about-solana:has(.featured-header) { padding: 1.4em 0 0 !important; }
     .quarto-about-solana:has(.featured-header) #title-block-header { display: none; }  /* empty, 18px high */
     #quarto-content:has(.featured-header) { grid-template-rows: auto; }  /* the default keeps 60px free below */
     main:has(.featured-header) {
-        width: clamp(630px, (100vh - 331px) * 1920 / 1134, 764px);
+        width: clamp(630px, (100vh - 343px) * 1920 / 1134, 764px);
         margin: 0 auto !important;
     }
     main:has(.featured-header) :is(h1, p, img) { margin: 0; }
     main:has(.featured-header) h1 { margin-bottom: 0.1em; }
-    main:has(.featured-header) .featured-header { margin: clamp(0.2em, (100vh - 800px) * 0.3, 1em) 0 0.2em; }
-    main:has(.featured-header) .text-center p { margin-top: 0.4em; line-height: 1.45; text-wrap: balance; }
+    main:has(.featured-header) .featured-header { margin: clamp(0.2em, (100vh - 812px) * 0.3, 1em) 0 0.2em; }
+    main:has(.featured-header) .text-center p { margin-top: 1em; line-height: 1.45; text-wrap: balance; }
 }

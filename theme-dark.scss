@@ -1,4 +1,6 @@
 /*-- scss:defaults --*/
+$web-font-path: false;   // no import from Google Fonts; styles.css loads the font from fonts/
+$font-family-sans-serif: "Source Sans 3", "Source Sans Pro", sans-serif;
 $body-bg: #23241C;      // the figures' olive hue, dark
 $body-color: #D8D9CC;
 $link-color: #7FC4D6;
