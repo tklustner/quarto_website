@@ -10,12 +10,21 @@ page-layout: full
 <div class="globe"></div>
 <ul class="visually-hidden">
 <li data-country="United States of America">
-<p><b>Chicago</b> <span>| 2020–2023</span><br>Second-language service programming<br>Cybersecurity curriculum design, Kazakhstan</p>
-<p><b>New Orleans</b> <span>| 2019–2020</span><br>Social casework</p>
-<p><b>Mississippi</b> <span>| 2016–2018</span><br>English instruction, youth</p>
+<p><b>Chicago</b> <span>2020–2023</span></p>
+<ul><li>Second-language service programming</li><li>Cybersecurity curriculum design, Kazakhstan</li></ul>
+<p><b>New Orleans</b> <span>2019–2020</span></p>
+<ul><li>Social casework</li></ul>
+<p><b>Mississippi</b> <span>2016–2018</span></p>
+<ul><li>English instruction, youth</li></ul>
 </li>
-<li data-country="Kazakhstan"><p><b>Kazakhstan</b> <span>| via Chicago</span></p></li>
-<li data-country="Egypt"><p><b>Cairo</b> <span>| 2018–2019</span><br>English instruction, university<br>Teacher training, to 2020</p></li>
+<li data-country="Kazakhstan">
+<p><b>Kazakhstan (via Chicago)</b></p>
+<ul><li>Cybersecurity curriculum design</li></ul>
+</li>
+<li data-country="Egypt">
+<p><b>Cairo</b> <span>2018–2019</span></p>
+<ul><li>English instruction, university</li><li>Teacher training, to 2020</li></ul>
+</li>
 </ul>
 </div>
 <script src="/charts/assets/globe/d3-array.min.js"></script>

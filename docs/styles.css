@@ -306,7 +306,9 @@ main:has(#places) #title-block-header { position: absolute; width: 1px; height: 
 #places .globe { width: min(100%, 100vh - 190px, 640px); margin: 30px auto 0; }
 #places .globe .target { cursor: default; }
 #globe-tip p { margin: 0; font-size: inherit; line-height: inherit; }
-#globe-tip p + p { margin-top: 7px; }
+#globe-tip ul { margin: 0; padding-left: 16px; }
+#globe-tip li { margin: 0; }
+#globe-tip ul + p { margin-top: 7px; }
 .globe .link { fill: none; stroke: var(--bs-link-color); stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 0.1 5; pointer-events: none; }
 
 /* Data Visualizations: a reel of small figures above the globe, which build_charts.py writes. The full entries stay in

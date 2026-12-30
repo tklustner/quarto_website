@@ -1,7 +1,7 @@
 // The About page: the globe alone, with the countries the owner worked in or for. The unseen list in about.qmd is the
 // source: each entry names its country of the map file, and its text is the tip. The globe itself is globe.js.
 (async () => {
-    const entries = new Map([...document.querySelectorAll("#places li")].map(item => [item.dataset.country, item]));
+    const entries = new Map([...document.querySelectorAll("#places li[data-country]")].map(item => [item.dataset.country, item]));
     const showTip = (name, event) =>
         siteTip.show(event, ...[...entries.get(name).children].map(part => part.cloneNode(true)));
 
