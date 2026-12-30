@@ -4,6 +4,7 @@ author: "Tim Klustner"
 date: 2026-07-10
 countries: [Honduras]
 category: Land use
+image: /charts/assets/bajo_aguan_divergence.png
 bibliography: honduras.bib
 csl: https://www.zotero.org/styles/nature
 ---
@@ -34,9 +35,9 @@ IFC's own compliance mechanism[@cao] found the bank had failed to conduct risk-c
 
 The 2009 coup galvanized disparate civil groups to organized resistance. MUCA began occupying Dinant-affiliated palm oil infrastructure, including 21 plantations in December 2009. These actions forced the Lobo administration to promise MUCA 11,000 hectares and service expansion in Bajo Aguán. Between the December 2009 occupation and April 2010 agreement, at least six MUCA members were assassinated.[@kerssen] Land transfers stalled as a result, while the coercive apparatus that had operated during negotiations persisted. A second wave of simultaneous land recuperations across Tocoa cooperatives and the CREM zone – documented 2017-2021– represents the last organized smallholder resistance before the Convenio window. It ended the year before the agreement was signed.[@radio_progreso]
 
-*Figure 2: Land Clearing Peaked After a Fourteen-Month Silence*
+*Figure 2*
 
-![](/charts/assets/bajo_aguan_divergence.png)
+![](/charts/assets/bajo_aguan_divergence.png){fig-alt="Three stacked bar charts for Bajo Aguán, 2017–2025: violent events a month, land protests a month by peasants and by company workers, and forest loss a year. Violent events continue throughout. Peasant protests stop between 1 November 2023 and 30 December 2024, shown as a shaded band. Forest loss is 961 ha in 2021, 341 ha in 2022, and 974 ha in 2025, the highest year."}
 *Peasant/MUCA protests rise after the Convenio, then stop from November 2023 to late December 2024; forest loss passes its 2021 peak in 2025.*
 
 **III. Method**
@@ -64,9 +65,9 @@ On 18 January 2023, Omar Cruz Tomé, president of the Los Laureles cooperative, 
 
 Cruz Tomé's case was not exceptional. Plataforma Agraria recorded 12 campesino assassinations in the two years following the Convenio's signing.[@radio_progreso] Los Laureles – one of the valley's best-organized cooperatives and among its most targeted – held over 600 hectares of land that Dinant had claimed through usurpación agravada charges against Cruz Tomé and his co-defendants.[@radio_progreso] The case was dismissed. He was then killed under state protection. Forest clearing in the valley resumed its increase in 2023, the same year organized cooperative leadership was eliminated under the watch of the protection mechanism that was supposed to prevent it (see Figure 4). The Convenio's enforcement architecture could not survive contact with the entrenched interests it was designed to constrain.[@radio_progreso]
 
-*Figure 4: Dry Years Don't Explain Rising Abandonment*
+*Figure 4*
 
-![](/charts/assets/aguan_mechanism.png)
+![](/charts/assets/aguan_mechanism.png){fig-alt="Three stacked bar charts for Bajo Aguán, 2017–2025: smallholder abandonment, forest loss, and February–April rain. Abandonment is 10 ha in 2019 and 5 ha in 2020, between 375 and 486 ha from 2021 to 2024, and 1,431 ha in 2025, a provisional value. Rain is above its 221 mm mean in 2021, 2022, and 2025, and below it in 2023 and 2024."}
 *Abandonment rises sharply from 2021 onward; 2023–2024 below-mean precipitation does not account for the abandonment trend, ruling out drought as a primary driver.*
 
 **V. From silence to operations: Los Cachos and the limits of absent violence (Jan 2023-Feb 2025)**

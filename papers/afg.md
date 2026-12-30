@@ -29,9 +29,9 @@ The relevant question for the Afghanistan ban is therefore not if it succeeded n
 
 Three analytical steps operationalize the divergence detection logic. First, a cultivation-precipitation baseline is established for each province using pre-ban data (2015–2021), characterizing the historical relationship between rainfall anomaly and cultivated area. Post-ban residuals – observed cultivation minus precipitation-predicted cultivation – isolate the coercive signal from climatic variation. Second, cross-correlation analysis between UCDP enforcement event counts and NDVI-derived vegetation anomalies identifies the lead/lag structure: whether enforcement activity precedes or follows cultivation change, and by how many months. A positive lag indicates enforcement is driving compliance, while a negative lag indicates authorities are reacting to cultivation decisions already made. Third, the spatial distribution of enforcement events within each province is characterized using the Clark-Evans nearest-neighbor statistic, which distinguishes clustered from dispersed enforcement presence. Clustering indicates coherent territorial coverage; dispersal indicates porous enforcement.
 
-*Figure 1: Provincial Patterns of Precipitation, Cultivation & Enforcement: 2022-2025*
+*Figure 1*
 
-![](/charts/assets/afg_precip_enforcement_5prov.png)
+![](/charts/assets/afg_precip_enforcement_5prov.png){fig-alt="Grid of small bar charts for Badakhshan, Balkh, Helmand, Kabul, and Nangarhar, harvest years 2022–2025, with rows for rain against its mean, opium poppy area, and enforcement events. Poppy falls to 681 ha in Helmand and to zero in Balkh, Kabul, and Nangarhar by 2025. In Badakhshan it falls from 4,305 to 1,573 ha in 2023, then rises to 7,408 ha in 2024 and 6,639 ha in 2025. Rain is below its mean in every year except 2024 in Helmand and Nangarhar."}
 
 **IV. Helmand: Enforcement Coherence & Compliance**
 
