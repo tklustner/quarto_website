@@ -29,6 +29,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - 2026-12-30 (landing page). Watch what it does, not only what it says. [look: Quiet helper]
 - 2026-12-30 (origins, Honduras). Find who told both sources, then count once. The long account: `proposal_forge/lessons_learned.md`, 2026-12-30. [compare: Twin reports]
 - 2026-12-30 (chart restyle). Color what the page does not already name. The long account: lesson 34. [tell: Echoed label]
+- 2026-12-30 (globes, page check). Run a new check on old work first. The long account: lesson 36. [look: Old shelf]
 
 ## A. House conventions
 
@@ -65,6 +66,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - Order: no two neighbors come from one case. One figure of each case in turn, newest case first, in the page's order within a case.
   - The globe starts over the Pacific (`HOME` in `globe.js`, both pages), and over Asia for a visitor with reduced motion.
   - No scroll bar: the arrows, a sideways swipe or the wheel over the reel move it. A selected country changes color only; it takes no border.
+- **Phone** (owner, 2026-12-30). No page slides sideways on a phone. A long web address or code word wraps, and a table wider than the screen scrolls in its own box while its caption stays in view (`styles.css`, last block). A figure that spans the window uses Quarto's `::: {.column-screen}`, never `width: 100vw`, which counts the scroll bar and is too wide. `page_check.mjs` checks this on each page a change shows on.
 - **Services page** (owner, 2026-12-30). One row per offer: its line and scope, and a small drawing of one finding from a published case. `build_services.py` writes the rows before every render from its `OFFERS` list.
   - Each drawing keeps its finding as a sentence, word for word. When the case no longer holds that sentence, the render stops: correct the drawing, then the sentence.
   - A new case does not change a drawing. "update website" proposes the change, and the owner picks.
@@ -131,3 +133,5 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 34. **Color goes to what the chart does not already name.** On 2026-12-30 one palette rule (a red per place) was carried to all four Cameroon charts. In the trend reversals chart each panel title already names the place, so the reds repeated it, and forest loss and rain looked the same; the owner asked for a color per metric. For each chart, list what the panels, rows and labels name, then give color to the comparison the title makes. This stops holding when a reader must follow one thing across charts that sit side by side: there, keep one color for it.
 
 35. **A page that grows past the window also grows the ruler.** On 2026-12-30 the reel stretched the Data Visualizations page past the window and cut off its right arrow, while the phone check printed an overflow of 0: it compared the page with `innerWidth`, which a phone view widens to fit the page. The screenshot showed it. Compare each element's right edge with the width that the test set, and look at the picture before you call a layout good.
+
+36. **A check that runs only on new work leaves the old faults in place.** On 2026-12-30 `page_check.mjs` was written to guard each change, and its first run went over all 25 built pages instead: 11 slid sideways on a phone, some of them live for months, though each change had been looked at. We look at what we just touched, in the view we work in, so a fault that came with a page stays with it. Run a new check once over everything that exists, read each hit (one of the first alarms, our own map server, was a mistake of the check), then run it on changes only. This stops holding when a run costs money or quota, or when old work is frozen on purpose: there, check a sample and say so.
