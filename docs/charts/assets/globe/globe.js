@@ -8,7 +8,9 @@ const STILL = matchMedia("(prefers-reduced-motion: reduce)").matches;
 // onPoint(name, event): the reader points at a country; name is null when they leave it.
 // onPick(name, event): a click or a tap. waits(): true while something outside the globe holds it still.
 async function siteGlobe(host, { countries, onPoint, onPick, waits }) {
-    const HOME = 78;      // longitude in the middle at first: most cases are in view
+    // Longitude in the middle at first: the Pacific, so that the turn brings in the Americas, Africa and Asia (owner,
+    // 2026-12-30). A globe that never turns starts over Asia, where most cases are in view.
+    const HOME = STILL ? 78 : -130;
     const TILT = -14;     // the globe turns left and right only
     const MS_TURN = 600;
     const SPIN = 0.006;   // degrees a millisecond: one slow turn a minute
