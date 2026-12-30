@@ -2,8 +2,7 @@
 
 **Waiting on you** (2026-11-30):
 
-- [sudan-toll-source](tightening.md#sudan-toll-source): correct the attribution of the Sudan toll sentence?
-- [sudan-gap-scope](tightening.md#sudan-gap-scope): check more points for the coverage gap, or narrow the sentence?
+- [sudan-gap-scope](tightening.md#sudan-gap-scope): narrow the two coverage sentences to Khartoum and Wad Madani? (checked 2026-12-30: yes)
 - [paper-dates-june-2025](tightening.md#paper-dates-june-2025): are the June 2025 dates correct?
 - [camcar-road-input](tightening.md#camcar-road-input): measure the road input, or leave the claim?
 - [site-figures-short](tightening.md#site-figures-short): leave the older figures that have no build script as they are?
@@ -14,26 +13,27 @@ Internal doc, not a site page (excluded in `_quarto.yml`). Open gaps only; a clo
 
 Written 2026-12-30, after the Services and About pages. All 24 site pages pass `page_check.mjs`; ship with `ship_site.py` (both in `claude_skills/tools/`).
 
-1. [sudan-toll-source](tightening.md#sudan-toll-source): a live attribution error. Open both source pages, then change one sentence (20 minutes).
-2. [sudan-gap-scope](tightening.md#sudan-gap-scope), same paragraph.
-3. The yes-or-no item: [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
-4. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
-5. [site-figures-short](tightening.md#site-figures-short): rebuild the two Honduras charts first (60 minutes, no Earth Engine).
-6. [stale-stylesheet](tightening.md#stale-stylesheet): a returning visitor can see a new page in the old styles.
+1. [sudan-gap-scope](tightening.md#sudan-gap-scope): a live claim that is too wide. The check is done and the new sentences are drafted; the owner picks (5 minutes).
+2. The yes-or-no item: [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
+3. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
+4. [site-figures-short](tightening.md#site-figures-short): rebuild the two Honduras charts first (60 minutes, no Earth Engine).
 
 ## Open
 
-### sudan-toll-source
-
-> **Decision needed:** correct the attribution of the toll sentence?
-
-The [toll sentence](work/sar_blindness/sar_blindness.md#L159) says "ACLED recorded at least 28,700 people killed and 12 million forcibly displaced". ACLED records conflict events and fatalities, not displacement. ACLED passed 28,700 fatalities by the end of November 2024 ([ACLED](https://acleddata.com/africa/horn-of-africa/sudan/)), so the count is a minimum for the longer gap. One search found no source for "12 million"; a UN OCHA analysis of December 2024 gives more than 14 million displaced ([ReliefWeb](https://reliefweb.int/report/sudan/sudan-crisis-situational-analysis-23-december-2024)). Both come from search summaries on 2026-11-30; the pages were not opened. Proposal: give the fatality count to ACLED and the displacement count to its publisher, each with its date and a citation. Recommendation: yes, after "verify source" on both pages.
-
 ### sudan-gap-scope
 
-> **Decision needed:** check more points, or narrow the sentence?
+> **Decision needed:** narrow the two coverage sentences as below?
 
-The [gap sentence](work/sar_blindness/sar_blindness.md#L157) covers "much of Sudan" from December 2021, but the Copernicus catalogue was read at one point only (15.50° N, 32.56° E, 2021–2025). The next paragraph says that the imagery captures "exactly zero instances" of the violence, and the page now names one pass (26 August 2022). Proposal: read 3 more points in the catalogue (no Earth Engine quota, one request at a time); if a point shows more passes, narrow both sentences. Recommendation: check.
+The [gap sentence](work/sar_blindness/sar_blindness.md#L157) says that "much of Sudan" was blacked out from December 2021 to April 2025, and the end of the [next paragraph](work/sar_blindness/sar_blindness.md#L159) says that the imagery captures "exactly zero instances of this violence". Checked on 2026-12-30 in the Copernicus catalogue (Sentinel-1 ground-range images, by day, one point per city):
+
+| City | Images, 24 Dec 2021 to 31 Mar 2025 | Of these, in the war |
+|---|---|---|
+| Khartoum | 1 (26 Aug 2022) | 0 |
+| Wad Madani | 1 (26 Aug 2022) | 0 |
+| El Fasher | 1 (5 Oct 2024) | 1 |
+| Nyala | 90 | 60 |
+
+So the gap holds for Khartoum and Wad Madani, and both sentences are too wide: Nyala was imaged throughout, and El Fasher once in the war. Proposal, sentence 1: "Sentinel-1 coverage over central Sudan, including the capital Khartoum, was blacked out between December 2021 and April 2025, from the failure of the ESA's Sentinel-1B satellite to the start of Sentinel-1C (outside a single pass in August 2022)." Sentence 2: "Over Khartoum and Wad Madani, open-access Sentinel-1 has no image of the war's first 23 months." Recommendation: yes.
 
 ### paper-dates-june-2025
 
