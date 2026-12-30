@@ -82,7 +82,7 @@ img {
 .navbar .nav-link[href^="mailto:"],
 .contact-button {
     display: inline-block;
-    border: 1.5px solid var(--tk-button);
+    border: 1.5px solid var(--tk-button, currentColor);
     border-radius: 999px;
     color: var(--tk-ink) !important;
     text-decoration: none;
@@ -123,4 +123,21 @@ img {
     .navbar .nav-link[href^="mailto:"] {
         margin: 0.4em 0 0.6em 0.5em;
     }
+}
+
+/* Landing page in one view, no scroll (owner, 2026-12-30). On a wide screen the column takes its width from the
+   window height, so the figure shrinks to fit and every edge stays in line: 331px is the height of all but the
+   figure, 1920/1134 the figure's shape (change it with the figure). The floor keeps the header on one line. */
+@media (min-width: 992px) {
+    .quarto-about-solana:has(.featured-header) { padding: 1.4em 0 0 !important; }
+    .quarto-about-solana:has(.featured-header) #title-block-header { display: none; }  /* empty, 18px high */
+    #quarto-content:has(.featured-header) { grid-template-rows: auto; }  /* the default keeps 60px free below */
+    main:has(.featured-header) {
+        width: clamp(630px, (100vh - 331px) * 1920 / 1134, 764px);
+        margin: 0 auto !important;
+    }
+    main:has(.featured-header) :is(h1, p, img) { margin: 0; }
+    main:has(.featured-header) h1 { margin-bottom: 0.1em; }
+    main:has(.featured-header) .featured-header { margin: clamp(0.2em, (100vh - 800px) * 0.3, 1em) 0 0.2em; }
+    main:has(.featured-header) .text-center p { margin-top: 0.4em; line-height: 1.45; text-wrap: balance; }
 }
