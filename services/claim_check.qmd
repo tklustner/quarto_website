@@ -1,0 +1,39 @@
+---
+title: Claim Check
+aliases:
+  - /services/opacity_monitoring.html
+  - /services/opacity_due_diligence.html
+---
+
+## The problem
+
+Officials, funders, and buyers act on numbers that someone else collects: a fire count, an export total, a satellite alert, a month with no reports. A number can be collected correctly and still miss what it is taken to measure.
+
+In Punjab, the official fire count falls 90% from 2021 to 2026. By 2026, most fires are detected after the count's main satellite has made its last daytime pass.
+
+## What I do
+
+For one claim, I find a second record that is collected in a different way: another satellite, a customs filing, or a partner country's trade data. I compare the two over the same place and dates, in the same units. Then I test each explanation for the gap, the ordinary ones first.
+
+## What you get
+
+A concise memo with maps and charts, a 60-minute walkthrough, and one revision round. The memo gives:
+
+- one of three answers: the claim holds, it does not hold, or public records cannot settle it;
+- the recount, with its range and the source of each number;
+- the test behind each explanation, and which ones remain;
+- if the answer is unsettled, the record that would settle it.
+
+A gap between two records is not evidence of wrongdoing by itself. Timing is agreed in the scope, once I know which records exist. The same check can be repeated each season or quarter.
+
+## Proof
+
+- [Punjab's fire count fell 90%. Did the burning?](/papers/punjab_haryana_state_line/punjab_haryana_state_line.html): what an official fire count misses when fields burn later in the day.
+- [Dating a mine halt and restart: Man Maw, Myanmar](/work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html): how long five public records take to show one mine's halt, and what else could explain each.
+- [Sentinel-1 change detection limits for small structures](/work/small_rocky_footprints/small_rocky_footprints.html): how small a change radar can detect, and when "no change" means unknown.
+- [Weighing rival explanations: Recounting Rwanda's 2025 tin excess](/work/tin_rival_weighing/tin_rival_weighing.html): public records locate 1,305–1,512 t of Rwanda's 2025 tin ore with no declared source. On the UN Group of Experts' own metric, the reported 58% rise is 25% once low-value lots are removed.
+- [SAR blindness: Wet soil, small footprints](/work/sar_blindness/sar_blindness.html): why free Sentinel-1 radar misses single buildings, and which test detects a 19.3 km earthwork.
+
+---
+
+Reach me at <tim@timklustner.com>

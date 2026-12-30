@@ -101,6 +101,8 @@ Transitioning farmers to rice or other foodstuffs remains the most sustainable a
 
 While opium cultivation will likely persist due to enduring global demand, local conditions are shifting. Many major EAOs have already moved to reject poppy farming because of its severe social costs, signaling a rare alignment between community needs and insurgent political strategies. Recognizing and reinforcing these qualitative shifts offers a unique opportunity to weaken the opium economy’s hold over Myanmar’s borderlands and dismantle one of the most durable drivers of regional violence.
 
+*To have a claim like this one checked: [Claim check](/services/claim_check.html) or <tim@timklustner.com>.*
+
 ## References
 
 ::: {#refs}

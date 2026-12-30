@@ -63,6 +63,8 @@ Broadening the scope of responses to include non-military approaches is essentia
 
 As violence across both states increasingly converges around infrastructure, the ability to secure and govern chokepoints may ultimately determine whether the state or nonstate actors shape the rules of movement, trade, and authority in southern Mexico.
 
+*To have a claim like this one checked: [Claim check](/services/claim_check.html) or <tim@timklustner.com>.*
+
 ## References
 
 ::: {#refs}

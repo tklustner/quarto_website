@@ -50,7 +50,7 @@ Unique among the five provinces in the panel, Badakhshan's cultivation area has 
 
 **VI. Findings**
 
-The two-province comparison above confirms the divergence detection logic. Where enforcement coherence was sufficient to meet the credibility threshold – Helmand – satellite-derived vegetation anomalies follow enforcement events by five months, and cultivation collapsed to near zero. Where it was not – Badakhshan – the sequence inverts. Cultivation trends upward throughout the panel regardless of enforcement event counts. The precipitation-residual baseline confirms that neither pattern is a result of climatic variation.
+The two-province comparison above confirms the divergence detection logic. Where enforcement coherence was sufficient to meet the credibility threshold – Helmand – satellite-derived vegetation anomalies follow enforcement events by five months, and cultivation collapsed to near zero. Where it was not – Badakhshan – the sequence inverts. Cultivation falls in 2023, then passes its 2022 level in 2024 and 2025. The precipitation-residual baseline confirms that neither pattern is a result of climatic variation.
 
 Badakhshan represents a compliance failure, not a detection failure. The methodology reads the province correctly: high enforcement visibility against rising cultivation is the signal, versus a data problem. Monitoring systems that aggregate event counts without accounting for their spatial coherence will misread this as partial ban progress. The R= 1.28 dispersion statistic and negative lead/lag together identify what event counts alone cannot: enforcement presence was never dense enough to function as a credible constraint.
 
@@ -71,6 +71,8 @@ The five-province panel was selected to maximize cultivation baseline variance a
 The lead/lag finding in Helmand carries more inferential uncertainty than the Badakhshan result. Event-type disaggregation would distinguish whether checkpoints, active eradication, or armed encounters drove the five-month lead. This matters because the credibility threshold argument depends on enforcement presence changing cultivators' forward-looking cost calculations, not just observable evasion costs at the time of enforcement.
 
 The methodology confirms that in Helmand enforcement precedes compliance by five months. It cannot confirm which enforcement type crossed the credibility threshold. In Badakhshan, this constraint is less consequential. The inversion is robust regardless of event type: authorities reacting to cultivation decisions already made looks the same whether those events are checkpoints or eradication operations. The sequencing is the signal. In Badakhshan, the incoherence finding is robust. What disaggregation would add is precision on its cause – whether fragmented presence reflects resource constraints, terrain, or deliberate non-enforcement.
+
+*To have a claim like this one checked: [Claim check](/services/claim_check.html) or <tim@timklustner.com>.*
 
 ## References
 

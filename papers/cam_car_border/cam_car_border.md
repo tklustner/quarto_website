@@ -98,6 +98,8 @@ These three steps should be decided sequentially. MINTP has nothing to condition
 
 The real execution risk is coordination problems across three ministries without a standing mechanism orchestrating momentum. A light joint committee or MOU tying the buffer's designation, conditioning, and funding to the same 2 km geography and timeline would turn three recommendations into one plan.
 
+*To have a claim like this one checked: [Claim check](/services/claim_check.html) or <tim@timklustner.com>.*
+
 ## References
 
 ::: {#refs}

@@ -156,6 +156,8 @@ Sentinel-1 coverage over much of Sudan, including the capital Khartoum, was blac
 
 In Sudan in this period, ACLED recorded at least 28,700 people killed and 12 million forcibly displaced. Within the blackout swath, open-access Sentinel-1 imagery captures exactly zero instances of this violence.
 
+*To have a claim like this one checked: [Claim check](/services/claim_check.html) or <tim@timklustner.com>.*
+
 ## Appendix: Data and parameters
 
 Platform

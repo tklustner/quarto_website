@@ -7,9 +7,11 @@ about:
 
 # Tim Klustner
 
-<p class="description">Conflict geographer detecting coercion where actors can manipulate the record.</p>
+<p class="description">Conflict geographer testing the record where actors can manipulate it.</p>
 
 <p class="featured-header">Featured – Punjab's fire count fell 90%. Did the burning?</p>
+
+Officials fine and pay by this satellite count. By 2026, most fires are detected after its main satellite has passed.
 
 ![](/charts/assets/punjab_haryana_state_line_aqua.png){fig-alt="Eight rows, one a season from 2019 to 2026. At the left, three curves a row show the time of day at which NOAA-20, Aqua, and GK2A detect fires in Punjab. NOAA-20 stays between about 12:30 and 14:50. GK2A's curve goes from early afternoon to a peak near 16:30. Aqua's overlaps NOAA-20's until 2022, then goes later each season and peaks near 16:00 in 2026. At the right, a bar a row shows Aqua detections per 100 NOAA-20 detections: about 22 until 2022, then 25, 41, 78, and 131 in 2026."}
 

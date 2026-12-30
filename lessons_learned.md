@@ -51,6 +51,8 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - Order: in every list of papers or checks (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check (not checked by the script).
   - Link text for a writeup is its front-matter `title:`, in the Cases and Methods lists, the Data Visualizations "From:" credits and the Services proof lists. The landing page feature header may use the part before the colon.
   - A Cases or Methods entry is: linked title; month and year (from `date:`); blurb. Each of the first two lines ends in `<br>`.
+  - Last line of a writeup's main text, before its Appendix or References (owner, 2026-12-30): "To have a claim like this one checked:", then the matching Services page and the email, in italic. `check_layout.py` stops the render without it.
+  - A writeup in `work/` that is also a case is listed under Cases too, with a blurb in plain words; it keeps its address (owner, 2026-12-30; first: Myanmar tin, Rwanda tin).
   - A list page has subheaders only when it holds two or more kinds (Methods: Checks, Systems; Cases: none).
   - A Data Visualizations entry is: the question, bold; the place, then the data period as a date range in parentheses, on every entry (owner, 2026-11-30); the method and "From:" credit, italic; the image.
   - On that page, Satellite Imagery is the first section because it is the most striking and unusual to look at. The other sections are ordered by their newest source writeup, and entries are newest first within each section; two sections with the same date keep their order.

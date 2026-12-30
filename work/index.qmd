@@ -18,11 +18,11 @@ Tests a supplier's declared tin volumes against public trade and customs records
 
 **[The war-risk screen: Gleaning signal from noise in maritime conflict shipping](war_risk_check/war_risk_check.html)** <br>
 **September 2026** <br>
-Screens out false Sentinel-1 structural damage leads with minimal open imagery, cutting projected costs of real-time verification by 88% on the Ras Isa case.
+Screens out false Sentinel-1 structural damage leads with minimal open imagery, cutting projected verification costs by 88% on the Ras Isa case.
 
 **[SAR blindness: Wet soil, small footprints](sar_blindness/sar_blindness.html)** <br>
 **August 2026** <br>
-Why open-access Sentinel-1 radar missed 31 km of newly built siege walls, and what can be done to increase detection capacity for small-footprint structures.
+Why four of five tests on open-access Sentinel-1 radar missed a newly built siege wall, and what can be done to increase detection capacity for small-footprint structures.
 
 ## Systems
 

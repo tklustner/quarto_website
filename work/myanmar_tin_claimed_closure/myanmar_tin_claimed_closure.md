@@ -120,3 +120,5 @@ An analyst might close this question using archive very-high-resolution (VHR) sc
 The channels are consistent with a partial restart of mining at Man Maw between March and November 2025. The three-month China customs mean is inside its range in October 2025 and above it from January 2026. Meanwhile, clearing within 1 km of the pit grows each year, to 9.92 ha in 2026.
 
 Crisis Group reports the restart without a timeframe. Together, radar and customs give one: the restart registers after 2 March 2025 and by November 2025.
+
+*To have a claim like this one checked: [Claim check](/services/claim_check.html) or <tim@timklustner.com>.*

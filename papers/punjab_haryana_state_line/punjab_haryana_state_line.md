@@ -122,6 +122,8 @@ What happens to Punjab's official count can happen to any fire count from a pass
 
 While a metric improves, the outcome it measures can stay the same. In these cases, the former in fact obscures the latter. Before you fine, pay, or claim progress on a falling count, ask what might make the count incomplete.
 
+*To have a claim like this one checked: [Claim check](/services/claim_check.html) or <tim@timklustner.com>.*
+
 ## References
 
 ::: {#refs}

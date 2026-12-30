@@ -7,9 +7,7 @@ Tools, methods, and insights for organizations where standard data sources are n
 
 **[War-risk screen](/services/war_risk_screen.html)** – Open-imagery screen of reported strike damage at a port or terminal, before commercial imagery is bought: one strike, one site.
 
-**[Opacity due diligence](/services/opacity_due_diligence.html)** – Adaptive evaluation of satellite, event, and financial signals for a case of interest: one entity, one area, bounded time period.
-
-**[Opacity monitoring](/services/opacity_monitoring.html)** – The same adaptive evaluation, sustained across multiple areas and time periods, for persistently opaque information environments.
+**[Claim check](/services/claim_check.html)** – Test of one published number or claim against a record collected another way: one claim, one place, one period.
 
 **[Ground truth infrastructure](/services/ground_truth_infra.html)** – Build and deploy SMS-based field reporting infrastructure for underconnected communities.
 

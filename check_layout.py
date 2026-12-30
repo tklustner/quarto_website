@@ -99,6 +99,10 @@ for path in sorted(ROOT.glob("services/*.qmd")):
     page = str(path.relative_to(ROOT))
     newest_first(f"{page}, proof links", [cite(page, m["title"], m["link"]) for m in PROOF_LINE.finditer(body(page))])
 
+for path in sorted(p for d in ("papers", "work") for p in ROOT.glob(f"{d}/**/*") if p.suffix in (".md", ".qmd")):
+    if path.stem not in ("index", "skivu") and "](/services/" not in path.read_text():  # skivu is off the site
+        errors.append(f"{path.relative_to(ROOT)}: no last line that links to its service")
+
 if errors:
     sys.exit("check_layout failed (rules: lessons_learned.md, Part A):\n  " + "\n  ".join(errors))
 print("check_layout: ok")

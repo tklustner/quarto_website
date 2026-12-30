@@ -272,6 +272,8 @@ The smelter's site records would also differentiate and test the dummy mine alte
 
 It does not appear that any national entity records site-level figures. On 2 April 2026 the Group asked Rwanda to clarify "the reported origins of increased cassiterite and coltan exports".[@unsc2026s466] As of 11 June 2026, it is awaiting a response.
 
+*To have a claim like this one checked: [Mirror-trade check](/services/mirror_trade_check.html) or <tim@timklustner.com>.*
+
 ## Appendix {.unnumbered #sec-appendix}
 
 @tbl-a1 lists the data sources, @tbl-a2 the parameters and @tbl-a3 the instrument checks. Code and the numbers freeze file are available on request.

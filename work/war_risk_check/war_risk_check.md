@@ -92,6 +92,8 @@ The estimated cost for the Ras Isa case without the screen: USD 8,609.
 
 Given a 25 km² minimum order at USD 40/km², this single VHR task costs around USD 1,000.
 
+*To have a claim like this one checked: [War-risk screen](/services/war_risk_screen.html) or <tim@timklustner.com>.*
+
 ## Appendix: Data and parameters
 
 **Tools, Method steps 1–3.**

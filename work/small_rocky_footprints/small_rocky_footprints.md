@@ -105,6 +105,8 @@ Requiring two tracks to agree misses most changes that appear on only one. With 
 
 "No change detected" does not mean a building is intact. At the 50 random points, we take contrast (how much brighter than its surroundings) and limit (change detected half the time) from early passes and use the second measure. Under the limit, a later injected total loss is detected 14% of the time. More than 1 dB over it, the rate is 88%. Over all injected dates, the rate is 37% ([Appendix A6](#a6)). Pixels whose contrast is under their limit hold 63% of the injected dates and 86% of the missed losses. Before any damage, users can use free Sentinel-1 radar to find where a loss would likely go undetected, and send field teams or costly imagery there first.
 
+*To have a claim like this one checked: [Claim check](/services/claim_check.html) or <tim@timklustner.com>.*
+
 ## References
 
 ::: {#refs}
