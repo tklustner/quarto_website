@@ -72,7 +72,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - Each drawing keeps its finding as a sentence, word for word. When the case no longer holds that sentence, the render stops: correct the drawing, then the sentence.
   - A new case does not change a drawing. "update website" proposes the change, and the owner picks.
   - The dots on the Ground truth globe are for show: two shades of blue, never gold.
-- **About page** (owner, 2026-12-30). The turning globe alone, whole in the window with no scroll. It shades each country the owner worked in or for, and the tip holds the places, dates and activities. No other text shows.
+- **About page** (owner, 2026-12-30). The first sentence with "Hablo español.", then the turning globe, whole in the window with no scroll. No email line: the menu's "Get in touch" button does that. It shades each country the owner worked in or for, and the tip holds the places, dates and activities. No other text shows.
   - The unseen list in `about.qmd` is the source. It stays in the page for screen readers and search engines, and its dates are the owner's.
   - The dotted line is work done in one place for another, and the tip at its far end says so ("Kazakhstan (via Chicago)").
   - A tip gives the place in bold, then its years, then one bullet for each activity; no pipes (owner, 2026-12-30).

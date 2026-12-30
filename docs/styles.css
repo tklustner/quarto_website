@@ -299,11 +299,12 @@ img {
     #cases .globe { position: static; width: 100%; max-width: 340px; margin: 0 auto; }
 }
 
-/* About: the same globe alone, whole in the window with no scroll (owner, 2026-12-30). The title and the list are there for
-   a screen reader; 190px is the menu and free space above and below. */
+/* About: one line, then the same globe, whole in the window with no scroll (owner, 2026-12-30). The title and the list are
+   there for a screen reader; 280px is the menu, the line, and free space above and below. */
 main:has(#places) { width: 100%; margin: 0 auto !important; }
 main:has(#places) #title-block-header { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-#places .globe { width: min(100%, 100vh - 190px, 640px); margin: 30px auto 0; }
+main:has(#places) > p { max-width: 792px; margin: 20px auto 0; text-align: center; text-wrap: balance; }
+#places .globe { width: min(100%, 100vh - 280px, 640px); margin: 22px auto 0; }
 #places .globe .target { cursor: default; }
 #globe-tip p { margin: 0; font-size: inherit; line-height: inherit; }
 #globe-tip ul { margin: 0; padding-left: 16px; }
