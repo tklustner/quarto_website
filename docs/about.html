@@ -77,7 +77,7 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 
 
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=6ffe8a6a">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -321,23 +321,25 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>I use disagreements between data sources to find what official numbers miss where actors can manipulate what is reported about them.</p>
-<!-- The list is the source: about_globe.js shades its places. Newest first. -->
+<!-- The page shows the globe alone (owner, 2026-12-30). The list is unseen, but a screen reader and a search engine read
+     it, and it is the source: about_globe.js shades each country and shows its entry as the tip. Newest first. -->
 <div id="places">
 <div class="globe"></div>
-<ul>
-<li tabindex="0" data-shapes="Illinois|Kazakhstan" data-link="-87.63,41.88 67,48" data-years="2020–2023"><b>Chicago</b><small>2020–2023 | Second-language service programming</small><small>Cybersecurity curriculum design, Kazakhstan</small></li>
-<li tabindex="0" data-shapes="Louisiana" data-years="2019–2020"><b>New Orleans</b><small>2019–2020 | Social casework</small></li>
-<li tabindex="0" data-shapes="Egypt" data-years="2018–2020"><b>Cairo</b><small>2018–2019 | English instruction, university</small><small>Teacher training, to 2020</small></li>
-<li tabindex="0" data-shapes="Mississippi" data-years="2016–2018"><b>Mississippi</b><small>2016–2018 | English instruction, youth</small></li>
+<ul class="visually-hidden">
+<li data-country="United States of America">
+<p><b>Chicago</b> <span>| 2020–2023</span><br>Second-language service programming<br>Cybersecurity curriculum design, Kazakhstan</p>
+<p><b>New Orleans</b> <span>| 2019–2020</span><br>Social casework</p>
+<p><b>Mississippi</b> <span>| 2016–2018</span><br>English instruction, youth</p>
+</li>
+<li data-country="Kazakhstan"><p><b>Kazakhstan</b> <span>| via Chicago</span></p></li>
+<li data-country="Egypt"><p><b>Cairo</b> <span>| 2018–2019</span><br>English instruction, university<br>Teacher training, to 2020</p></li>
 </ul>
 </div>
-<script src="./charts/assets/globe/d3-array.min.js"></script>
-<script src="./charts/assets/globe/d3-geo.min.js"></script>
-<script src="./charts/assets/globe/topojson-client.min.js"></script>
-<script src="./charts/assets/globe/globe.js"></script>
-<script src="./charts/assets/globe/about_globe.js"></script>
-<p>Hablo español. Reach me at <a href="mailto:tim@timklustner.com" class="email">tim@timklustner.com</a></p>
+<script src="./charts/assets/globe/d3-array.min.js?v=62a43522"></script>
+<script src="./charts/assets/globe/d3-geo.min.js?v=18ceef74"></script>
+<script src="./charts/assets/globe/topojson-client.min.js?v=bc057598"></script>
+<script src="./charts/assets/globe/globe.js?v=3be94b01"></script>
+<script src="./charts/assets/globe/about_globe.js?v=776bbffe"></script>
 
 
 

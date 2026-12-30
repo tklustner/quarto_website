@@ -72,10 +72,11 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - Each drawing keeps its finding as a sentence, word for word. When the case no longer holds that sentence, the render stops: correct the drawing, then the sentence.
   - A new case does not change a drawing. "update website" proposes the change, and the owner picks.
   - The dots on the Ground truth globe are for show: two shades of blue, never gold.
-- **About page** (owner, 2026-12-30). The Cases globe, with the places the owner worked, beside a short list, newest first. The list in `about.qmd` is the source, and its dates are the owner's.
-  - A city shades its state or country: Chicago Illinois, New Orleans Louisiana, Cairo Egypt. State outlines are in `charts/assets/globe/us_states.json` (Census Bureau, from us-atlas).
+- **About page** (owner, 2026-12-30). The turning globe alone, whole in the window with no scroll. It shades each country the owner worked in or for, and the tip holds the places, dates and activities. No other text shows.
+  - The unseen list in `about.qmd` is the source. It stays in the page for screen readers and search engines, and its dates are the owner's.
   - The dotted line is work done in one place for another, and the tip at its far end says so ("Kazakhstan | via Chicago").
-  - It starts over the Atlantic (`home` in `about_globe.js`), and is as large as the window allows, with the list at its right (`styles.css`, `#places`).
+  - It starts over the Atlantic (`home` in `about_globe.js`).
+- **Every stylesheet and script that the site owns is linked by its content hash** (owner, 2026-12-30). A browser keeps a file for 10 minutes, so a returning visitor used to get a new page with the old styles. `stamp_assets.py` adds the hash after every render, for any such file, so a new one needs nothing.
 - **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
   - Order: in every list of papers or checks (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check (not checked by the script).
   - Link text for a writeup is its front-matter `title:`, in the Cases list, the Data Visualizations "From:" credits and the Services proof lists. The landing page feature header may use the part before the colon.

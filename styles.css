@@ -299,24 +299,15 @@ img {
     #cases .globe { position: static; width: 100%; max-width: 340px; margin: 0 auto; }
 }
 
-/* About: the same globe beside the places the owner worked; the dotted line is work for a place from another one */
-/* The globe takes the height that the window leaves: 335px is the menu, the text and the margins (owner, 2026-12-30) */
-main:has(#places) { width: fit-content; max-width: 100%; margin: 0.5em auto 0 !important; }
-main:has(#places) > p { max-width: 792px; }
-#places { display: grid; grid-template-columns: minmax(0, clamp(360px, 100vh - 335px, 760px)) 320px; gap: 44px; align-items: center; margin: 18px 0 20px; }
-#places ul { list-style: none; margin: 0; padding: 0; }
-#places li { padding: 11px 0; border-top: 1px solid var(--tk-land); line-height: 1.3; cursor: default; }
-#places li:first-child { border-top: 0; }
-#places b { font-size: 0.9em; font-weight: 600; color: var(--bs-link-color); }
-#places li:is(:hover, :focus-visible, .lit) b { text-decoration: underline; }
-#places small { display: block; margin-top: 3px; font-size: 0.74em; color: var(--tk-muted); }
-#places .globe .target { stroke-width: 4; cursor: default; }
+/* About: the same globe alone, whole in the window with no scroll (owner, 2026-12-30). The title and the list are there for
+   a screen reader; 190px is the menu and free space above and below. */
+main:has(#places) { width: 100%; margin: 0 auto !important; }
+main:has(#places) #title-block-header { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#places .globe { width: min(100%, 100vh - 190px, 640px); margin: 30px auto 0; }
+#places .globe .target { cursor: default; }
+#globe-tip p { margin: 0; font-size: inherit; line-height: inherit; }
+#globe-tip p + p { margin-top: 7px; }
 .globe .link { fill: none; stroke: var(--bs-link-color); stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 0.1 5; pointer-events: none; }
-
-@media (max-width: 767.98px) {
-    #places { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-    #places .globe { width: 100%; max-width: 340px; margin: 0 auto; }
-}
 
 /* Data Visualizations: a reel of small figures above the globe, which build_charts.py writes. The full entries stay in
    the page, unseen; the browser fetches a full figure when a reader opens it (charts/lazy.lua). */

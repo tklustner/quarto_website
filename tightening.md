@@ -60,10 +60,6 @@ The tin, Cameroon, and SAR footprint charts are in house style since 2026-12-30.
 - **Cameroon orientation map:** made in QGIS, in the old font. Its N10 is gold; the charts draw the N10 in light red.
 - **12 older figures with no build script found.** Recommendation: leave them, unless the owner still has the data or the QGIS projects.
 
-### stale-stylesheet
-
-Logged here 2026-12-30, after the owner saw the new About list with no styles. GitHub Pages lets a browser keep `styles.css` for 10 minutes, and the page and its stylesheet are kept apart, so just after a push a returning visitor can get the new page with the old styles. The scripts in `charts/assets/globe/` have the same gap. `page_check.mjs` does not see it, because it opens a fresh browser. Proposal: a post-render script that adds the file's hash to each link (`styles.css?v=6b34f0c4`), so that a changed file has a new address.
-
 ### legacy-alt-text
 
 15 figures on honduras, afg, mich_guer and nshan have no alt text, and no Data Visualizations image from before 2026-12-14 has any, except the coltan and forest loss charts. Proposal: draft alt text from each image and caption (as `fig-alt`), and approve all of it in one table. `inventory.py` of `update website` lists the writeup figures.

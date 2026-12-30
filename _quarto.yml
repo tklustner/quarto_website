@@ -10,6 +10,9 @@ project:
     - build_services.py
     # Stops the render when a list or figure entry breaks the layout rules.
     - check_layout.py
+  post-render:
+    # Gives the stylesheet and the globe scripts a new address when they change, so no browser keeps an old copy.
+    - stamp_assets.py
   # Internal docs, not site pages.
   render:
     - "*.qmd"
