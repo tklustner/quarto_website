@@ -31,6 +31,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - 2026-12-30 (chart restyle). Color what the page does not already name. The long account: lesson 34. [tell: Echoed label]
 - 2026-12-30 (globes, page check). Run a new check on old work first. The long account: lesson 36. [look: Old shelf]
 - 2026-12-30 (Services and About). Tie a copied number to the sentence behind it. The long account: lesson 37. [keep: Loose copy]
+- 2026-12-30 (Punjab landing line). Say whose records a percent counts. The long account: `proposal_forge/lessons_learned.md`, 2026-12-30. [tell: Bare percent]
 
 ## A. House conventions
 
