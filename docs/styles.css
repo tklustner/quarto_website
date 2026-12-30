@@ -84,6 +84,9 @@ img {
     display: inline-block;
     border: 1.5px solid var(--tk-button, currentColor);
     border-radius: 999px;
+    min-width: 8.8em;  /* one width for "Get in touch" and the check mark with "Email copied" */
+    text-align: center;
+    white-space: nowrap;
     color: var(--tk-ink) !important;
     text-decoration: none;
 }
@@ -95,6 +98,7 @@ img {
 
 .contact-button {
     padding: 0.45em 1.4em;
+    min-width: 9.6em;
 }
 
 .contact-button,
@@ -124,43 +128,6 @@ img {
         margin: 0.4em 0 0.6em 0.5em;
     }
 }
-
-/* Email panel (scripts.html): opens under any email link */
-#email-panel {
-    position: fixed;
-    inset: auto;
-    margin: 0;
-    padding: 0.8em 1em;
-    border: 1.5px solid var(--tk-button, currentColor);
-    border-radius: 14px;
-    background: var(--tk-page);
-    color: var(--tk-ink);
-}
-
-.email-row {
-    display: flex;
-    align-items: center;
-    gap: 1em;
-}
-
-.email-address { user-select: all; }
-
-#email-panel button {
-    min-width: 5.5em;
-    padding: 0.2em 0.9em;
-    border: 1.5px solid var(--tk-button, currentColor);
-    border-radius: 999px;
-    background: var(--tk-button);
-    color: var(--tk-page);
-}
-
-.email-open {
-    margin-top: 0.5em;
-    font-size: 0.85em;
-    color: var(--tk-muted);
-}
-
-.email-open a { margin-left: 0.7em; }
 
 /* Landing page in one view, no scroll (owner, 2026-12-30). On a wide screen the column takes its width from the
    window height, so the figure shrinks to fit and every edge stays in line: 331px is the height of all but the

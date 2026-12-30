@@ -62,3 +62,4 @@ Written 2026-10-16 as a backfill from `git log` (owner-approved). One line per s
 - 2026-12-30 (contact button, owner): rounded; olive in light mode, the lightest gray of the palette in dark mode; moved to the far right corner of the menu, with search between it and the light/dark switch.
 - 2026-12-30 (landing page, owner): the whole home page fits one view with no scroll on a wide screen; the empty space at the top is gone and the figure scales with the window height.
 - 2026-12-30 (email links, owner): every email link opens a small panel (address, Copy, Gmail, Outlook, mail app) in place of the computer's mail app.
+- 2026-12-30 (email links, owner): the panel is replaced: a click on any email link copies the address and shows a check mark with "Email copied" for 2 s.
