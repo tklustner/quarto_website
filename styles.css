@@ -259,8 +259,9 @@ img {
    comes from build_cases.py. A shaded country is a link, so it takes the link color. */
 #cases { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 36px; align-items: start; }
 #case-globe { position: sticky; top: 90px; margin-top: 70px; }
-#case-globe svg { display: block; width: 100%; height: auto; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
-#case-globe svg:active { cursor: grabbing; }
+#case-globe svg { display: block; width: 100%; height: auto; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+#case-globe g { cursor: grab; }
+#case-globe g:active, #case-globe g:active .target { cursor: grabbing; }
 #case-globe .sea { fill: var(--tk-sea); }
 #case-globe .land { fill: var(--tk-land); }
 #case-globe .case { fill: var(--bs-link-color); fill-opacity: 0.62; stroke: var(--tk-page); stroke-width: 0.7; pointer-events: none; transition: fill-opacity 0.15s; }
