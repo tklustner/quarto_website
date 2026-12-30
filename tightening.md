@@ -46,6 +46,10 @@ The [gap sentence](work/sar_blindness/sar_blindness.md#L157) covers "much of Sud
 
 The paper says that the N10 [squeezes land at more than double the corridor-wide rate](papers/cam_car_border/cam_car_border.md#L55) (25.9% vs. 11%). The score script uses [closeness to the N10 as one of its three inputs](../cam_car_border/scripts/corridor_grazing_suitability.py#L77-L84). The part of the gap that comes from that input is not measured. Proposal: rerun on the local files without the road input. Recommendation: measure before the figure is quoted elsewhere; the Services proof line does not use it.
 
+### phone-sideways-scroll
+
+Written 2026-12-30, found by `claude_skills/tools/page_check.mjs` on its first run over the built site. On a phone (390 px wide), 11 writeup addresses are wider than the screen, so the whole page slides sideways: afg, cam_car_border, honduras, mich_guer, nshan, punjab_haryana_state_line, tin_rival_weighing (both addresses), sar_blindness, small_rocky_footprints, and war_risk_check. The causes are long web addresses in the reference lists that do not wrap (six pages) and tables wider than the screen (the rest). The Punjab page does it on a computer too. Proposal: in `styles.css`, let the links in the reference list wrap, and let a wide table scroll inside its own box; then run `page_check.mjs` on all pages. Smaller: the embedded map on the Honduras page is 7 px too wide on a computer, and on a phone the map cuts off its own two labels and its source line.
+
 ### site-figures-short
 
 > **Decision needed:** leave the older figures that have no build script as they are?
