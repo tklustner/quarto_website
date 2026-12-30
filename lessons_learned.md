@@ -25,6 +25,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - 2026-12-14 (Myanmar tin paper published). Test a surprise against your own table first.
 - 2026-12-14 (Myanmar tin site update). Say which numbering you read before you act.
 - 2026-12-14 (Myanmar tin landing page). Name the object before the finding it supports.
+- 2026-12-30 (Punjab paper published). Contrast two numbers only in one unit. The long account: `proposal_forge/lessons_learned.md`, 2026-12-30. [tell: Uneven pair]
 
 ## A. House conventions
 

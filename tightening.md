@@ -12,7 +12,7 @@ Internal doc, not a site page (excluded in `_quarto.yml`). Open gaps only; a clo
 
 ## If picking next
 
-Written 2026-12-14.
+Written 2026-12-30. The Punjab paper is on every page that it concerns and left nothing open; these four are older.
 
 1. [sudan-toll-source](tightening.md#sudan-toll-source): a live attribution error. Open both source pages, then change one sentence (20 minutes).
 2. [sudan-gap-scope](tightening.md#sudan-gap-scope), same paragraph.
