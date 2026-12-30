@@ -21,8 +21,7 @@
         countries: places.flatMap(p => p.shapes).map(name => ({ name })),
         more: states.features,
         link: places.find(p => p.link)?.link,
-        home: STILL ? -10 : -50,  // every place is in view from here, and the dotted line crosses the top
-        tilt: -35,
+        home: -34,  // the Atlantic, with the Americas and Africa at its sides (owner, 2026-12-30)
         label: "Globe with each place in the list shaded, and a dotted line from Chicago to Kazakhstan.",
         waits: () => siteTip.pinned() || document.querySelector(`#places li:is(${hover}:focus-visible)`),
         onPoint(name, event) {

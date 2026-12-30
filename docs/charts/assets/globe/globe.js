@@ -8,13 +8,13 @@ const STILL = matchMedia("(prefers-reduced-motion: reduce)").matches;
 // onPoint(name, event): the reader points at a country; name is null when they leave it.
 // onPick(name, event): a click or a tap. waits(): true while something outside the globe holds it still.
 // The rest is for the About page. more: features to shade beside the countries of the map file. link: [from, to], two
-// points joined by a dotted line. home and tilt: the view at first. label: the text for a screen reader.
-async function siteGlobe(host, { countries, onPoint, onPick, waits, more = [], link, home, tilt = -14,
+// points joined by a dotted line. home: the longitude in the middle at first. label: the text for a screen reader.
+async function siteGlobe(host, { countries, onPoint, onPick, waits, more = [], link, home,
     label = "Globe with the country of each case shaded. The list on this page holds the same cases." }) {
     // Longitude in the middle at first: the Pacific, so that the turn brings in the Americas, Africa and Asia (owner,
     // 2026-12-30). A globe that never turns starts over Asia, where most cases are in view.
     const HOME = home ?? (STILL ? 78 : -130);
-    const TILT = tilt;    // the globe turns left and right only
+    const TILT = -14;     // the globe turns left and right only
     const MS_TURN = 600;
     const SPIN = 0.006;   // degrees a millisecond: one slow turn a minute
     const world = await (await fetch(new URL("countries-110m.json", GLOBE_DIR))).json();
