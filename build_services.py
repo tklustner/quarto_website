@@ -52,8 +52,8 @@ def war_risk():
 
 
 def claim_check():
-    body = (text(0, 12, "Punjab’s fires first detected before 15:00, about when the main")
-            + text(0, 30, "satellite of the official count makes its last daytime pass"))
+    body = (text(0, 12, "Fires first detected by 15:00, about when officials’ main")
+            + text(0, 30, "satellite takes its last daytime look over Punjab"))
     for y, year, share in ((42, "2021", 39), (66, "2026", 1)):
         w = 250 * share / 100
         body += (text(0, y + 13, year) + bar(42, y, w, "hot") + bar(43 + w, y + 0.5, 249 - w, "gone", 15)
