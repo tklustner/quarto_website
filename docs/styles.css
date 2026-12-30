@@ -300,7 +300,10 @@ img {
 }
 
 /* About: the same globe beside the places the owner worked; the dotted line is work for a place from another one */
-#places { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 36px; align-items: center; margin: 26px 0 30px; }
+/* The globe takes the height that the window leaves: 335px is the menu, the text and the margins (owner, 2026-12-30) */
+main:has(#places) { width: fit-content; max-width: 100%; margin: 0.5em auto 0 !important; }
+main:has(#places) > p { max-width: 792px; }
+#places { display: grid; grid-template-columns: minmax(0, clamp(360px, 100vh - 335px, 760px)) 320px; gap: 44px; align-items: center; margin: 18px 0 20px; }
 #places ul { list-style: none; margin: 0; padding: 0; }
 #places li { padding: 11px 0; border-top: 1px solid var(--tk-land); line-height: 1.3; cursor: default; }
 #places li:first-child { border-top: 0; }

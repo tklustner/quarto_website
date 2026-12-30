@@ -1,5 +1,6 @@
 ---
 title: About
+page-layout: full
 ---
 
 I use disagreements between data sources to find what official numbers miss where actors can manipulate what is reported about them.

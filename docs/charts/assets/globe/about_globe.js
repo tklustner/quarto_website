@@ -13,8 +13,12 @@
         globe.mark(place ? place.shapes : []);
         for (const p of places) p.item.classList.toggle("lit", p === place);
     };
-    const showTip = (name, event) => siteTip.show(event,
-        siteTip.line("div", of(name).item.querySelector("b").textContent, of(name).item.dataset.years));
+    // The first shape of an entry is where the work was done; a second one is where the dotted line ends.
+    const showTip = (name, event) => {
+        const { item, shapes } = of(name), place = item.querySelector("b").textContent;
+        siteTip.show(event, name === shapes[0] ? siteTip.line("div", place, item.dataset.years)
+            : siteTip.line("div", name, `via ${place}`));
+    };
 
     const hover = matchMedia("(hover: hover)").matches ? ":hover, " : "";
     const globe = await siteGlobe(document.querySelector("#places .globe"), {
