@@ -31,11 +31,12 @@
     });
     const projection = d3.geoOrthographic().translate([220, 220]).scale(216).clipAngle(90);
     const path = d3.geoPath(projection);
-    add(svg, "path", { class: "sea", d: path({ type: "Sphere" }) });
-    const ground = add(svg, "path", { class: "land" });
+    const disc = add(svg, "g", {});  // the round shape alone, without the corners of the drawing
+    add(disc, "path", { class: "sea", d: path({ type: "Sphere" }) });
+    const ground = add(disc, "path", { class: "land" });
     // An unseen shape with a wide edge sits under each country, so that a small one is easy to point at.
-    for (const shape of shapes) shape.target = add(svg, "path", { class: "target" });
-    for (const shape of shapes) shape.mark = add(svg, "path", { class: "case" });
+    for (const shape of shapes) shape.target = add(disc, "path", { class: "target" });
+    for (const shape of shapes) shape.mark = add(disc, "path", { class: "case" });
 
     let yaw = -HOME;
     const draw = () => {
@@ -70,37 +71,16 @@
         tip.style.top = `${event.pageY + 16}px`;
     };
 
-    let turn = 0;  // the latest turn; an older one stops when it sees a newer number
-    // The globe turns slowly until the reader points at, drags or tabs to a case; then it stays where it is.
-    const spin = () => {
-        const me = turn;
-        let last = performance.now();
-        const step = now => {
-            if (me !== turn) return;
-            yaw -= Math.min(100, Math.max(0, now - last)) * SPIN;  // no jump when a hidden tab comes back
-            last = now;
-            draw();
-            requestAnimationFrame(step);
-        };
-        requestAnimationFrame(step);
-    };
+    let aim = null;  // the turn toward a case, while it runs
     const face = c => {
         const features = shapes.filter(s => s.cases.includes(c)).map(s => s.feature);
         const goal = -d3.geoCentroid({ type: "FeatureCollection", features })[0];
-        const from = yaw, by = ((goal - yaw) % 360 + 540) % 360 - 180, start = performance.now(), me = ++turn;
-        const time = still ? 1 : MS_TURN;
-        const step = now => {
-            if (me !== turn) return;
-            const t = Math.min(1, Math.max(0, (now - start) / time));
-            yaw = from + by * (1 - (1 - t) ** 3);
-            draw();
-            if (t < 1) requestAnimationFrame(step);
-        };
-        requestAnimationFrame(step);
+        if (still) { yaw = goal; draw(); return; }
+        aim = { from: yaw, by: ((goal - yaw) % 360 + 540) % 360 - 180, start: performance.now() };
     };
 
     let drag = null, dragged = false;
-    svg.addEventListener("pointerdown", event => { drag = { x: event.clientX, yaw }; dragged = false; turn++; });
+    disc.addEventListener("pointerdown", event => { drag = { x: event.clientX, yaw }; dragged = false; aim = null; });
     addEventListener("pointermove", event => {
         if (!drag) return;
         const dx = event.clientX - drag.x;
@@ -112,7 +92,6 @@
     for (const shape of shapes) {
         shape.target.addEventListener("pointermove", event => {
             if (pinned() || drag) return;
-            turn++;
             showTip(shape, event);
             light(shape.cases);
         });
@@ -129,8 +108,29 @@
     addEventListener("keydown", event => { if (event.key === "Escape") hideTip(); });
     for (const c of cases) {
         for (const type of ["mouseenter", "focus"]) c.link.addEventListener(type, () => { face(c); light([c]); });
-        for (const type of ["mouseleave", "blur"]) c.link.addEventListener(type, () => light([]));
+        for (const type of ["mouseleave", "blur"]) c.link.addEventListener(type, () => { aim = null; light([]); });
     }
     draw();
-    if (!still) spin();
+
+    // The globe turns slowly, and waits while the reader is on it, drags it, is on a title or has a tip open. A touch
+    // screen keeps :hover after the finger leaves, so there only the drag and the tip count.
+    const hover = matchMedia("(hover: hover)").matches ? ":hover, " : "";
+    const waits = () => drag || pinned() || (hover && disc.matches(":hover"))
+        || document.querySelector(`#cases li a:is(${hover}:focus-visible)`);
+    let last = performance.now();
+    const step = now => {
+        const passed = Math.min(100, Math.max(0, now - last));  // no jump when a hidden tab comes back
+        last = now;
+        if (aim) {
+            const t = Math.min(1, Math.max(0, (now - aim.start) / MS_TURN));
+            yaw = aim.from + aim.by * (1 - (1 - t) ** 3);
+            if (t === 1) aim = null;
+            draw();
+        } else if (!waits()) {
+            yaw -= passed * SPIN;
+            draw();
+        }
+        requestAnimationFrame(step);
+    };
+    if (!still) requestAnimationFrame(step);
 })();

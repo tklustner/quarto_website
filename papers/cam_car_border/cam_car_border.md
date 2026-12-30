@@ -22,7 +22,7 @@ People living in Gado and Lolo have developed a diversified economy during their
 
 ### Environmental Precarity in the Borderlands
 
-![Three stacked time-series panels showing displaced population, precipitation, and NDVI trends in the corridor from 2014 to 2026.](figures/context_timeseries.png){#fig-context-timeseries}
+![Displaced population is on a log scale. Wet-season rainfall is an average over the whole corridor.](figures/context_timeseries.png){#fig-context-timeseries fig-alt="Three stacked time-series panels showing displaced population, precipitation, and NDVI in the corridor, 2013–2025."}
 
 Three environmental conditions make living precarious for humans in the corridor, regardless of national origin. The first is arithmetic: land readily available for concentrated human living is scarce, independent of CAR political upheaval. Over three-quarters (75.5%) of the corridor is covered in closed-canopy tropical forest. Just 5,530 km² total (23.8%) of corridor land – including grass and shrubland, built and bare land – can sustain livestock grazing, farming, and human dwelling.
 
@@ -38,7 +38,7 @@ Particularly dry years mean more and longer walking for women and girls: a 10% p
 
 Since 2018, forest-loss and precipitation trend reversals have tracked in the same direction in 6 of the last 8 years near the N10, and 5 of 8 near Lolo. This dynamic is consistent with a mechanism where precipitation enables opportunistic land conversion when rainfall is more abundant, not less.
 
-![Process-tracing chart comparing the timing of year-over-year trend reversals in forest loss, precipitation, and displacement near the N10 road and Lolo camp, 2018-2025.](/charts/assets/cam_car_border_reversal_diagnostic.png){#fig-reversal-diagnostic}
+![Forest loss and precipitation move in the same direction in 6 of 8 years at Gado and near the N10, and in 5 of 8 at Lolo. Precipitation is one series for the whole corridor.](/charts/assets/cam_car_border_reversal_diagnostic.png){#fig-reversal-diagnostic fig-alt="Process-tracing chart comparing the timing of year-over-year trend reversals in forest loss, precipitation, and displacement at Gado camp, at Lolo camp, and near the N10 road, 2018–2025. Upward triangles mark a rise from the year before, downward triangles a fall."}
 
 Refugee camps are known to concentrate land degradation nearby. Elsewhere, degradation effects fall off about five kilometers from camp boundaries.[@dampha_salemi_polasky_2022] On this evidence, squeezed land in the corridor should likewise concentrate near Gado and Lolo camps. It does (see @fig-distance-decay below). The N10 road turns out to matter more.
 
@@ -50,7 +50,7 @@ While mining permits cover 57% of corridor land, mining is barely elevated aroun
 
 A supplementary sweep of the N10 corridor using Sentinel-1 synthetic aperture radar (SAR; 2015–2026)[@sentinel1_sar] found no visual evidence of new roadside construction across 125 km of sampled points. While this result undercuts large-scale roadside buildup as a land degradation driver along the N10, Sentinel-1 is less able to distinguish minute features, such as small-scale land conversion activities, informal storage structures, or low-density settlement.
 
-![Cumulative annual forest-loss timeline (2001-2025) comparing the N10 road corridor, Gado camp, and Lolo camp against the AOI-wide baseline, with the 2013 Séléka coup and 2014 camp-opening marked.](figures/hansen_forest_loss_timeline.png){#fig-hansen-timeline}
+![Loss is a share of the forest standing in each zone in 2000. AOI-wide is the whole corridor.](figures/hansen_forest_loss_timeline.png){#fig-hansen-timeline fig-alt="Two stacked line charts of annual and cumulative forest loss, 2001–2025, comparing the N10 road, Gado camp, and Lolo camp against the corridor-wide baseline, with the 2013 Séléka coup and the 2014 camp opening marked. The N10 line ends highest in both."}
 
 Forest loss is but one of the N10's environmental consequences. 0.24% (55.7 km²) of corridor land converted from grazing-eligible to a competing use (crop, built, or bare land). One-quarter (13.9 km²) of this grazing land loss occurred within 2 km of the N10, even though this band covers just 4.2% of total corridor area. The N10 squeezes land at more than double the corridor-wide rate: 25.9% vs. 11%.
 
@@ -58,7 +58,7 @@ The decreasing land-squeeze at camp fringes shown in @fig-distance-decay does no
 
 Population growth cannot, however, explain concentrated land degradation around the N10. Between 2015-2025, population within 2 km of the N10 grew slower than the corridor average (30.6% vs. 32.2%), while population near Gado and Lolo camps grew 1.2 to 1.6 times faster.[@worldpop_road] Degradation concentrates at the road even when population does not.
 
-![Distance-decay chart showing the share of meaningfully squeezed land by distance from the N10 road versus from Gado and Lolo camps, out to 15 km.](/charts/assets/cam_car_border_distance_decay.png){#fig-distance-decay}
+![Land counts as squeezed when its index is above 0.1. AOI-wide is the whole corridor.](/charts/assets/cam_car_border_distance_decay.png){#fig-distance-decay fig-alt="Line chart of the share of meaningfully squeezed land by distance from the N10 road and from Gado and Lolo camps, out to 15 km. The N10 line is highest in every band."}
 
 ## Institutional Context
 

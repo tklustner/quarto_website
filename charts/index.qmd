@@ -69,7 +69,7 @@ Cameroon-CAR border corridor (2013–2025)<br>
 ![](/charts/assets/cam_car_border_distance_decay.png)
 
 **Do rainfall reversals predict land-conversion reversals?**<br>
-N10 corridor and Lolo camp (2018–2025)<br>
+N10 corridor, Gado camp, and Lolo camp (2018–2025)<br>
 *Process-tracing timing diagnostic · From: [Displacement & land pressure in Cameroon-CAR borderlands](../papers/cam_car_border/cam_car_border.html)*
 
 ![](/charts/assets/cam_car_border_reversal_diagnostic.png)

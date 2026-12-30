@@ -37,7 +37,7 @@ In June 2026 the Group reports its 58% rise figure for 2025, peaking in October 
 
 The Group interprets this evidence as "temporally and quantitatively consistent" with mineral smuggling into Rwanda from AFC/M23-controlled areas in the DRC.[@unsc2026s466]
 
-![The central bank's monthly cassiterite line, split by declared unit value. October 2025 is the peak month, and much of it is priced like the Cambodia lots.](figures/fig5_october.png){#fig-october fig-alt="Stacked bar chart of the central bank's monthly cassiterite exports in tonnes, January 2023 to August 2026. Split into tonnes at normal unit prices, tonnes whose class depends on the price bound, and hatched tonnes at low-value unit prices. October 2025 is the tallest bar, labeled 1,460 t declared with 617–812 t at low-value unit prices."}
+![October 2025 is the peak month. Its low-value tonnes are priced like the Cambodia lots.](figures/fig5_october.png){#fig-october fig-alt="Stacked bar chart of the central bank's monthly cassiterite exports in tonnes, January 2023 to August 2026. Split into tonnes at normal unit prices, tonnes whose class depends on the price bound, and hatched tonnes at low-value unit prices. October 2025 is the tallest bar, labeled 1,460 t declared with 617–812 t at low-value unit prices."}
 
 The Group weighs one alternative for explaining the 58% rise: increased production at Rwandan mines, based on what the domestic producers themselves reported to the Group. 
 
@@ -59,7 +59,7 @@ Where a mineral's properties or classification change from one regime to another
 
 The result is a single declaring chain that later records cannot verify (@fig-chain).
 
-![Ore passes the mine, and often the smelter, before an export declaration. Every public record derives from that declaration. Ore from outside Rwanda can enter at the mine or the smelter, where no later record checks what goes in.](figures/fig_chain.png){#fig-chain fig-alt="Flow diagram. A dashed box, ore from outside Rwanda, has dashed arrows into the mine and the smelter. The mine, where origin and tonnage are declared, feeds the smelter, where ore becomes metal and the metal's origin is set. Both are outlined in gold under a bracket reading 'No later record checks what enters these two nodes'. The mine also exports ore directly. Both paths reach the export declaration, which fans out to the central bank's cassiterite line, Rwanda's customs filing and importers' records. All labeling derives from one declaration."}
+![Ore passes the mine, and often the smelter, before an export declaration. Ore from outside Rwanda can enter at the mine or the smelter, where no later record checks what goes in.](figures/fig_chain.png){#fig-chain fig-alt="Flow diagram. A dashed box, ore from outside Rwanda, has dashed arrows into the mine and the smelter. The mine, where origin and tonnage are declared, feeds the smelter, where ore becomes metal and the metal's origin is set. Both are outlined in gold under a bracket reading 'No later record checks what enters these two nodes'. The mine also exports ore directly. Both paths reach the export declaration, which fans out to the central bank's cassiterite line, Rwanda's customs filing and importers' records. Every public record derives from that one declaration."}
 
 At work are three main problems:
 
@@ -110,7 +110,7 @@ The Group tests one alternative against smuggling, production at Rwandan mines a
 - a recording error the declaring chain shares;
 - a mix with no majority (Section 6).
 
-![Rwanda's tin ore shortfall at importers, June 2022 to December 2025, under each correction. Removing tin metal from the central bank's line, then the low-value lots from both records, leaves 1,248 t.](/charts/assets/tin_rival_weighing_waterfall.png){#fig-mirror fig-alt="Three horizontal bars of tin ore that Rwanda declares and importers do not record, June 2022 to December 2025: 5,195 t on the central bank's cassiterite line, 2,872 t on the customs filing with tin metal removed, and 1,248 t with low-value lots screened on both sides. The size of each correction is labeled between the bars."}
+![Removing tin metal from the central bank's line, then the low-value lots from both records, leaves 1,248 t of the 5,195 t shortfall.](/charts/assets/tin_rival_weighing_waterfall.png){#fig-mirror fig-alt="Three horizontal bars of tin ore that Rwanda declares and importers do not record, June 2022 to December 2025: 5,195 t on the central bank's cassiterite line, 2,872 t on the customs filing with tin metal removed, and 1,248 t with low-value lots screened on both sides. The size of each correction is labeled between the bars."}
 
 The Group interprets the 58% rise as "consistent with increased smuggling". Section 6 tests whether the records are also consistent with the six benign alternatives.
 
@@ -183,9 +183,9 @@ The same recount runs on two exporters where no hidden supply is expected, Peru 
 
 The recount finds ore unaccounted for by declared records. It cannot determine where that ore came from. The Group addresses the question of origin through timing.
 
-![The ore Rwanda's own mines must have produced jumps in 2025, to 1,661–2,164 t above its 2017–2018 mean, while declared ore imports from the DRC fall to zero. The recount: ore from Rwanda's mines $= X_{\text{ore}} + (X_{\text{metal}} - M_{\text{metal}})/g - M_{\text{ore}}$, where $X$ is exports, $M$ imports and $g$ the grade. The band spans the lowest to the highest tin content the data allow.](figures/fig2_node_balance.png){#fig-node-balance fig-alt="Line chart of implied Rwanda-origin tin ore in tonnes a year, 2017 to 2025, with a shaded grade band and a dotted 2017–2018 mean. The 2025 point stands well above the mean, and declared ore imports from the DRC run near zero along the bottom."}
+![In 2025, the ore Rwanda's own mines must have produced is 1,661–2,164 t above its 2017–2018 mean, while declared ore imports from the DRC fall to zero. The recount: ore from Rwanda's mines $= X_{\text{ore}} + (X_{\text{metal}} - M_{\text{metal}})/g - M_{\text{ore}}$, where $X$ is exports, $M$ imports and $g$ the grade. The band spans the lowest to the highest tin content the data allow.](figures/fig2_node_balance.png){#fig-node-balance fig-alt="Line chart of implied Rwanda-origin tin ore in tonnes a year, 2017 to 2025, with a shaded grade band and a dotted 2017–2018 mean. The 2025 point stands well above the mean, and declared ore imports from the DRC run near zero along the bottom."}
 
-![Share of each year's supply with no declared source. Rwanda's 2025 share (band) is above every Peru year. Bolivia passes it in two years (open circles, 2020 and 2021), on the lower tin-content bound.](figures/fig3_controls.png){#fig-controls fig-alt="Dot plot of year-on-year excess share of supply, in percent, for Peru and Bolivia at the highest and lowest tin content, one dot per estimable year, against a shaded band for Rwanda's 2025 share of 20.3–22.3%; two open circles for Bolivia at the lowest tin content are to the right of the band."}
+![The band is Rwanda's 2025 share. Bolivia passes it in two years (open circles, 2020 and 2021), on the lower tin-content bound.](figures/fig3_controls.png){#fig-controls fig-alt="Dot plot of year-on-year excess share of supply, in percent, for Peru and Bolivia at the highest and lowest tin content, one dot per estimable year, against a shaded band for Rwanda's 2025 share of 20.3–22.3%; two open circles for Bolivia at the lowest tin content are to the right of the band."}
 
 ## 6. From two alternatives to seven {#sec-alternatives}
 
@@ -233,7 +233,7 @@ The difference comes from coltan. The timing of declared tungsten exports is als
 
 That interpretation assumes foreign ore enters declared exports all at once. Ore held, blended or declared over months would enter gradually. Under a build-up of one to two years, no setting of the simulation reaches the first threshold (@fig-timing).
 
-![Declared coltan exports do not rise suddenly after AFC/M23 takes Rubaya on 30 April 2024. They rise from mid-2025. The dashed line marks May 2024, the month the test places a sudden rise of foreign coltan.](figures/fig_coltan.png){#fig-coltan fig-alt="Bar chart of the central bank's monthly coltan exports in tonnes, January 2023 to August 2026. A dashed line at May 2024 marks Rubaya's capture on 30 April 2024. Bars stay between about 115 and 260 t a month through 2024 and early 2025, rise from mid-2025, and reach about 720 t in August 2026."}
+![The dashed line marks May 2024, the month the test places a sudden rise of foreign coltan.](figures/fig_coltan.png){#fig-coltan fig-alt="Bar chart of the central bank's monthly coltan exports in tonnes, January 2023 to August 2026. A dashed line at May 2024 marks Rubaya's capture on 30 April 2024. Bars stay between about 115 and 260 t a month through 2024 and early 2025, rise from mid-2025, and reach about 720 t in August 2026."}
 
 The Group's satellite imagery of Rubaya "indicated a substantial increase in mining activity" over a year.[@unsc2026s466, para. 213] Again, this is evidence of more output at the source, not where the output ended up.
 
@@ -241,7 +241,7 @@ The seven alternatives keep their starting weights. The source of the 1,305–1,
 
 The Group's customs records, invoices and testimony on Rubaya are on file but not public.[@unsc2026s466, paras. 215–220] They are not scored here. The public records are as consistent with the six benign alternatives as with smuggling.
 
-![The timing of the rise is more likely under the domestic alternatives, from −0.2 to −9.5 dB, and short of the first threshold at the cautious end. Without the timing of declared coltan exports, the record ranges from −0.8 to +4.0 dB. If foreign ore builds up over 12–24 months, the record ranges from −0.5 to −2.5 dB. Dots mark medians. Negative values are more likely under the domestic alternatives.](/charts/assets/tin_rival_weighing_timing.png){#fig-timing fig-alt="Range plot of likelihood ratios in decibels, foreign ore against domestic alternatives, one row per component of the timing record. The whole record ranges from about −9.5 to −0.2 dB. Coltan timing alone ranges from −6.8 to −1.5 dB. Tin rows are near zero or slightly positive. Without coltan the record ranges from −0.8 to +4.0 dB. Two rows for foreign ore building up over 12–24 months are between −2.5 and −0.5 dB, within the shaded band of ±3 dB."}
+![At its cautious end, the timing of the rise is short of the first threshold. Without the timing of declared coltan exports, the record ranges from −0.8 to +4.0 dB. If foreign ore builds up over 12–24 months, the record ranges from −0.5 to −2.5 dB. Dots mark medians. Negative values are more likely under the domestic alternatives.](/charts/assets/tin_rival_weighing_timing.png){#fig-timing fig-alt="Range plot of likelihood ratios in decibels, foreign ore against domestic alternatives, one row per component of the timing record. The whole record ranges from about −9.5 to −0.2 dB. Coltan timing alone ranges from −6.8 to −1.5 dB. Tin rows are near zero or slightly positive. Without coltan the record ranges from −0.8 to +4.0 dB. Two rows for foreign ore building up over 12–24 months are between −2.5 and −0.5 dB, within the shaded band of ±3 dB."}
 
 ## 7. Limitations and open questions {#sec-limits}
 
