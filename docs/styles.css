@@ -352,3 +352,12 @@ main:has(#viz) { min-width: 0; width: 100%; max-width: 1230px; margin: 0.3em aut
 @media (max-width: 767.98px) {
     .offer { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
+
+/* No page slides sideways on a phone (owner, 2026-12-30): a long web address or code word wraps, and a table wider than
+   the screen scrolls in its own box while its caption stays in view. */
+#refs a, main a.uri { overflow-wrap: anywhere; }
+@media (max-width: 767.98px) {
+  main :not(pre) > code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  main table.table { display: block; overflow-x: auto; }
+  main table.table > caption { position: sticky; left: 0; box-sizing: border-box; max-width: calc(100vw - 58px); }
+}

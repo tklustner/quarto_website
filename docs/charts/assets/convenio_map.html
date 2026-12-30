@@ -54,6 +54,13 @@
     box-shadow: 0 1px 3px rgba(0,0,0,0.12);
     transform: translateX(-50%);
   }
+  @media (max-width: 767.98px) {  /* a phone: labels beside the zoom buttons, the key on as many lines as it needs */
+    .cv-label { left: 52px !important; transform: none; max-width: calc(50vw - 60px); box-sizing: border-box; }
+    .cv-label + .cv-label { left: calc(50% + 52px) !important; }
+    .cv-key { left: 0 !important; right: 0; bottom: 40px !important; transform: none !important; padding: 6px 10px !important;
+              flex-wrap: wrap; gap: 2px 14px !important; justify-content: center; }
+    .cv-key span { white-space: normal !important; }
+  }
 </style>
 <div class="cv-label" style="left:25%">
   Pre-Convenio &nbsp; 2018 – 22 Feb 2022
@@ -63,7 +70,7 @@
   Post-Convenio &nbsp; 22 Feb 2022 – 2025
   &nbsp;<span style="font-weight:400;font-size:9px;color:#999">n=114</span>
 </div>
-<div style="
+<div class="cv-key" style="
   position:fixed; bottom:24px; left:50%; transform:translateX(-50%); z-index:9999;
   background:rgba(255,255,255,0.92); border:1px solid #ddd; border-radius:3px;
   padding:8px 400px; line-height:1.8; display:flex; gap:20px; align-items:center;

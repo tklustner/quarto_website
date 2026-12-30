@@ -51,11 +51,11 @@ Second, the precipitation baseline controls for climatic variation, isolating ab
 
 *Figure 3: Distribution of Land-Related Violent Conflict, Pre/Post-Convenio*
 
+::: {.column-screen}
 ```{=html}
-<div style="width: 100vw; position: relative; left: 50%; transform: translateX(-50%);">
 <iframe src="../charts/assets/convenio_map.html" width="100%" height="560px" frameborder="0" style="border:none;"></iframe>
-</div>
 ```
+:::
   *Pre-Convenio period is dominated by VAC concentrated in Tocoa; post-Convenio period shows shift toward battles and strategic developments, with VAC declining in absolute terms but persisting. Event counts are roughly equivalent across periods.*
 
 **IV. The Convenio window: mobilization and assassination (Jan 2022-Jan 2023)**
