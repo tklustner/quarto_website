@@ -56,6 +56,12 @@ Rwanda (June 2022–December 2025)<br>
 
 ![](/charts/assets/tin_rival_weighing_waterfall.png)
 
+**Do Rwanda's coltan exports rise when AFC/M23 takes Rubaya?**<br>
+Rwanda (January 2023–August 2026)<br>
+*Monthly coltan exports, as the central bank files them · From: [Weighing rival explanations: Recounting Rwanda's 2025 tin excess](../work/tin_rival_weighing/tin_rival_weighing.html)*
+
+![](/charts/assets/tin_rival_weighing_coltan.png){fig-alt="Bar chart of the central bank's monthly coltan exports in tonnes, January 2023 to August 2026. A dashed line at May 2024 marks Rubaya's capture on 30 April 2024. Bars stay between about 115 and 260 t a month through 2024 and early 2025, rise from mid-2025, and reach about 720 t in August 2026."}
+
 **Does footprint size predict where radar misses a change?**<br>
 Sudan and Myanmar (2024–2026)<br>
 *Measured SAR shift against footprint extent, seven sites · From: [SAR blindness: Wet soil, small footprints](../work/sar_blindness/sar_blindness.html)*
@@ -67,6 +73,12 @@ Cameroon-CAR border corridor (2013–2025)<br>
 *Distance-decay analysis, N10 highway vs. Gado/Lolo camps · From: [Displacement & land pressure in Cameroon-CAR borderlands](../papers/cam_car_border/cam_car_border.html)*
 
 ![](/charts/assets/cam_car_border_distance_decay.png)
+
+**Is forest lost faster near the road, or near refugee camps?**<br>
+Cameroon-CAR border corridor (2001–2025)<br>
+*Annual and cumulative forest loss, within 2 km of the N10 and 5 km of each camp · From: [Displacement & land pressure in Cameroon-CAR borderlands](../papers/cam_car_border/cam_car_border.html)*
+
+![](/charts/assets/cam_car_border_forest_loss.png){fig-alt="Two stacked line charts of annual and cumulative forest loss, 2001–2025, comparing the N10 road, Gado camp, and Lolo camp against the corridor-wide baseline, with the 2013 Séléka coup and the 2014 camp opening marked. The N10 line ends highest in both."}
 
 **Do rainfall reversals predict land-conversion reversals?**<br>
 N10 corridor, Gado camp, and Lolo camp (2018–2025)<br>

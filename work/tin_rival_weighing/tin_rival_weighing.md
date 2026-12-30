@@ -233,7 +233,7 @@ The difference comes from coltan. The timing of declared tungsten exports is als
 
 That interpretation assumes foreign ore enters declared exports all at once. Ore held, blended or declared over months would enter gradually. Under a build-up of one to two years, no setting of the simulation reaches the first threshold (@fig-timing).
 
-![The dashed line marks May 2024, the month the test places a sudden rise of foreign coltan.](figures/fig_coltan.png){#fig-coltan fig-alt="Bar chart of the central bank's monthly coltan exports in tonnes, January 2023 to August 2026. A dashed line at May 2024 marks Rubaya's capture on 30 April 2024. Bars stay between about 115 and 260 t a month through 2024 and early 2025, rise from mid-2025, and reach about 720 t in August 2026."}
+![The dashed line marks May 2024, the month the test places a sudden rise of foreign coltan.](/charts/assets/tin_rival_weighing_coltan.png){#fig-coltan fig-alt="Bar chart of the central bank's monthly coltan exports in tonnes, January 2023 to August 2026. A dashed line at May 2024 marks Rubaya's capture on 30 April 2024. Bars stay between about 115 and 260 t a month through 2024 and early 2025, rise from mid-2025, and reach about 720 t in August 2026."}
 
 The Group's satellite imagery of Rubaya "indicated a substantial increase in mining activity" over a year.[@unsc2026s466, para. 213] Again, this is evidence of more output at the source, not where the output ended up.
 
