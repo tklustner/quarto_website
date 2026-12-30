@@ -65,6 +65,10 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - Order: no two neighbors come from one case. One figure of each case in turn, newest case first, in the page's order within a case.
   - The globe starts over the Pacific (`HOME` in `globe.js`, both pages), and over Asia for a visitor with reduced motion.
   - No scroll bar: the arrows, a sideways swipe or the wheel over the reel move it. A selected country changes color only; it takes no border.
+- **Services page** (owner, 2026-12-30). One row per offer: its line and scope, and a small drawing of one finding from a published case. `build_services.py` writes the rows before every render from its `OFFERS` list.
+  - Each drawing keeps its finding as a sentence, word for word. When the case no longer holds that sentence, the render stops: correct the drawing, then the sentence.
+  - A new case does not change a drawing. "update website" proposes the change, and the owner picks.
+  - The dots on the Ground truth globe are for show: two shades of blue, never gold.
 - **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
   - Order: in every list of papers or checks (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check (not checked by the script).
   - Link text for a writeup is its front-matter `title:`, in the Cases list, the Data Visualizations "From:" credits and the Services proof lists. The landing page feature header may use the part before the colon.

@@ -6,6 +6,8 @@ project:
     - build_cases.py
     # Writes the reel on the Data Visualizations page from that page's own entries.
     - build_charts.py
+    # Writes the rows on the Services page, and stops the render when a case no longer holds a number drawn there.
+    - build_services.py
     # Stops the render when a list or figure entry breaks the layout rules.
     - check_layout.py
   # Internal docs, not site pages.

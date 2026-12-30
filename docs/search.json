@@ -277,7 +277,7 @@
     "href": "services/index.html",
     "title": "Services",
     "section": "",
-    "text": "Tools, methods, and insights for organizations where standard data sources are not enough.\nMirror-trade check – Test of a supplier’s declared mineral volumes against customs records and the trade records of partner countries: one origin country, one mineral.\nWar-risk screen – Open-imagery screen of reported strike damage at a port or terminal, before commercial imagery is bought: one strike, one site.\nClaim check – Test of one published number or claim against a record collected another way: one claim, one place, one period.\nGround truth infrastructure – Build and deploy SMS-based field reporting infrastructure for underconnected communities."
+    "text": "Tools, methods, and insights for organizations where standard data sources are not enough.\n\n\n\nMirror-trade checkA supplier’s declared mineral volumes against customs and partner-country recordsOne origin country, one mineralRise in Rwanda’s tin ore exports, 202558%as reported25%low-value lots out\nWar-risk screenReported strike damage against open satellite images, before commercial imagery is boughtOne strike, one siteSix candidate strike sites, Ras Isa oil terminal, 2025traffic nearbywater or bare sandpasses: tanks\nClaim checkA published number against a record collected another wayOne claim, one place, one periodPunjab’s fires first detected before 15:00, about when the mainsatellite of the official count makes its last daytime pass202139%20261%\nGround truth infrastructureField reports by SMS from underconnected communitiesOne organization, one geographytext messagereportlive map"
   },
   {
     "objectID": "services/claim_check.html",
