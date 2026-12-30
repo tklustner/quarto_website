@@ -2,6 +2,8 @@
 title: "Dating a mine halt and restart: Man Maw, Myanmar"
 author: Tim Klustner
 date: 2026-12-14
+countries: [Myanmar]
+category: Supply chain
 bibliography: references.bib
 csl: https://www.zotero.org/styles/nature
 ---

@@ -7,7 +7,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-LIST_PAGES = ["papers/index.qmd", "work/index.qmd"]
+LIST_PAGES = ["work/index.qmd"]  # build_cases.py writes the Cases list
 CHARTS = "charts/index.qmd"
 LIST_ENTRY = re.compile(r"\*\*\[(?P<title>.+?)\]\((?P<link>[^)]+)\)\*\* ?<br>\n"
                         r"\*\*(?P<month>[A-Z][a-z]+ \d{4})\*\* ?<br>\n\S[\s\S]*")

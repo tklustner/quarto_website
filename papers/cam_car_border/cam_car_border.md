@@ -2,6 +2,8 @@
 title: "Displacement & land pressure in Cameroon-CAR borderlands"
 author: Tim Klustner
 date: 2026-08-20
+countries: [Cameroon, Central African Rep.]
+category: Land use
 bibliography: references.bib
 csl: https://www.zotero.org/styles/nature
 ---

@@ -1,8 +1,11 @@
 project:
   type: website
   output-dir: docs
-  # Stops the render when a list or figure entry breaks the layout rules.
-  pre-render: check_layout.py
+  pre-render:
+    # Writes the list on the Cases page from each writeup's front matter.
+    - build_cases.py
+    # Stops the render when a list or figure entry breaks the layout rules.
+    - check_layout.py
   # Internal docs, not site pages.
   render:
     - "*.qmd"

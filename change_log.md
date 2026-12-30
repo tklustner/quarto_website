@@ -71,3 +71,4 @@ Written 2026-10-16 as a backfill from `git log` (owner-approved). One line per s
 - 2026-12-30 (Honduras paper; owner): added Dinant's denial in its own words (Mongabay), and the sentence on Cruz Tomé's protection now quotes Radio Progreso.
 - 2026-12-30 (close out, landing page): the landing page fits one view, "Get in touch" copies the address, and no page contacts an outside company; the offer link under the home feature was considered and dropped; lessons 31 and 32.
 - 2026-12-30 (Honduras session close): four corrections to the Honduras paper are live, `PUBLISHING.md` gained a correction rule and a denial rule, lesson 33 added; no tightening entry closed.
+- 2026-12-30 (Cases page, owner): a slowly turning globe with the case countries shaded, beside a short index, replaces the list with blurbs; `build_cases.py` writes the index from each writeup's `countries:` and `category:` (Compliance, Supply chain, Land use, Security).

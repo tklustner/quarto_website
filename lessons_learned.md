@@ -54,13 +54,17 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - **Landing page in one view** (owner, 2026-12-30). On a wide screen the home page shows whole with no scroll, in windows 697px high or more inside the browser. The figure shrinks with the window; `styles.css` holds the figure's shape and the height of the rest, so change both numbers when the feature or its text changes.
 - **Pulled quotes.** The landing page quote matches its source line word for word (`75020e3`).
 - **Landing feature** (owner, 2026-11-30). The feature is the newest writeup by `date:`, unless the owner says otherwise, so that a repeat visitor sees a current page. Header, image, quote and link change together. The image comes from that writeup and sits in `charts/assets/`. `check_layout.py` does not check this rule, because the owner can keep an older feature.
+- **Cases page** (owner, 2026-12-30). A slowly turning gray globe, with the country of each case shaded, beside a short index: title, month, category; no blurbs. The turn stops when the reader points at, drags or tabs to a case.
+  - `build_cases.py` writes the index before every render from the writeup's front matter, newest first, so nobody edits `papers/index.qmd`. A case needs `countries: [Myanmar]` (names of the map file, Natural Earth) and `category:`; a wrong or missing one stops the render.
+  - Categories are the buyer's words, not the topic: Compliance, Supply chain, Land use, Security. A new one goes in `CATEGORIES` in the script and needs the owner's word.
+  - The hover tip is the title up to its colon, then the category.
 - **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
   - Order: in every list of papers or checks (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check (not checked by the script).
   - Link text for a writeup is its front-matter `title:`, in the Cases and Methods lists, the Data Visualizations "From:" credits and the Services proof lists. The landing page feature header may use the part before the colon.
-  - A Cases or Methods entry is: linked title; month and year (from `date:`); blurb. Each of the first two lines ends in `<br>`.
+  - A Methods entry is: linked title; month and year (from `date:`); blurb. Each of the first two lines ends in `<br>`.
   - Last line of a writeup's main text, before its Appendix or References (owner, 2026-12-30): "To have a claim like this one checked:", then the matching Services page and the email, in italic. `check_layout.py` stops the render without it.
-  - A writeup in `work/` that is also a case is listed under Cases too, with a blurb in plain words; it keeps its address (owner, 2026-12-30; first: Myanmar tin, Rwanda tin).
-  - A list page has subheaders only when it holds two or more kinds (Methods: Checks, Systems; Cases: none).
+  - A writeup in `work/` that is also a case is listed under Cases too (it takes `countries:` and `category:`); it keeps its address (owner, 2026-12-30; first: Myanmar tin, Rwanda tin).
+  - A list page has subheaders only when it holds two or more kinds (Methods: Checks, Systems).
   - A Data Visualizations entry is: the question, bold; the place, then the data period as a date range in parentheses, on every entry (owner, 2026-11-30); the method and "From:" credit, italic; the image.
   - On that page, Satellite Imagery is the first section because it is the most striking and unusual to look at. The other sections are ordered by their newest source writeup, and entries are newest first within each section; two sections with the same date keep their order.
 

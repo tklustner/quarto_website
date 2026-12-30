@@ -2,6 +2,8 @@
 title: "Punjab's fire count fell 90%. Did the burning?"
 author: Tim Klustner
 date: 2026-12-30
+countries: [India]
+category: Compliance
 bibliography: references.bib
 csl: https://www.zotero.org/styles/nature
 ---

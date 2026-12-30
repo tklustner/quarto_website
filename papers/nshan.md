@@ -2,6 +2,8 @@
 title: "Conflict, opium & territorial control in North Shan State"
 author: "Tim Klustner"
 date: 2025-06-01
+countries: [Myanmar]
+category: Security
 format: html
 bibliography: nshan.bib
 csl: https://www.zotero.org/styles/nature

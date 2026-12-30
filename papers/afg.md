@@ -2,6 +2,8 @@
 title: "Detecting coercion without visible enforcement: Evidence from Afghanistan's opium ban"
 author: "Tim Klustner"
 date: 2026-06-01
+countries: [Afghanistan]
+category: Compliance
 bibliography: afg.bib
 csl: https://www.zotero.org/styles/nature
 ---

@@ -2,6 +2,8 @@
 title: "Weighing rival explanations: Recounting Rwanda's 2025 tin excess"
 author: Tim Klustner
 date: 2026-10-22
+countries: [Rwanda]
+category: Supply chain
 aliases:
   - /papers/tin_rival_weighing/tin_rival_weighing.html
 bibliography: references.bib

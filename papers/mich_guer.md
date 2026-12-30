@@ -2,6 +2,8 @@
 title: "Mapping the infrastructure of violence in Michoacán and Guerrero"
 author: "Tim Klustner"
 date: 2025-06-30
+countries: [Mexico]
+category: Security
 format: html
 bibliography: mich_guer.bib
 csl: https://www.zotero.org/styles/nature

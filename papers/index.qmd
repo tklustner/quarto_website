@@ -2,39 +2,30 @@
 title: "Cases"
 ---
 
-**[Punjab's fire count fell 90%. Did the burning?](punjab_haryana_state_line/punjab_haryana_state_line.html)**<br>
-**December 2026**<br>
-Why a fall in the official count of satellite fire detections cannot show whether fewer fields burn.
+<!-- build_cases.py writes the part between the two markers before every render, from the title, date, countries and
+     category in each writeup's front matter. Do not edit it here. -->
+<!-- cases:start -->
+```{=html}
+<div id="cases">
+<div id="case-globe"></div>
+<ul>
+<li><a href="/papers/punjab_haryana_state_line/punjab_haryana_state_line.html" data-countries="India"><span class="case-title">Punjab’s fire count fell 90%. Did the burning?</span><small>December 2026 | <span class="case-category">Compliance</span></small></a></li>
+<li><a href="/work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html" data-countries="Myanmar"><span class="case-title">Dating a mine halt and restart: Man Maw, Myanmar</span><small>December 2026 | <span class="case-category">Supply chain</span></small></a></li>
+<li><a href="/work/tin_rival_weighing/tin_rival_weighing.html" data-countries="Rwanda"><span class="case-title">Weighing rival explanations: Recounting Rwanda’s 2025 tin excess</span><small>October 2026 | <span class="case-category">Supply chain</span></small></a></li>
+<li><a href="/papers/cam_car_border/cam_car_border.html" data-countries="Cameroon|Central African Rep."><span class="case-title">Displacement &amp; land pressure in Cameroon-CAR borderlands</span><small>August 2026 | <span class="case-category">Land use</span></small></a></li>
+<li><a href="/papers/honduras.html" data-countries="Honduras"><span class="case-title">Land use, coercion &amp; resistance in Bajo Aguán</span><small>July 2026 | <span class="case-category">Land use</span></small></a></li>
+<li><a href="/papers/afg.html" data-countries="Afghanistan"><span class="case-title">Detecting coercion without visible enforcement: Evidence from Afghanistan’s opium ban</span><small>June 2026 | <span class="case-category">Compliance</span></small></a></li>
+<li><a href="/papers/mich_guer.html" data-countries="Mexico"><span class="case-title">Mapping the infrastructure of violence in Michoacán and Guerrero</span><small>June 2025 | <span class="case-category">Security</span></small></a></li>
+<li><a href="/papers/nshan.html" data-countries="Myanmar"><span class="case-title">Conflict, opium &amp; territorial control in North Shan State</span><small>June 2025 | <span class="case-category">Security</span></small></a></li>
+</ul>
+</div>
+<div id="case-tip" hidden></div>
+```
+<!-- cases:end -->
 
-**[Dating a mine halt and restart: Man Maw, Myanmar](../work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html)**<br>
-**December 2026**<br>
-How long five public records take to show that Myanmar's largest tin mine stopped, and when they show it restarting.
-
-**[Weighing rival explanations: Recounting Rwanda's 2025 tin excess](../work/tin_rival_weighing/tin_rival_weighing.html)**<br>
-**October 2026**<br>
-Why a reported 58% rise in Rwanda's tin exports recounts to 25%, and why public records cannot show whether it was smuggled.
-
-**[Displacement & land pressure in Cameroon-CAR borderlands](cam_car_border/cam_car_border.html)**<br>
-**August 2026**<br>
-Why land degradation in a forced displacement corridor concentrates more along a highway than around refugee camps.
-
-**[Land use, coercion & resistance in Bajo Aguán](honduras.html)**<br>
-**July 2026**<br>
-Calculating the extent of coercive agroindustrial land control by measuring the absence of organized resistance.
-
-**[Detecting coercion without visible enforcement: Evidence from Afghanistan's opium ban](afg.html)**<br>
-**June 2026**<br>
-Evaluating whether observed compliance is coerced using satellite and cultivation data.
-
-**[Mapping the infrastructure of violence in Michoacán and Guerrero](mich_guer.html)**<br>
-**June 2025**<br>
-How transit corridors drive cartel violence; road networks as conflict infrastructure.
-
-**[Conflict, opium & territorial control in North Shan State](nshan.html)**<br>
-**June 2025**<br>
-Why armed groups increasingly target transit routes over opium cultivation zones.
-
-<!-- **[COMING SOON-Conflict, deforestation & mining in South Kivu](skivu.html)**<br>
-Mine proximity predicts conflict risk, but only with roads nearby. -->
-
----
+```{=html}
+<script src="/charts/assets/globe/d3-array.min.js"></script>
+<script src="/charts/assets/globe/d3-geo.min.js"></script>
+<script src="/charts/assets/globe/topojson-client.min.js"></script>
+<script src="/charts/assets/globe/cases_globe.js"></script>
+```
