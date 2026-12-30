@@ -10,7 +10,7 @@ Internal doc, not a site page (excluded in `_quarto.yml`). Open gaps only; a clo
 
 ## If picking next
 
-Written 2026-12-30, after the Services and About pages. All 24 site pages pass `page_check.mjs`; ship with `ship_site.py` (both in `claude_skills/tools/`).
+Written 2026-12-30, after the Cases reel. After a change to About, Cases or Data Visualizations, run `globe_steps.mjs` (command in its header); look at the pictures in one view with `tile.py`; ship with `ship_site.py` (both in `claude_skills/tools/`).
 
 1. The yes-or-no item: [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
 2. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
@@ -22,7 +22,7 @@ Written 2026-12-30, after the Services and About pages. All 24 site pages pass `
 
 > **Decision needed:** are the June 2025 dates correct?
 
-[mich_guer](papers/mich_guer.md#L4) is dated 2025-06-30 and [nshan](papers/nshan.md#L4) 2025-06-01, and the Cases list shows "June 2025" for both. The repository starts on 2026-06-01, so git cannot confirm the year. Recommendation: confirm, or give the months.
+[mich_guer](papers/mich_guer.md#L4) is dated 2025-06-30 and [nshan](papers/nshan.md#L4) 2025-06-01, and the Cases page shows "June 2025" for both. The repository starts on 2026-06-01, so git cannot confirm the year. Recommendation: confirm, or give the months.
 
 ### camcar-road-input
 

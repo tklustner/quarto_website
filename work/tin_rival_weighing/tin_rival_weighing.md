@@ -4,6 +4,8 @@ author: Tim Klustner
 date: 2026-10-22
 countries: [Rwanda]
 category: Supply chain
+# Its card on the Cases page (owner, 2026-12-30)
+image: figures/fig_chain.png
 aliases:
   - /papers/tin_rival_weighing/tin_rival_weighing.html
 bibliography: references.bib

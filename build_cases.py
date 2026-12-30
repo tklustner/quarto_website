@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Write the reel on the Cases page from the writeups. Quarto runs this before every render (_quarto.yml).
 
-Every writeup in papers/ and work/ is a case and needs `countries: [...]`, `category:` and a figure: its first one is the
-small figure of the reel. Country names are those of the map file (Natural Earth). An error stops the render."""
+Every writeup in papers/ and work/ is a case and needs `countries: [...]`, `category:` and a figure: the reel shows its first
+one, or the one that `image:` in its front matter names. Country names are those of the map file (Natural Earth). An
+error stops the render."""
 import difflib
 import json
 import re
@@ -46,9 +47,10 @@ def read_case(path, known):
     if category not in CATEGORIES:
         errors.append(f"{where}: category {category!r} is not one of {CATEGORIES}")
     first = FIGURE.search(text)
-    image = first and (ROOT / first[1].lstrip("/") if first[1].startswith("/") else path.parent / first[1])
+    named = field(front, "image") or (first and first[1])
+    image = named and (ROOT / named.lstrip("/") if named.startswith("/") else path.parent / named)
     if not image or not image.exists():
-        errors.append(f"{where}: a case needs a figure; found {first and first[1]}")
+        errors.append(f"{where}: a case needs a figure; found {named}")
     return {"title": field(front, "title"), "date": date.fromisoformat(field(front, "date")), "countries": names,
             "category": category, "image": image, "href": "/" + str(where.with_suffix(".html"))}, errors
 
@@ -85,8 +87,13 @@ def reel(name, noun, cards, *rest):
         '<p class="globe-note" hidden><span></span> · <button>Show all</button></p>', *rest, "</div>", "```", ""])
 
 
+def small_copy(case):
+    """Named for the case and its figure, so that another figure makes a new copy."""
+    return THUMBS / f"{Path(case['href']).stem}_{case['image'].stem}.jpg"
+
+
 def entry(case):
-    small = THUMBS / f"{Path(case['href']).stem}.jpg"
+    small = small_copy(case)
     thumb(case["image"], small)
     return card("a", f'href="{case["href"]}"', case, small, case["title"], f'{case["date"]:%B %Y} | {case["category"]}')
 
@@ -106,7 +113,7 @@ def main():
     cases = sorted((c for c, _ in read), key=lambda c: c["date"], reverse=True)
     THUMBS.mkdir(exist_ok=True)
     block = reel("cases", "case", map(entry, cases))
-    drop_stale(THUMBS, [f"{Path(c['href']).stem}.jpg" for c in cases])
+    drop_stale(THUMBS, [small_copy(c).name for c in cases])
     old = PAGE.read_text()
     new, n = MARKED.subn(lambda m: m[1] + block + m[2], old)
     if n != 1:
