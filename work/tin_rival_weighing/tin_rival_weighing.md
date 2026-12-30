@@ -6,6 +6,7 @@ aliases:
   - /papers/tin_rival_weighing/tin_rival_weighing.html
 bibliography: references.bib
 csl: https://www.zotero.org/styles/nature
+html-math-method: mathml   # the browser draws the formula; no outside script
 ---
 
 ## Summary {.unnumbered}
