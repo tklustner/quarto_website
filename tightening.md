@@ -4,7 +4,8 @@
 
 - [paper-dates-june-2025](tightening.md#paper-dates-june-2025): are the June 2025 dates correct?
 - [camcar-road-input](tightening.md#camcar-road-input): measure the road input, or leave the claim?
-- [site-figures-short](tightening.md#site-figures-short): leave the older figures that have no build script as they are?
+- [site-figures-short](tightening.md#site-figures-short): rebuild five charts, then four maps, and leave three as they are?
+- [old-paper-numbers](tightening.md#old-paper-numbers): correct five numbers in the Mexico and North Shan papers?
 
 Internal doc, not a site page (excluded in `_quarto.yml`). Open gaps only; a closed entry moves to [[change_log.md]].
 
@@ -31,7 +32,7 @@ The paper says that the N10 [squeezes land at more than double the corridor-wide
 
 ### site-figures-short
 
-> **Decision needed:** leave the older figures that have no build script as they are?
+> **Decision needed:** rebuild five charts, then four maps, and leave three as they are?
 
 The tin, Cameroon, SAR footprint, Honduras (Figures 2 and 4), and Afghanistan (Figure 1) charts are in house style since 2026-12-30. Still in the old style:
 
@@ -39,7 +40,22 @@ The tin, Cameroon, SAR footprint, Honduras (Figures 2 and 4), and Afghanistan (F
 - **Radar image grids:** the font is Gill Sans, set in `composite.py`. `build_fig_b.py` and `build_fig_overview.py` need Earth Engine: state the image count first. The Alsen berm composite is also 1524 px wide, under the 1800 px minimum, so the Data Visualizations page does not show it.
 - **Rocky-footprint charts:** some shades are near house values but not equal, and the cell-size chart uses gold. The Myanmar "Dump" color is gold too.
 - **Cameroon orientation map:** made in QGIS, in the old font. Its N10 is gold; the charts draw the N10 in light red.
-- **12 older figures with no build script found.** Recommendation: leave them, unless the owner still has the data or the QGIS projects.
+- **12 older figures with no build script.** Searched 2026-12-30: the event data for nine of them is on disk (ACLED: Mexico in `av_conflict_pipeline/sources/shared/Americas_conflict_2018_2025.csv`, North Shan in `script_builder/data/n_shan_conflict_2018_25.xlsx`). Recommendation:
+  - Rebuild five charts: North Shan Figures 3, 4, and 5, and Mexico Figures 2 and 3. Mexico Figure 2 also needs the federal roads from OpenStreetMap (one download).
+  - Then four maps: Honduras Figure 1 (QGIS project and layers in `archived_projects/hond_palm_oil/data`), Mexico Figure 1 (roads and avocado data to download), North Shan Figure 1 (opium zones not found), and North Shan Figure 2 (animation).
+  - Leave three: Afghanistan Figure 2 (UNODC's own map), and North Shan Figures 6 and 7 (imagery and poppy classes not found).
+
+### old-paper-numbers
+
+> **Decision needed:** correct these, each with a dated note at the end of its page?
+
+Found 2026-12-30, from the ACLED files named in [site-figures-short](tightening.md#site-figures-short), which reproduce the published charts.
+
+- **[mich_guer](papers/mich_guer.md), Figure 2 caption and text:** "over 90%" of attacks by unidentified groups within 1 km of a federal road. The chart's own bars give about 78%.
+- **[mich_guer](papers/mich_guer.md), Figure 3 caption and text:** "over 97%" of civilian-directed violence. The file gives 95% (5,023 of 5,261 violence-against-civilians events); 98% counts only the arrows drawn.
+- **[nshan](papers/nshan.md), Figure 4:** the "lethal" tactics are labeled air and drone strikes, shelling, IEDs, and grenades, but the bars match air and drone strikes almost alone (about 293 in 2024; all four give 562, as in Figure 5).
+- **[nshan](papers/nshan.md), summary:** events "nearly four times as lethal" after 2022. The file gives 2.5 times (0.39 deaths an event in 2018–2021, 0.99 in 2022–2025).
+- **[nshan](papers/nshan.md), Section IV:** a pre-2022 baseline of "43%". The file gives 0.39 deaths an event.
 
 ### legacy-alt-text
 
