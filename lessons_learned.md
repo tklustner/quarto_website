@@ -27,6 +27,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - 2026-12-14 (Myanmar tin landing page). Name the object before the finding it supports.
 - 2026-12-30 (Punjab paper published). Contrast two numbers only in one unit. The long account: `proposal_forge/lessons_learned.md`, 2026-12-30. [tell: Uneven pair]
 - 2026-12-30 (landing page). Watch what it does, not only what it says. [look: Quiet helper]
+- 2026-12-30 (origins, Honduras). Find who told both sources, then count once. The long account: `proposal_forge/lessons_learned.md`, 2026-12-30. [compare: Twin reports]
 
 ## A. House conventions
 
@@ -112,3 +113,5 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 31. **The source of a page names some of the servers it contacts; only opening it shows them all.** On 2026-12-30 a search of the home page found one request to Google Fonts. Opening all 25 pages in a browser and listing each request found a second one, inside the theme's own stylesheet, and two papers that loaded code from four more companies' servers. The same browser run then proved the fix on the live site. A search is enough only for a page with no theme, script or frame. For a claim about what a page does, open every page and record what it does.
 
 32. **A page and its stylesheet are cached apart, so a visitor can hold an old one of the first and a new one of the second.** On 2026-12-30 the owner saw a button with no outline while the live files were right. The likely cause (not confirmed in the owner's browser): the new stylesheet used a color that only the new page's theme file defined. Give such a value a fallback (`var(--tk-button, currentColor)`), and check a style change in a clean browser before you call it a cache problem. GitHub Pages keeps files for 10 minutes.
+
+33. **A citation shows where to look, not that the claim is there.** On 2026-12-30 the passages checked in the Honduras paper held 10 errors, one of them a clause that its cited article does not contain. Open each cited page and find the sentence before publication. The long account is in `proposal_forge/lessons_learned.md`, 2026-12-30.
