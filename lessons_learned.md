@@ -28,6 +28,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - 2026-12-30 (Punjab paper published). Contrast two numbers only in one unit. The long account: `proposal_forge/lessons_learned.md`, 2026-12-30. [tell: Uneven pair]
 - 2026-12-30 (landing page). Watch what it does, not only what it says. [look: Quiet helper]
 - 2026-12-30 (origins, Honduras). Find who told both sources, then count once. The long account: `proposal_forge/lessons_learned.md`, 2026-12-30. [compare: Twin reports]
+- 2026-12-30 (chart restyle). Color what the page does not already name. The long account: lesson 34. [tell: Echoed label]
 
 ## A. House conventions
 
@@ -118,4 +119,4 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 
 33. **A citation shows where to look, not that the claim is there.** On 2026-12-30 the passages checked in the Honduras paper held 10 errors, one of them a clause that its cited article does not contain. Open each cited page and find the sentence before publication. The long account is in `proposal_forge/lessons_learned.md`, 2026-12-30.
 
-34. **Color goes to what the chart does not already name.** On 2026-12-30 one palette rule (a red per place) was carried to all four Cameroon charts. In the trend reversals chart each panel title already names the place, so the reds repeated it, and forest loss and rain looked the same; the owner asked for a color per metric. For each chart, list what the panels, rows and labels name, then give color to the comparison the title makes.
+34. **Color goes to what the chart does not already name.** On 2026-12-30 one palette rule (a red per place) was carried to all four Cameroon charts. In the trend reversals chart each panel title already names the place, so the reds repeated it, and forest loss and rain looked the same; the owner asked for a color per metric. For each chart, list what the panels, rows and labels name, then give color to the comparison the title makes. This stops holding when a reader must follow one thing across charts that sit side by side: there, keep one color for it.
