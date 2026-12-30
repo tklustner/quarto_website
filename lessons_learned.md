@@ -30,6 +30,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - 2026-12-30 (origins, Honduras). Find who told both sources, then count once. The long account: `proposal_forge/lessons_learned.md`, 2026-12-30. [compare: Twin reports]
 - 2026-12-30 (chart restyle). Color what the page does not already name. The long account: lesson 34. [tell: Echoed label]
 - 2026-12-30 (globes, page check). Run a new check on old work first. The long account: lesson 36. [look: Old shelf]
+- 2026-12-30 (Services and About). Tie a copied number to the sentence behind it. The long account: lesson 37. [keep: Loose copy]
 
 ## A. House conventions
 
@@ -73,7 +74,8 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - The dots on the Ground truth globe are for show: two shades of blue, never gold.
 - **About page** (owner, 2026-12-30). The Cases globe, with the places the owner worked, beside a short list, newest first. The list in `about.qmd` is the source, and its dates are the owner's.
   - A city shades its state or country: Chicago Illinois, New Orleans Louisiana, Cairo Egypt. State outlines are in `charts/assets/globe/us_states.json` (Census Bureau, from us-atlas).
-  - The dotted line is work done in one place for another.
+  - The dotted line is work done in one place for another, and the tip at its far end says so ("Kazakhstan | via Chicago").
+  - It starts over the Atlantic (`home` in `about_globe.js`), and is as large as the window allows, with the list at its right (`styles.css`, `#places`).
 - **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
   - Order: in every list of papers or checks (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check (not checked by the script).
   - Link text for a writeup is its front-matter `title:`, in the Cases list, the Data Visualizations "From:" credits and the Services proof lists. The landing page feature header may use the part before the colon.
@@ -138,3 +140,5 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 35. **A page that grows past the window also grows the ruler.** On 2026-12-30 the reel stretched the Data Visualizations page past the window and cut off its right arrow, while the phone check printed an overflow of 0: it compared the page with `innerWidth`, which a phone view widens to fit the page. The screenshot showed it. Compare each element's right edge with the width that the test set, and look at the picture before you call a layout good.
 
 36. **A check that runs only on new work leaves the old faults in place.** On 2026-12-30 `page_check.mjs` was written to guard each change, and its first run went over all 25 built pages instead: 11 slid sideways on a phone, some of them live for months, though each change had been looked at. We look at what we just touched, in the view we work in, so a fault that came with a page stays with it. Run a new check once over everything that exists, read each hit (one of the first alarms, our own map server, was a mistake of the check), then run it on changes only. This stops holding when a run costs money or quota, or when old work is frozen on purpose: there, check a sample and say so.
+
+37. **A number copied into a drawing outlives the case it came from.** On 2026-12-30 the Services page gained small drawings of published findings (58% against 25%, six sites against one). Such a copy sits in a script, so an edit of the case does not reach it, and no reader of the case sees it. `build_services.py` therefore keeps the sentence that each drawing shows, word for word, and stops the render when the case no longer holds it; a test with one changed digit stopped it. Whenever a number leaves its source for a picture, a card or a summary, store the sentence with it and let the build compare the two. This stops holding when the drawing misreads a sentence that stays the same, or when the case corrects the finding somewhere else: only a reader catches those.

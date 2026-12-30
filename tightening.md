@@ -12,13 +12,14 @@ Internal doc, not a site page (excluded in `_quarto.yml`). Open gaps only; a clo
 
 ## If picking next
 
-Written 2026-12-30, after the phone fix. All 24 site pages pass `page_check.mjs`; ship with `ship_site.py` (both in `claude_skills/tools/`).
+Written 2026-12-30, after the Services and About pages. All 24 site pages pass `page_check.mjs`; ship with `ship_site.py` (both in `claude_skills/tools/`).
 
 1. [sudan-toll-source](tightening.md#sudan-toll-source): a live attribution error. Open both source pages, then change one sentence (20 minutes).
 2. [sudan-gap-scope](tightening.md#sudan-gap-scope), same paragraph.
 3. The yes-or-no item: [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
 4. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
 5. [site-figures-short](tightening.md#site-figures-short): rebuild the two Honduras charts first (60 minutes, no Earth Engine).
+6. [stale-stylesheet](tightening.md#stale-stylesheet): a returning visitor can see a new page in the old styles.
 
 ## Open
 
@@ -58,6 +59,10 @@ The tin, Cameroon, and SAR footprint charts are in house style since 2026-12-30.
 - **Rocky-footprint charts:** some shades are near house values but not equal, and the cell-size chart uses gold. The Myanmar "Dump" color is gold too.
 - **Cameroon orientation map:** made in QGIS, in the old font. Its N10 is gold; the charts draw the N10 in light red.
 - **12 older figures with no build script found.** Recommendation: leave them, unless the owner still has the data or the QGIS projects.
+
+### stale-stylesheet
+
+Logged here 2026-12-30, after the owner saw the new About list with no styles. GitHub Pages lets a browser keep `styles.css` for 10 minutes, and the page and its stylesheet are kept apart, so just after a push a returning visitor can get the new page with the old styles. The scripts in `charts/assets/globe/` have the same gap. `page_check.mjs` does not see it, because it opens a fresh browser. Proposal: a post-render script that adds the file's hash to each link (`styles.css?v=6b34f0c4`), so that a changed file has a new address.
 
 ### legacy-alt-text
 
