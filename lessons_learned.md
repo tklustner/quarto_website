@@ -47,7 +47,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - **Voice.**
   - `work/` pages use the methods-and-results register, first-person plural (register table in `CLAUDE.md`, "options for"). Exception: tin_rival_weighing keeps the analytic narrative of DC-Q35 after its move to `work/` (owner, 2026-10-28); the register follows the paper.
   - About is first person and varies its wording from the landing headline on purpose.
-  - About says "armed groups", not the junta, and uses "Hablo español" (`voice_choices.md`, 2026-10-07).
+  - About uses "Hablo español" (`voice_choices.md`, 2026-10-07).
 - **Section names.** The navbar and page title say Cases, for the writeups of both `papers/` and `work/`; the folders keep their names so URLs do not change. The Methods page is gone since 2026-12-30 and its address redirects to Cases (owner); the SMS pipeline is on its Services page.
 - **Contact button** (owner, 2026-12-30). "Get in touch": an outline in the menu on every page, solid at the end of each offer page. Rounded; olive in light mode, the palette's lightest gray in dark mode (`--tk-button` in each theme). In the menu it sits in the far right corner with the search icon between it and the light/dark switch, so that a miss on the switch does not open an email. Not blue, because blue marks links and the current page (`styles.css`). The label is "Get in touch" on every page, offer pages included, and the home page has no second invitation beside it: an offer link under the feature was considered and dropped.
 - **Fonts come from this site** (owner, 2026-12-30). `fonts/` holds Source Sans 3 and `styles.css` loads it, so a visit tells no font server who reads what. The Cosmo theme imports Source Sans Pro from Google by itself; `$web-font-path: false` in both theme files stops that. After a Quarto or theme change, `grep -rlE 'fonts\.(googleapis|gstatic)' docs` must print nothing.
@@ -71,6 +71,9 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - Each drawing keeps its finding as a sentence, word for word. When the case no longer holds that sentence, the render stops: correct the drawing, then the sentence.
   - A new case does not change a drawing. "update website" proposes the change, and the owner picks.
   - The dots on the Ground truth globe are for show: two shades of blue, never gold.
+- **About page** (owner, 2026-12-30). The Cases globe, with the places the owner worked, beside a short list, newest first. The list in `about.qmd` is the source, and its dates are the owner's.
+  - A city shades its state or country: Chicago Illinois, New Orleans Louisiana, Cairo Egypt. State outlines are in `charts/assets/globe/us_states.json` (Census Bureau, from us-atlas).
+  - The dotted line is work done in one place for another.
 - **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
   - Order: in every list of papers or checks (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check (not checked by the script).
   - Link text for a writeup is its front-matter `title:`, in the Cases list, the Data Visualizations "From:" credits and the Services proof lists. The landing page feature header may use the part before the colon.
