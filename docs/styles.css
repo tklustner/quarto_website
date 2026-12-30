@@ -265,10 +265,10 @@ img {
 #case-globe .sea { fill: var(--tk-sea); }
 #case-globe .land { fill: var(--tk-land); }
 #case-globe .case { fill: var(--bs-link-color); fill-opacity: 0.8; stroke: var(--tk-page); stroke-width: 0.7; pointer-events: none; transition: fill-opacity 0.15s; }
-#case-globe .case.instrument { fill: var(--tk-instrument); fill-opacity: 0.62; }
+#case-globe .case.instrument { fill: var(--tk-instrument); fill-opacity: 0.9; }
 #case-globe .case.lit { fill-opacity: 1; }
-/* Two colors: blue tests a claim, plum tests what a sensor can detect. These steps and opacities keep the two apart in
-   color-blind vision too (CIEDE2000 12 or more, both modes); the words beside them say the same. */
+/* Two colors: blue tests a claim, gold tests what a sensor can detect (owner, 2026-12-30; plum was too near the blue).
+   CIEDE2000 28 or more in both modes, color-blind vision included; the words beside them say the same. */
 #case-key { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 22px; margin: 14px 0 0; font-size: 0.74em; color: var(--tk-muted); }
 #case-key span::before, #cases li a::before, #case-tip a::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--bs-link-color); }
 #case-key span::before { margin-right: 7px; }

@@ -17,7 +17,7 @@ MAP = ROOT / "charts/assets/globe/countries-110m.json"
 CATEGORIES = ["Compliance", "Supply chain", "Land use", "Security", "Monitoring"]  # owner, 2026-12-30: a buyer's words
 INSTRUMENT = {"Monitoring"}  # these cases test what a sensor can detect, not a claim: the second color
 KEY = """<div id="case-globe">
-<p id="case-key"><span>Is the claim right?</span> <span class="instrument">Could the satellite detect it?</span></p>
+<p id="case-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
 </div>"""
 OFF_SITE = {"index", "skivu"}
 MARKED = re.compile(r"(<!-- cases:start -->\n).*?(<!-- cases:end -->)", re.S)

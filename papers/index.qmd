@@ -10,7 +10,7 @@ aliases:
 ```{=html}
 <div id="cases">
 <div id="case-globe">
-<p id="case-key"><span>Is the claim right?</span> <span class="instrument">Could the satellite detect it?</span></p>
+<p id="case-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
 </div>
 <ul>
 <li><a href="/papers/punjab_haryana_state_line/punjab_haryana_state_line.html" data-countries="India"><span class="case-title">Punjab’s fire count fell 90%. Did the burning?</span><small>December 2026 | <span class="case-category">Compliance</span></small></a></li>
