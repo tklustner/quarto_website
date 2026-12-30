@@ -39,6 +39,9 @@ website:
         text: Services
       - href: about.qmd
         text: About
+    right:
+      - href: mailto:tim@timklustner.com
+        text: Get in touch
 format:
   html:
     include-in-header:

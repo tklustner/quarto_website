@@ -36,4 +36,4 @@ A gap between two records is not evidence of wrongdoing by itself. Timing is agr
 
 ---
 
-Reach me at <tim@timklustner.com>
+[Get in touch](mailto:tim@timklustner.com){.contact-button}

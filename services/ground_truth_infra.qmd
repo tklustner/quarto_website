@@ -24,4 +24,4 @@ Prototype demonstrated at a civil society technology conference in San Cristóba
 
 ---
 
-Reach me at <tim@timklustner.com>
+[Get in touch](mailto:tim@timklustner.com){.contact-button}

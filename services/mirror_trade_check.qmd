@@ -22,4 +22,4 @@ A concise memo that names the years worth investigating and the questions to put
 
 ---
 
-Reach me at <tim@timklustner.com>
+[Get in touch](mailto:tim@timklustner.com){.contact-button}

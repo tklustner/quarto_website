@@ -75,3 +75,41 @@ img {
 .description {
     max-width: 100%;
 }
+
+/* Contact button: outline in the menu, solid at the end of an offer. It takes the text color, which each
+   theme sets (--tk-ink; the menu bar overrides Bootstrap's own), because blue marks links and the current page. */
+.navbar .nav-link[href^="mailto:"],
+.contact-button {
+    display: inline-block;
+    border: 1px solid var(--tk-ink);
+    border-radius: 4px;
+    color: var(--tk-ink) !important;
+    text-decoration: none;
+}
+
+.navbar .nav-link[href^="mailto:"] {
+    padding: 0.2em 0.8em;
+    margin-right: 0.8em;
+}
+
+.contact-button {
+    padding: 0.45em 1.2em;
+}
+
+.contact-button,
+.navbar .nav-link[href^="mailto:"]:is(:hover, :focus-visible) {
+    background: var(--tk-ink);
+    color: var(--tk-page) !important;
+}
+
+.contact-button:is(:hover, :focus-visible) {
+    background: transparent;
+    color: var(--tk-ink) !important;
+}
+
+/* The folded menu: in line with the links above it */
+@media (max-width: 991.98px) {
+    .navbar .nav-link[href^="mailto:"] {
+        margin: 0.4em 0 0.6em 0.5em;
+    }
+}

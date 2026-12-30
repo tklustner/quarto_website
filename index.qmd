@@ -16,6 +16,4 @@ about:
 ::: {.text-center}
 *Officials fine and pay by this satellite count. By 2026, most fires are detected after its main satellite has passed.*<br>
 *[Read the full paper](/papers/punjab_haryana_state_line/punjab_haryana_state_line.html)*
-
-Available for contract analysis, field data systems, and geospatial pipelines: satellite to street level. [Get in touch](mailto:tim@timklustner.com)
 :::
