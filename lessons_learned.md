@@ -45,7 +45,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - About is first person and varies its wording from the landing headline on purpose.
   - About says "armed groups", not the junta, and uses "Hablo español" (`voice_choices.md`, 2026-10-07).
 - **Section names.** The navbar and page titles say Cases (`papers/`) and Methods (`work/`); the folders keep their names so URLs do not change (owner, 2026-10-28).
-- **Contact button** (owner, 2026-12-30). "Get in touch": an outline in the menu on every page, solid at the end of each offer page. Text color, not blue, because blue marks links and the current page (`styles.css`).
+- **Contact button** (owner, 2026-12-30). "Get in touch": an outline in the menu on every page, solid at the end of each offer page. Rounded; olive in light mode, the palette's lightest gray in dark mode (`--tk-button` in each theme). In the menu it sits in the far right corner with the search icon between it and the light/dark switch, so that a miss on the switch does not open an email. Not blue, because blue marks links and the current page (`styles.css`).
 - **Pulled quotes.** The landing page quote matches its source line word for word (`75020e3`).
 - **Landing feature** (owner, 2026-11-30). The feature is the newest writeup by `date:`, unless the owner says otherwise, so that a repeat visitor sees a current page. Header, image, quote and link change together. The image comes from that writeup and sits in `charts/assets/`. `check_layout.py` does not check this rule, because the owner can keep an older feature.
 - **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
