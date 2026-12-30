@@ -17,9 +17,9 @@ errors = []
 
 
 def body(page):
-    """Page text without the front matter and HTML comments."""
+    """Page text without the front matter, HTML comments and raw HTML blocks."""
     text = (ROOT / page).read_text().split("---", 2)[2]
-    return re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    return re.sub(r"<!--.*?-->|```\{=html\}\n.*?```", "", text, flags=re.S)
 
 
 def sections(text):
@@ -53,18 +53,12 @@ def newest_first(where, dates):
 
 
 def check_charts():
-    newest = []
     for head, text in sections(body(CHARTS)):
-        dates = [cite(CHARTS, m["title"], m["link"]) for m in FIGURE_ENTRY.finditer(text)]
+        for m in FIGURE_ENTRY.finditer(text):
+            cite(CHARTS, m["title"], m["link"])
         left = FIGURE_ENTRY.sub("", text).replace("---", "").strip()
         if left:
             errors.append(f"{CHARTS}: not question, place (date range), method and credit, image: {left.splitlines()[0]}")
-        newest_first(f"{CHARTS}, {head}", dates)
-        if head:
-            newest.append((head, max(filter(None, dates), default=None)))
-    if newest[0][0] != "Satellite Imagery":
-        errors.append(f"{CHARTS}: Satellite Imagery is not the first section")
-    newest_first(f"{CHARTS}, section order", [d for _, d in newest[1:]])
 
 
 check_charts()

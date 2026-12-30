@@ -1,5 +1,5 @@
 <script>
-    document.querySelectorAll('img').forEach(img => {
+    document.querySelectorAll('img:not(#viz img)').forEach(img => {
         img.addEventListener('click', () => {
             const overlay = document.createElement('div');
             overlay.style.cssText = `

@@ -11,7 +11,7 @@ $code-bg: #2F3027;
 $code-color: #D8D9CC;
 
 /*-- scss:rules --*/
-:root { --tk-muted: #A8A994; --tk-ink: #{$body-color}; --tk-page: #{$body-bg}; --tk-button: #EDEEE3; --tk-sea: #2A2B22; --tk-land: #45463A; --tk-instrument: #D2A973; }
+:root { --tk-muted: #A8A994; --tk-ink: #{$body-color}; --tk-page: #{$body-bg}; --tk-button: #EDEEE3; --tk-sea: #2A2B22; --tk-land: #45463A; --tk-instrument: #D2A973; --tk-link-lit: #D3F1F8; --tk-instrument-lit: #F6DDB4; }
 
 // Figures with a black background, by file name. Add a new one here.
 $black-figs: '[src*="war_risk_check_"], [src*="ras-isa-"], [src*="alsen-berm"], [src*="rule3-raw"]';

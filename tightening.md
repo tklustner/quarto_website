@@ -5,7 +5,6 @@
 - [sudan-toll-source](tightening.md#sudan-toll-source): correct the attribution of the Sudan toll sentence?
 - [sudan-gap-scope](tightening.md#sudan-gap-scope): check more points for the coverage gap, or narrow the sentence?
 - [paper-dates-june-2025](tightening.md#paper-dates-june-2025): are the June 2025 dates correct?
-- [r1-composite-width](tightening.md#r1-composite-width): swap the first two satellite images now?
 - [camcar-road-input](tightening.md#camcar-road-input): measure the road input, or leave the claim?
 - [site-figures-short](tightening.md#site-figures-short): leave the older figures that have no build script as they are?
 
@@ -17,7 +16,7 @@ Written 2026-12-30, after the chart restyle. Items 1 to 4 are older than it.
 
 1. [sudan-toll-source](tightening.md#sudan-toll-source): a live attribution error. Open both source pages, then change one sentence (20 minutes).
 2. [sudan-gap-scope](tightening.md#sudan-gap-scope), same paragraph.
-3. The yes-or-no items: [paper-dates-june-2025](tightening.md#paper-dates-june-2025), [r1-composite-width](tightening.md#r1-composite-width).
+3. The yes-or-no item: [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
 4. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
 5. [site-figures-short](tightening.md#site-figures-short): rebuild the two Honduras charts first (60 minutes, no Earth Engine).
 
@@ -41,12 +40,6 @@ The [gap sentence](work/sar_blindness/sar_blindness.md#L157) covers "much of Sud
 
 [mich_guer](papers/mich_guer.md#L4) is dated 2025-06-30 and [nshan](papers/nshan.md#L4) 2025-06-01, and the Cases list shows "June 2025" for both. The repository starts on 2026-06-01, so git cannot confirm the year. Recommendation: confirm, or give the months.
 
-### r1-composite-width
-
-> **Decision needed:** swap the first two satellite images now?
-
-The Data Visualizations page opens on the [storage-tank composite](charts/assets/war_risk_check_r1_tank_composite.png), 508 px wide and stretched to the 900 px column, so it looks soft. The 1207 px radar scan below it has the same source date, so the order rule permits a swap. Proposal: swap now; re-export the composite at 1800 px later from its build script, with the Earth Engine cost stated first. Recommendation: both.
-
 ### camcar-road-input
 
 > **Decision needed:** measure it, or leave the claim?
@@ -60,6 +53,7 @@ The paper says that the N10 [squeezes land at more than double the corridor-wide
 The tin, Cameroon, and SAR footprint charts are in house style since 2026-12-30. Still in the old style:
 
 - **Two Honduras charts:** the data is in `archived_projects/hond_palm_oil`, so they can be rebuilt with no Earth Engine call.
+- **Storage-tank composite** (`war_risk_check_r1_tank_composite.png`): 508 px wide, so it opens small. Re-export it at 1800 px from its build script; state the Earth Engine image count first.
 - **Radar image grids:** the font is Gill Sans, set in `composite.py`. `build_fig_b.py` and `build_fig_overview.py` need Earth Engine: state the image count first. The Alsen berm composite is also 1524 px wide, under the 1800 px minimum, so the Data Visualizations page does not show it.
 - **Rocky-footprint charts:** some shades are near house values but not equal, and the cell-size chart uses gold. The Myanmar "Dump" color is gold too.
 - **Cameroon orientation map:** made in QGIS, in the old font. Its N10 is gold; the charts draw the N10 in light red.

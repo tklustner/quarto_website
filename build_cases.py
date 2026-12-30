@@ -16,8 +16,8 @@ PAGE = ROOT / "papers/index.qmd"
 MAP = ROOT / "charts/assets/globe/countries-110m.json"
 CATEGORIES = ["Compliance", "Supply chain", "Land use", "Security", "Monitoring"]  # owner, 2026-12-30: a buyer's words
 INSTRUMENT = {"Monitoring"}  # these cases test what a sensor can detect, not a claim: the second color
-KEY = """<div id="case-globe">
-<p id="case-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
+KEY = """<div class="globe">
+<p class="globe-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
 </div>"""
 OFF_SITE = {"index", "skivu"}
 MARKED = re.compile(r"(<!-- cases:start -->\n).*?(<!-- cases:end -->)", re.S)
@@ -52,8 +52,12 @@ def entry(case):
             f'<small>{case["date"]:%B %Y} | <span class="case-category">{case["category"]}</span></small></a></li>')
 
 
+def known_countries():
+    return [g["properties"]["name"] for g in json.loads(MAP.read_text())["objects"]["countries"]["geometries"]]
+
+
 def main():
-    known = [g["properties"]["name"] for g in json.loads(MAP.read_text())["objects"]["countries"]["geometries"]]
+    known = known_countries()
     paths = [p for d in ("papers", "work") for p in sorted((ROOT / d).glob("**/*"))
              if p.suffix in (".md", ".qmd") and p.stem not in OFF_SITE]
     read = [read_case(p, known) for p in paths]
@@ -62,7 +66,7 @@ def main():
         sys.exit("build_cases failed:\n  " + "\n  ".join(errors))
     cases = sorted((c for c, _ in read), key=lambda c: c["date"], reverse=True)
     block = "\n".join(["```{=html}", '<div id="cases">', KEY, "<ul>", *map(entry, cases),
-                       "</ul>", "</div>", '<div id="case-tip" hidden></div>', "```", ""])
+                       "</ul>", "</div>", "```", ""])
     old = PAGE.read_text()
     new, n = MARKED.subn(lambda m: m[1] + block + m[2], old)
     if n != 1:

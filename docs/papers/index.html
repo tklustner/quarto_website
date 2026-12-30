@@ -44,9 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-4f89aceac51d17cc6618014c3b45c473.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-7b4786f60fc692c31c522a7dee057d84.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-4f89aceac51d17cc6618014c3b45c473.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e3e8a12aed745881e9774adb5f05d473.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20920bf3127226529058612f2fe8a8a8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e3e8a12aed745881e9774adb5f05d473.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -325,8 +325,8 @@ ul.task-list li input[type="checkbox"] {
      category in each writeup's front matter. Do not edit it here. -->
 <!-- cases:start -->
 <div id="cases">
-<div id="case-globe">
-<p id="case-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
+<div class="globe">
+<p class="globe-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
 </div>
 <ul>
 <li><a href="../papers/punjab_haryana_state_line/punjab_haryana_state_line.html" data-countries="India"><span class="case-title">Punjab’s fire count fell 90%. Did the burning?</span><small>December 2026 | <span class="case-category">Compliance</span></small></a></li>
@@ -342,18 +342,18 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="../papers/nshan.html" data-countries="Myanmar"><span class="case-title">Conflict, opium &amp; territorial control in North Shan State</span><small>June 2025 | <span class="case-category">Security</span></small></a></li>
 </ul>
 </div>
-<div id="case-tip" hidden=""></div>
 <!-- cases:end -->
 <script src="../charts/assets/globe/d3-array.min.js"></script>
 <script src="../charts/assets/globe/d3-geo.min.js"></script>
 <script src="../charts/assets/globe/topojson-client.min.js"></script>
+<script src="../charts/assets/globe/globe.js"></script>
 <script src="../charts/assets/globe/cases_globe.js"></script>
 
 
 
 </main> <!-- /main -->
 <script>
-    document.querySelectorAll('img').forEach(img => {
+    document.querySelectorAll('img:not(#viz img)').forEach(img => {
         img.addEventListener('click', () => {
             const overlay = document.createElement('div');
             overlay.style.cssText = `

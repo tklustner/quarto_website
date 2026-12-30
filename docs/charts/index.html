@@ -44,9 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-4f89aceac51d17cc6618014c3b45c473.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-7b4786f60fc692c31c522a7dee057d84.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-4f89aceac51d17cc6618014c3b45c473.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e3e8a12aed745881e9774adb5f05d473.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20920bf3127226529058612f2fe8a8a8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e3e8a12aed745881e9774adb5f05d473.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,7 +80,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -294,12 +294,12 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -309,7 +309,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -323,58 +323,96 @@ ul.task-list li input[type="checkbox"] {
 
 <!-- Note: directory named 'charts/' (original scope);
      now serves as data viz hub (charts, maps, models) -->
+<!-- The "##" sections below are the source: add or change an entry there. build_charts.py writes the reel between the
+     two markers from them before every render; a reader sees an entry when they open its small figure. -->
+<!-- reel:start -->
+<div id="viz">
+<div class="reel"><button class="arrow" aria-label="Earlier figures" hidden="">‹</button><div class="reel-strip">
+<button data-countries="India" data-image="punjab_haryana_state_line_aqua.png"><img src="../charts/assets/thumbs/punjab_haryana_state_line_aqua.jpg" alt="" loading="lazy"><b>Does a satellite that passes later detect more of Punjab’s fires?</b><small>Chart | India</small></button>
+<button data-countries="Myanmar" data-image="myanmar_tin_claimed_closure_key_sites.png"><img src="../charts/assets/thumbs/myanmar_tin_claimed_closure_key_sites.jpg" alt="" loading="lazy"><b>Where are the sites that the Man Maw tin mine analysis tracks?</b><small>Satellite | Myanmar</small></button>
+<button class="instrument" data-countries="Colombia" data-image="small_rocky_footprints_reflector_contrast.png"><img src="../charts/assets/thumbs/small_rocky_footprints_reflector_contrast.jpg" alt="" loading="lazy"><b>Does a 1.2 m corner reflector show up in free satellite radar?</b><small>Chart | Colombia</small></button>
+<button data-countries="Rwanda" data-image="tin_rival_weighing_waterfall.png"><img src="../charts/assets/thumbs/tin_rival_weighing_waterfall.jpg" alt="" loading="lazy"><b>How large is the gap between declared tin ore exports and importers’ records?</b><small>Chart | Rwanda</small></button>
+<button data-countries="Yemen" data-image="war_risk_check_r1_tank_composite.png"><img src="../charts/assets/thumbs/war_risk_check_r1_tank_composite.jpg" alt="" loading="lazy"><b>Can free satellite radar and optical imagery confirm a single airstrike’s damage?</b><small>Satellite | Yemen</small></button>
+<button class="instrument" data-countries="Sudan|Myanmar" data-image="sar_blindness_footprint_vs_shift.png"><img src="../charts/assets/thumbs/sar_blindness_footprint_vs_shift.jpg" alt="" loading="lazy"><b>Does footprint size predict where radar misses a change?</b><small>Chart | Sudan, Myanmar</small></button>
+<button data-countries="Cameroon|Central African Rep." data-image="cam_car_border_distance_decay.png"><img src="../charts/assets/thumbs/cam_car_border_distance_decay.jpg" alt="" loading="lazy"><b>Does land degradation concentrate near refugee camps, or near the road?</b><small>Chart | Cameroon, CAR</small></button>
+<button data-countries="Mexico" data-image="mich_guer_binned_road_proximity.png"><img src="../charts/assets/thumbs/mich_guer_binned_road_proximity.jpg" alt="" loading="lazy"><b>Does road proximity predict cartel violence?</b><small>Map | Mexico</small></button>
+<button data-countries="Myanmar" data-image="nshan_clipped_gif.gif"><img src="../charts/assets/thumbs/nshan_clipped_gif.jpg" alt="" loading="lazy"><b>Does conflict track opium cultivation or transit routes?</b><small>Animation | Myanmar</small></button>
+<button data-countries="India" data-image="punjab_haryana_state_line_hours.png"><img src="../charts/assets/thumbs/punjab_haryana_state_line_hours.jpg" alt="" loading="lazy"><b>Do Punjab’s fields burn later in the day than in 2019?</b><small>Map | India</small></button>
+<button data-countries="Myanmar" data-image="myanmar_tin_claimed_closure_sites.png"><img src="../charts/assets/thumbs/myanmar_tin_claimed_closure_sites.jpg" alt="" loading="lazy"><b>Which Man Maw tin mine sites stayed bare, and which were cleared, after its mining halt?</b><small>Satellite | Myanmar</small></button>
+<button class="instrument" data-countries="Colombia" data-image="small_rocky_footprints_dem_site.png"><img src="../charts/assets/thumbs/small_rocky_footprints_dem_site.jpg" alt="" loading="lazy"><b>How much ground does one radar pixel blend around a 1.2 m corner reflector?</b><small>Map | Colombia</small></button>
+<button data-countries="Rwanda" data-image="tin_rival_weighing_coltan.png"><img src="../charts/assets/thumbs/tin_rival_weighing_coltan.jpg" alt="" loading="lazy"><b>Do Rwanda’s coltan exports rise when AFC/M23 takes Rubaya?</b><small>Chart | Rwanda</small></button>
+<button data-countries="Yemen" data-image="war_risk_check_naive_scan.png"><img src="../charts/assets/thumbs/war_risk_check_naive_scan.jpg" alt="" loading="lazy"><b>What does a naive SAR change-detection scan actually return?</b><small>Satellite | Yemen</small></button>
+<button data-countries="Cameroon|Central African Rep." data-image="cam_car_border_forest_loss.png"><img src="../charts/assets/thumbs/cam_car_border_forest_loss.jpg" alt="" loading="lazy"><b>Is forest lost faster near the road, or near refugee camps?</b><small>Chart | Cameroon, CAR</small></button>
+<button data-countries="Myanmar" data-image="myanmar_tin_claimed_closure_rivals.png"><img src="../charts/assets/thumbs/myanmar_tin_claimed_closure_rivals.jpg" alt="" loading="lazy"><b>Is the Man Maw tin mine working as before, stopped, or working elsewhere on site?</b><small>Chart | Myanmar</small></button>
+<button class="instrument" data-countries="Colombia" data-image="small_rocky_footprints_injection_rate.png"><img src="../charts/assets/thumbs/small_rocky_footprints_injection_rate.jpg" alt="" loading="lazy"><b>How small a change can Sentinel-1 detect at a single pixel?</b><small>Model | Colombia</small></button>
+<button data-countries="Rwanda" data-image="tin_rival_weighing_timing.png"><img src="../charts/assets/thumbs/tin_rival_weighing_timing.jpg" alt="" loading="lazy"><b>Is the timing of the mineral export rise more likely under foreign ore than under domestic alternatives?</b><small>Model | Rwanda</small></button>
+<button data-countries="Cameroon|Central African Rep." data-image="cam_car_border_reversal_diagnostic.png"><img src="../charts/assets/thumbs/cam_car_border_reversal_diagnostic.jpg" alt="" loading="lazy"><b>Do rainfall reversals predict land-conversion reversals?</b><small>Chart | Cameroon, CAR</small></button>
+</div><button class="arrow" aria-label="More figures">›</button></div>
+<div class="globe">
+<p class="globe-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
+</div>
+<p class="globe-note" hidden=""><span></span> · <button>Show all</button></p>
+<dialog><button class="close" aria-label="Close">×</button><div class="figure"></div></dialog>
+</div>
+<!-- reel:end -->
+<noscript><style>#viz { display: none; } #viz ~ section { display: block !important; }</style></noscript>
+<script src="../charts/assets/globe/d3-array.min.js"></script>
+<script src="../charts/assets/globe/d3-geo.min.js"></script>
+<script src="../charts/assets/globe/topojson-client.min.js"></script>
+<script src="../charts/assets/globe/globe.js"></script>
+<script src="../charts/assets/globe/charts_globe.js"></script>
 <section id="satellite-imagery" class="level2">
 <h2 class="anchored" data-anchor-id="satellite-imagery">Satellite Imagery</h2>
 <p><strong>Where are the sites that the Man Maw tin mine analysis tracks?</strong><br> Man Maw, Wa State, Myanmar (23 November 2022–2 December 2026)<br> <em>Sentinel-2 true color, 22 May 2023 scene, 15 sites outlined by eye in five categories · From: <a href="../work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html">Dating a mine halt and restart: Man Maw, Myanmar</a></em></p>
-<p><img src="../charts/assets/myanmar_tin_claimed_closure_key_sites.png" class="img-fluid" alt="A circular true-color Sentinel-2 image of the Man Maw mine area from 22 May 2023, 6.6 km across, with 15 key sites outlined in gray and each named by a chip in the color of its category. The pit, E1, lies near the center. Dumps S1 and S2 lie about 1 km west of it and S3 about 1 km east. New bare ground (C5, C6, C8, C10) and bare ground with no change seen (R1, R2, R3, R5) lie around it. The sites cleared after the halt (W50, W51, W131) lie 2 to 3 km to the west. A key stands to the right of the circle, and a 1 km scale bar stands at its lower left."></p>
+<p><img src="../charts/assets/myanmar_tin_claimed_closure_key_sites.png" class="img-fluid" loading="lazy" alt="A circular true-color Sentinel-2 image of the Man Maw mine area from 22 May 2023, 6.6 km across, with 15 key sites outlined in gray and each named by a chip in the color of its category. The pit, E1, lies near the center. Dumps S1 and S2 lie about 1 km west of it and S3 about 1 km east. New bare ground (C5, C6, C8, C10) and bare ground with no change seen (R1, R2, R3, R5) lie around it. The sites cleared after the halt (W50, W51, W131) lie 2 to 3 km to the west. A key stands to the right of the circle, and a 1 km scale bar stands at its lower left."></p>
 <p><strong>Which Man Maw tin mine sites stayed bare, and which were cleared, after its mining halt?</strong><br> Man Maw, Wa State, Myanmar (23 November 2022–2 December 2026)<br> <em>Sentinel-2 true color, six sites in five dry-season scenes · From: <a href="../work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html">Dating a mine halt and restart: Man Maw, Myanmar</a></em></p>
-<p><img src="../charts/assets/myanmar_tin_claimed_closure_sites.png" class="img-fluid" alt="Thirty circular chips of true-color Sentinel-2 images, one column per site and one row per scene: 23 November 2022 before the halt, then 28 November 2023, 12 December 2024, 27 November 2025 and 2 December 2026. The six sites sit under five category headers: pit E1 (10.3 ha), dump S3 (5.9 ha), new bare ground C5 (1.6 ha), bare ground with no change seen R3 (3.8 ha), and two sites cleared after the halt, W51 (2.1 ha) and W131 (0.9 ha). Each chip is a circle 760 m across with the site outlined in gray. The pit is bare in every scene. W51 and W131 are green in November 2022 and bare on 28 November 2023."></p>
+<p><img src="../charts/assets/myanmar_tin_claimed_closure_sites.png" class="img-fluid" loading="lazy" alt="Thirty circular chips of true-color Sentinel-2 images, one column per site and one row per scene: 23 November 2022 before the halt, then 28 November 2023, 12 December 2024, 27 November 2025 and 2 December 2026. The six sites sit under five category headers: pit E1 (10.3 ha), dump S3 (5.9 ha), new bare ground C5 (1.6 ha), bare ground with no change seen R3 (3.8 ha), and two sites cleared after the halt, W51 (2.1 ha) and W131 (0.9 ha). Each chip is a circle 760 m across with the site outlined in gray. The pit is bare in every scene. W51 and W131 are green in November 2022 and bare on 28 November 2023."></p>
 <p><strong>Can free satellite radar and optical imagery confirm a single airstrike’s damage?</strong><br> Ras Isa oil terminal, Yemen (11–23 April 2025)<br> <em>Sentinel-2 optical and Sentinel-1 VV/VH, before and after · From: <a href="../work/war_risk_check/war_risk_check.html">The war-risk screen: Gleaning signal from noise in maritime conflict shipping</a></em></p>
-<p><img src="../charts/assets/war_risk_check_r1_tank_composite.png" class="img-fluid" style="width:100.0%"></p>
+<p><img src="../charts/assets/war_risk_check_r1_tank_composite.png" class="img-fluid" style="width:100.0%" loading="lazy"></p>
 <p><strong>What does a naive SAR change-detection scan actually return?</strong><br> Ras Isa oil terminal, Yemen (11–23 April 2025)<br> <em>Raw Sentinel-1 damage-proxy heuristic across the full AOI · From: <a href="../work/war_risk_check/war_risk_check.html">The war-risk screen: Gleaning signal from noise in maritime conflict shipping</a></em></p>
-<p><img src="../charts/assets/war_risk_check_naive_scan.png" class="img-fluid"></p>
+<p><img src="../charts/assets/war_risk_check_naive_scan.png" class="img-fluid" loading="lazy"></p>
 </section>
 <section id="charts" class="level2">
 <h2 class="anchored" data-anchor-id="charts">Charts</h2>
 <p><strong>Does a satellite that passes later detect more of Punjab’s fires?</strong><br> Punjab, India (16 October 2019–30 November 2026)<br> <em>Hour of detection by three satellites, and Aqua detections per 100 from NOAA-20, eight seasons · From: <a href="../papers/punjab_haryana_state_line/punjab_haryana_state_line.html">Punjab’s fire count fell 90%. Did the burning?</a></em></p>
-<p><img src="../charts/assets/punjab_haryana_state_line_aqua.png" class="img-fluid" alt="Eight rows, one a season from 2019 to 2026. At the left, three curves a row show the time of day at which NOAA-20, Aqua, and GK2A detect fires in Punjab. NOAA-20 stays between about 12:30 and 14:50. GK2A's curve goes from early afternoon to a peak near 16:30. Aqua's overlaps NOAA-20's until 2022, then goes later each season and peaks near 16:00 in 2026. At the right, a bar a row shows Aqua detections per 100 NOAA-20 detections: about 22 until 2022, then 25, 41, 78, and 131 in 2026."></p>
+<p><img src="../charts/assets/punjab_haryana_state_line_aqua.png" class="img-fluid" loading="lazy" alt="Eight rows, one a season from 2019 to 2026. At the left, three curves a row show the time of day at which NOAA-20, Aqua, and GK2A detect fires in Punjab. NOAA-20 stays between about 12:30 and 14:50. GK2A's curve goes from early afternoon to a peak near 16:30. Aqua's overlaps NOAA-20's until 2022, then goes later each season and peaks near 16:00 in 2026. At the right, a bar a row shows Aqua detections per 100 NOAA-20 detections: about 22 until 2022, then 25, 41, 78, and 131 in 2026."></p>
 <p><strong>Is the Man Maw tin mine working as before, stopped, or working elsewhere on site?</strong><br> Man Maw, Wa State, Myanmar (August 2023–December 2026)<br> <em>Evidence scores for three rival explanations, author’s judgment, channels that fail alike counted once · From: <a href="../work/myanmar_tin_claimed_closure/myanmar_tin_claimed_closure.html">Dating a mine halt and restart: Man Maw, Myanmar</a></em></p>
-<p><img src="../charts/assets/myanmar_tin_claimed_closure_rivals.png" class="img-fluid" alt="A grid of dots, one row per channel and one column per rival. A is stopped, B is pit worked as before and C is pit stopped, work elsewhere on site. China customs, Thailand customs, night light and optical regrowth show no change for any rival. China border trade raises A (+1) and lowers B (−1). InSAR coherence at the pit raises A and C and lowers B. Optical new bare ground lowers A and B and raises C. The sharp image of 2026 lowers A and raises C. Totals, with channels that fail alike counted once: A 0, B −3, C +3."></p>
+<p><img src="../charts/assets/myanmar_tin_claimed_closure_rivals.png" class="img-fluid" loading="lazy" alt="A grid of dots, one row per channel and one column per rival. A is stopped, B is pit worked as before and C is pit stopped, work elsewhere on site. China customs, Thailand customs, night light and optical regrowth show no change for any rival. China border trade raises A (+1) and lowers B (−1). InSAR coherence at the pit raises A and C and lowers B. Optical new bare ground lowers A and B and raises C. The sharp image of 2026 lowers A and raises C. Totals, with channels that fail alike counted once: A 0, B −3, C +3."></p>
 <p><strong>Does a 1.2 m corner reflector show up in free satellite radar?</strong><br> Taganga, Colombia (August–November 2026)<br> <em>Sentinel-1 VV contrast with surrounding ground, two aimed tracks and one control · From: <a href="../work/small_rocky_footprints/small_rocky_footprints.html">Sentinel-1 change detection limits for small structures</a></em></p>
-<p><img src="../charts/assets/small_rocky_footprints_reflector_contrast.png" class="img-fluid"></p>
+<p><img src="../charts/assets/small_rocky_footprints_reflector_contrast.png" class="img-fluid" loading="lazy"></p>
 <p><strong>How large is the gap between declared tin ore exports and importers’ records?</strong><br> Rwanda (June 2022–December 2025)<br> <em>Mirror-trade comparison under successive corrections · From: <a href="../work/tin_rival_weighing/tin_rival_weighing.html">Weighing rival explanations: Recounting Rwanda’s 2025 tin excess</a></em></p>
-<p><img src="../charts/assets/tin_rival_weighing_waterfall.png" class="img-fluid"></p>
+<p><img src="../charts/assets/tin_rival_weighing_waterfall.png" class="img-fluid" loading="lazy"></p>
 <p><strong>Do Rwanda’s coltan exports rise when AFC/M23 takes Rubaya?</strong><br> Rwanda (January 2023–August 2026)<br> <em>Monthly coltan exports, as the central bank files them · From: <a href="../work/tin_rival_weighing/tin_rival_weighing.html">Weighing rival explanations: Recounting Rwanda’s 2025 tin excess</a></em></p>
-<p><img src="../charts/assets/tin_rival_weighing_coltan.png" class="img-fluid" alt="Bar chart of the central bank's monthly coltan exports in tonnes, January 2023 to August 2026. A dashed line at May 2024 marks Rubaya's capture on 30 April 2024. Bars stay between about 115 and 260 t a month through 2024 and early 2025, rise from mid-2025, and reach about 720 t in August 2026."></p>
+<p><img src="../charts/assets/tin_rival_weighing_coltan.png" class="img-fluid" loading="lazy" alt="Bar chart of the central bank's monthly coltan exports in tonnes, January 2023 to August 2026. A dashed line at May 2024 marks Rubaya's capture on 30 April 2024. Bars stay between about 115 and 260 t a month through 2024 and early 2025, rise from mid-2025, and reach about 720 t in August 2026."></p>
 <p><strong>Does footprint size predict where radar misses a change?</strong><br> Sudan and Myanmar (2024–2026)<br> <em>Measured SAR shift against footprint extent, seven sites · From: <a href="../work/sar_blindness/sar_blindness.html">SAR blindness: Wet soil, small footprints</a></em></p>
-<p><img src="../charts/assets/sar_blindness_footprint_vs_shift.png" class="img-fluid"></p>
+<p><img src="../charts/assets/sar_blindness_footprint_vs_shift.png" class="img-fluid" loading="lazy"></p>
 <p><strong>Does land degradation concentrate near refugee camps, or near the road?</strong><br> Cameroon-CAR border corridor (2013–2025)<br> <em>Distance-decay analysis, N10 highway vs.&nbsp;Gado/Lolo camps · From: <a href="../papers/cam_car_border/cam_car_border.html">Displacement &amp; land pressure in Cameroon-CAR borderlands</a></em></p>
-<p><img src="../charts/assets/cam_car_border_distance_decay.png" class="img-fluid"></p>
+<p><img src="../charts/assets/cam_car_border_distance_decay.png" class="img-fluid" loading="lazy"></p>
 <p><strong>Is forest lost faster near the road, or near refugee camps?</strong><br> Cameroon-CAR border corridor (2001–2025)<br> <em>Annual and cumulative forest loss, within 2 km of the N10 and 5 km of each camp · From: <a href="../papers/cam_car_border/cam_car_border.html">Displacement &amp; land pressure in Cameroon-CAR borderlands</a></em></p>
-<p><img src="../charts/assets/cam_car_border_forest_loss.png" class="img-fluid" alt="Two stacked line charts of annual and cumulative forest loss, 2001–2025, comparing the N10 road, Gado camp, and Lolo camp against the corridor-wide baseline, with the 2013 Séléka coup and the 2014 camp opening marked. The N10 line ends highest in both."></p>
+<p><img src="../charts/assets/cam_car_border_forest_loss.png" class="img-fluid" loading="lazy" alt="Two stacked line charts of annual and cumulative forest loss, 2001–2025, comparing the N10 road, Gado camp, and Lolo camp against the corridor-wide baseline, with the 2013 Séléka coup and the 2014 camp opening marked. The N10 line ends highest in both."></p>
 <p><strong>Do rainfall reversals predict land-conversion reversals?</strong><br> N10 corridor, Gado camp, and Lolo camp (2018–2025)<br> <em>Process-tracing timing diagnostic · From: <a href="../papers/cam_car_border/cam_car_border.html">Displacement &amp; land pressure in Cameroon-CAR borderlands</a></em></p>
-<p><img src="../charts/assets/cam_car_border_reversal_diagnostic.png" class="img-fluid"></p>
+<p><img src="../charts/assets/cam_car_border_reversal_diagnostic.png" class="img-fluid" loading="lazy"></p>
 </section>
 <section id="maps" class="level2">
 <h2 class="anchored" data-anchor-id="maps">Maps</h2>
 <p><strong>Do Punjab’s fields burn later in the day than in 2019?</strong><br> Punjab and Haryana, India (16 October 2019–30 November 2026)<br> <em>GK2A satellite, each fire colored by the hour of its first detection, 2019 and 2026 seasons · From: <a href="../papers/punjab_haryana_state_line/punjab_haryana_state_line.html">Punjab’s fire count fell 90%. Did the burning?</a></em></p>
-<p><img src="../charts/assets/punjab_haryana_state_line_hours.png" class="img-fluid" alt="Two maps of Punjab and Haryana side by side, 2019 and 2026, with a small globe at the left that shades India and marks the two states. Each dot is a fire detected by the GK2A satellite between 16 October and 30 November, colored by the hour it was first detected: gray by 14:00, before Suomi NPP's last daytime pass, then light to dark blue for 15:00, 16:00, and 17:00 or later. In 2019 most dots are gray or light blue. In 2026 Punjab is dark blue up to the state line, and Haryana has few dots, of every color."></p>
+<p><img src="../charts/assets/punjab_haryana_state_line_hours.png" class="img-fluid" loading="lazy" alt="Two maps of Punjab and Haryana side by side, 2019 and 2026, with a small globe at the left that shades India and marks the two states. Each dot is a fire detected by the GK2A satellite between 16 October and 30 November, colored by the hour it was first detected: gray by 14:00, before Suomi NPP's last daytime pass, then light to dark blue for 15:00, 16:00, and 17:00 or later. In 2019 most dots are gray or light blue. In 2026 Punjab is dark blue up to the state line, and Haryana has few dots, of every color."></p>
 <p><strong>How much ground does one radar pixel blend around a 1.2 m corner reflector?</strong><br> Taganga, Colombia (September–November 2026)<br> <em>SRTM hillshade, true scale except the reflector symbol · From: <a href="../work/small_rocky_footprints/small_rocky_footprints.html">Sentinel-1 change detection limits for small structures</a></em></p>
-<p><img src="../charts/assets/small_rocky_footprints_dem_site.png" class="img-fluid"></p>
+<p><img src="../charts/assets/small_rocky_footprints_dem_site.png" class="img-fluid" loading="lazy"></p>
 <p><strong>Does road proximity predict cartel violence?</strong><br> Michoacán &amp; Guerrero (2018–2025)<br> <em>Binned proximity analysis · From: <a href="../papers/mich_guer.html">Mapping the infrastructure of violence in Michoacán and Guerrero</a></em></p>
-<p><img src="../charts/assets/mich_guer_binned_road_proximity.png" class="img-fluid"></p>
+<p><img src="../charts/assets/mich_guer_binned_road_proximity.png" class="img-fluid" loading="lazy"></p>
 </section>
 <section id="models" class="level2">
 <h2 class="anchored" data-anchor-id="models">Models</h2>
 <p><strong>How small a change can Sentinel-1 detect at a single pixel?</strong><br> Taganga, Colombia (2018–2026)<br> <em>Injected changes of known size, detection rate and false alarms · From: <a href="../work/small_rocky_footprints/small_rocky_footprints.html">Sentinel-1 change detection limits for small structures</a></em></p>
-<p><img src="../charts/assets/small_rocky_footprints_injection_rate.png" class="img-fluid"></p>
+<p><img src="../charts/assets/small_rocky_footprints_injection_rate.png" class="img-fluid" loading="lazy"></p>
 <p><strong>Is the timing of the mineral export rise more likely under foreign ore than under domestic alternatives?</strong><br> Rwanda (2023–2026)<br> <em>Simulated likelihood ratios, foreign ore against domestic alternatives · From: <a href="../work/tin_rival_weighing/tin_rival_weighing.html">Weighing rival explanations: Recounting Rwanda’s 2025 tin excess</a></em></p>
-<p><img src="../charts/assets/tin_rival_weighing_timing.png" class="img-fluid"></p>
+<p><img src="../charts/assets/tin_rival_weighing_timing.png" class="img-fluid" loading="lazy"></p>
 </section>
 <section id="animated" class="level2">
 <h2 class="anchored" data-anchor-id="animated">Animated</h2>
 <p><strong>Does conflict track opium cultivation or transit routes?</strong><br> North Shan (2018–2025)<br> <em>Fatality-scaled hex grid animation · From: <a href="../papers/nshan.html">Conflict, opium &amp; territorial control in North Shan State</a></em></p>
-<p><img src="../charts/assets/nshan_clipped_gif.gif" class="img-fluid"></p>
+<p><img src="../charts/assets/nshan_clipped_gif.gif" class="img-fluid" loading="lazy"></p>
 <hr>
 
 
@@ -382,7 +420,7 @@ ul.task-list li input[type="checkbox"] {
 
 </main> <!-- /main -->
 <script>
-    document.querySelectorAll('img').forEach(img => {
+    document.querySelectorAll('img:not(#viz img)').forEach(img => {
         img.addEventListener('click', () => {
             const overlay = document.createElement('div');
             overlay.style.cssText = `

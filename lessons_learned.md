@@ -60,12 +60,16 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
   - Categories are the buyer's words, not the topic: Compliance, Supply chain, Land use, Security, Monitoring. A new one goes in `CATEGORIES` in the script and needs the owner's word.
   - Two colors, set by the category (owner, 2026-12-30): blue, "Verification", tests a claim; gold, "Detectability" (category Monitoring), tests what a sensor can detect. A country with both is blue, and its tip shows a dot for each case. Labels are single terms of the field, not questions. Plum was tried and is too near the blue; gold here is an exception to its role in `house.toml`.
   - The hover tip is the title up to its colon, then the category.
+- **Data Visualizations page** (owner, 2026-12-30). A reel of small figures above the same globe. Pointing at a country gathers its figures in the reel, a click keeps them until "Show all", and a click on a figure opens the full entry.
+  - The entries in `charts/index.qmd` are still the source, under their `##` sections. `build_charts.py` writes the reel and the small copies (`charts/assets/thumbs/`) before every render; country and color come from the paper in the "From:" credit.
+  - Order: no two neighbors come from one case. One figure of each case in turn, newest case first, in the page's order within a case.
+  - No scroll bar: the arrows, a sideways swipe or the wheel over the reel move it. A selected country changes color only; it takes no border.
 - **Lists and figure entries** (owner, 2026-11-30). `check_layout.py` runs before every render and stops it on a failure. Change a rule here and in the script together.
   - Order: in every list of papers or checks (section indexes, Services proof lists, the Services index), the most recent goes at the top (owner, 2026-10-28). The Services index leads with the mirror-trade check (not checked by the script).
   - Link text for a writeup is its front-matter `title:`, in the Cases list, the Data Visualizations "From:" credits and the Services proof lists. The landing page feature header may use the part before the colon.
   - Last line of a writeup's main text, before its Appendix or References (owner, 2026-12-30): "To have a claim like this one checked:", then the matching Services page and the email, in italic. `check_layout.py` stops the render without it.
   - A Data Visualizations entry is: the question, bold; the place, then the data period as a date range in parentheses, on every entry (owner, 2026-11-30); the method and "From:" credit, italic; the image.
-  - On that page, Satellite Imagery is the first section because it is the most striking and unusual to look at. The other sections are ordered by their newest source writeup, and entries are newest first within each section; two sections with the same date keep their order.
+  - On that page, the section heading gives the small figure its label (Satellite, Chart, Map, Model, Animation). The order of sections and entries is free: the build orders the reel.
 
 ## B. Lessons
 

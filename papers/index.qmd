@@ -9,8 +9,8 @@ aliases:
 <!-- cases:start -->
 ```{=html}
 <div id="cases">
-<div id="case-globe">
-<p id="case-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
+<div class="globe">
+<p class="globe-key"><span>Verification</span> <span class="instrument">Detectability</span></p>
 </div>
 <ul>
 <li><a href="/papers/punjab_haryana_state_line/punjab_haryana_state_line.html" data-countries="India"><span class="case-title">Punjab’s fire count fell 90%. Did the burning?</span><small>December 2026 | <span class="case-category">Compliance</span></small></a></li>
@@ -26,7 +26,6 @@ aliases:
 <li><a href="/papers/nshan.html" data-countries="Myanmar"><span class="case-title">Conflict, opium &amp; territorial control in North Shan State</span><small>June 2025 | <span class="case-category">Security</span></small></a></li>
 </ul>
 </div>
-<div id="case-tip" hidden></div>
 ```
 <!-- cases:end -->
 
@@ -34,5 +33,6 @@ aliases:
 <script src="/charts/assets/globe/d3-array.min.js"></script>
 <script src="/charts/assets/globe/d3-geo.min.js"></script>
 <script src="/charts/assets/globe/topojson-client.min.js"></script>
+<script src="/charts/assets/globe/globe.js"></script>
 <script src="/charts/assets/globe/cases_globe.js"></script>
 ```
