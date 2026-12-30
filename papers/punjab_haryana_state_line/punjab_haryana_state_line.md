@@ -43,6 +43,8 @@ And if VIIRS were wrong, other satellites would disagree with it at the same hou
 
 So the VIIRS on Suomi NPP is not wrong, but by day it misses every fire, in every season, that starts after 15:00.
 
+Fire by fire, 78% of the fires that GK2A detects in Punjab in 2021 have a NOAA-20 detection within 3 km on the same day. In 2026, 14% do.
+
 ![The top row is NOAA-20, which runs through every season; Suomi NPP stopped observing on 2 November 2026.[@firms2026] GK2A's pixels are about 4 km wide and those of VIIRS 375 m, so the totals of the two rows cannot be compared. GK2A's published list stops at 2025; 2026 is analyst detection, by the same method, which detects every published fire on 12 test days of 2025. Every season starts on 16 October, because GK2A's detections in the first days of October 2022 and 2023 match no burn scars. In the test on 20 blocks (Sentinel-2, 2021 and 2025), 26% of the cropland more than 1 km from any detected fire is classified as burned.](figures/fig-fires.png){#fig-fires fig-alt="Two rows of eight small maps of Punjab and Haryana, one map a year from 2019 to 2026, 16 October to 30 November. Top row, fires detected by 14:54 by VIIRS: dense in 2019 to 2022, thinner in 2023, sparse from 2024 on. Bottom row, fires first detected after 14:54 by GK2A: present in every year, and dense across southern Punjab in 2021 and from 2024 on."}
 
 ## 2. Fields burn at a different hour across the state line {#sec-line}
