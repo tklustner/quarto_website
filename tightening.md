@@ -37,6 +37,7 @@ The paper says that the N10 [squeezes land at more than double the corridor-wide
 The tin, Cameroon, and SAR footprint charts are in house style since 2026-12-30. Still in the old style:
 
 - **Two Honduras charts:** the data is in `archived_projects/hond_palm_oil`, so they can be rebuilt with no Earth Engine call.
+- **Afghanistan precipitation chart** (its card on the Cases page): `archived_projects/afg_opium_ban/scripts/plot_precip_enforcement.py` draws it from a local file. The site's image differs from the project's copy, so compare them first. Desk card s31 holds this and the Honduras charts.
 - **Storage-tank composite** (`war_risk_check_r1_tank_composite.png`): 508 px wide, so it opens small. Re-export it at 1800 px from its build script; state the Earth Engine image count first.
 - **Radar image grids:** the font is Gill Sans, set in `composite.py`. `build_fig_b.py` and `build_fig_overview.py` need Earth Engine: state the image count first. The Alsen berm composite is also 1524 px wide, under the 1800 px minimum, so the Data Visualizations page does not show it.
 - **Rocky-footprint charts:** some shades are near house values but not equal, and the cell-size chart uses gold. The Myanmar "Dump" color is gold too.
