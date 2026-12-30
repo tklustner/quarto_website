@@ -4,7 +4,6 @@ author: "Tim Klustner"
 date: 2026-07-10
 countries: [Honduras]
 category: Land use
-image: /charts/assets/bajo_aguan_divergence.png
 bibliography: honduras.bib
 csl: https://www.zotero.org/styles/nature
 ---
