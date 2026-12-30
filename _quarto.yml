@@ -37,8 +37,6 @@ website:
       - href: charts/index.qmd # path uses original 'charts' name for URL stability; 
                                # scope expanded to include maps, stats models 
         text: Data Visualizations
-      - href: work/index.qmd
-        text: Methods
       - href: services/index.qmd
         text: Services
       - href: about.qmd

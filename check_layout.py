@@ -3,14 +3,11 @@
 "Lists and figure entries". Quarto runs this before every render (_quarto.yml); a failure stops the render."""
 import re
 import sys
-from datetime import date, datetime
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-LIST_PAGES = ["work/index.qmd"]  # build_cases.py writes the Cases list
 CHARTS = "charts/index.qmd"
-LIST_ENTRY = re.compile(r"\*\*\[(?P<title>.+?)\]\((?P<link>[^)]+)\)\*\* ?<br>\n"
-                        r"\*\*(?P<month>[A-Z][a-z]+ \d{4})\*\* ?<br>\n\S[\s\S]*")
 FIGURE_ENTRY = re.compile(r"^\*\*[^*\n]+\?\*\*<br>\n[^*\n]+ \([^()\n]*–[^()\n]*\d{4}\)<br>\n"
                           r"\*[^\n]+ · From: \[(?P<title>[^\]]+)\]\((?P<link>[^)]+)\)\*\n\n"
                           r"!\[\]\(/charts/assets/[^)]+\)(?:\{[^}\n]*\})?\n", re.M)
@@ -55,28 +52,6 @@ def newest_first(where, dates):
         errors.append(f"{where}: not newest first")
 
 
-def check_list(page):
-    parts = sections(body(page))
-    if len(parts) == 2:
-        errors.append(f'{page}: one subheader ("{parts[1][0]}"); use none, or two or more kinds')
-    for head, text in parts:
-        dates = []
-        for block in (b.strip() for b in re.split(r"\n\s*\n", text)):
-            if block in ("", "---"):
-                continue
-            entry = LIST_ENTRY.fullmatch(block)
-            if entry is None:
-                errors.append(f"{page}: not title, month and year, blurb: {block.splitlines()[0]}")
-            elif entry["link"].startswith("http"):
-                dates.append(datetime.strptime(entry["month"], "%B %Y").date())
-            else:
-                day = cite(page, entry["title"], entry["link"])
-                if day and entry["month"] != day.strftime("%B %Y"):
-                    errors.append(f'{page}: "{entry["month"]}" differs from the page date {day} ({entry["link"]})')
-                dates.append(day)
-        newest_first(f"{page}, {head or 'list'}", dates)
-
-
 def check_charts():
     newest = []
     for head, text in sections(body(CHARTS)):
@@ -92,8 +67,6 @@ def check_charts():
     newest_first(f"{CHARTS}, section order", [d for _, d in newest[1:]])
 
 
-for page in LIST_PAGES:
-    check_list(page)
 check_charts()
 for path in sorted(ROOT.glob("services/*.qmd")):
     page = str(path.relative_to(ROOT))

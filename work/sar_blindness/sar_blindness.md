@@ -2,6 +2,8 @@
 title: "SAR blindness: Wet soil, small footprints"
 author: Tim Klustner
 date: 2026-08-28
+countries: [Sudan, Myanmar]
+category: Monitoring
 bibliography: references.bib
 csl: https://www.zotero.org/styles/nature
 ---

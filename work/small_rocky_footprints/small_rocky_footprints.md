@@ -2,6 +2,8 @@
 title: "Sentinel-1 change detection limits for small structures"
 author: Tim Klustner
 date: 2026-11-30
+countries: [Colombia]
+category: Monitoring
 bibliography: references.bib
 csl: https://www.zotero.org/styles/nature
 ---

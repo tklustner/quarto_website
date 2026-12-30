@@ -264,18 +264,28 @@ img {
 #case-globe g:active, #case-globe g:active .target { cursor: grabbing; }
 #case-globe .sea { fill: var(--tk-sea); }
 #case-globe .land { fill: var(--tk-land); }
-#case-globe .case { fill: var(--bs-link-color); fill-opacity: 0.62; stroke: var(--tk-page); stroke-width: 0.7; pointer-events: none; transition: fill-opacity 0.15s; }
+#case-globe .case { fill: var(--bs-link-color); fill-opacity: 0.8; stroke: var(--tk-page); stroke-width: 0.7; pointer-events: none; transition: fill-opacity 0.15s; }
+#case-globe .case.instrument { fill: var(--tk-instrument); fill-opacity: 0.62; }
 #case-globe .case.lit { fill-opacity: 1; }
+/* Two colors: blue tests a claim, plum tests what a sensor can detect. These steps and opacities keep the two apart in
+   color-blind vision too (CIEDE2000 12 or more, both modes); the words beside them say the same. */
+#case-key { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 22px; margin: 14px 0 0; font-size: 0.74em; color: var(--tk-muted); }
+#case-key span::before, #cases li a::before, #case-tip a::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--bs-link-color); }
+#case-key span::before { margin-right: 7px; }
+:is(#case-key span, #cases li a, #case-tip a).instrument::before { background: var(--tk-instrument); }
 #case-globe .target { fill: transparent; stroke: transparent; stroke-width: 14; pointer-events: all; cursor: pointer; }
 #cases ul { list-style: none; margin: 0; padding: 0; }
 #cases li { margin: 0; border-top: 1px solid var(--tk-land); }
 #cases li:first-child { border-top: 0; }
-#cases li a { display: block; padding: 9px 0; font-size: 0.9em; font-weight: 600; line-height: 1.3; text-decoration: none; }
+#cases li a { position: relative; display: block; padding: 9px 0; font-size: 0.9em; font-weight: 600; line-height: 1.3; text-decoration: none; }
 #cases li a:is(:hover, :focus-visible, .lit) .case-title { text-decoration: underline; }
+#cases li a::before { position: absolute; left: -17px; top: calc(9px + 0.65em - 4px); }
 #cases small { display: block; margin-top: 2px; font-size: 0.82em; font-weight: 400; color: var(--tk-muted); }
 #case-tip { position: absolute; z-index: 9; max-width: 330px; padding: 7px 11px; background: var(--tk-page); border: 1px solid var(--tk-land); border-radius: 4px; box-shadow: 0 2px 10px #0002; font-size: 14px; line-height: 1.35; pointer-events: none; }
 #case-tip.pinned { pointer-events: auto; }
-#case-tip a { display: block; color: var(--tk-ink); text-decoration: none; }
+#case-tip a { position: relative; display: block; padding-left: 15px; color: var(--tk-ink); text-decoration: none; }
+#case-tip a::before { position: absolute; left: 0; top: calc(0.675em - 4px); }
+#case-tip a + a::before { top: calc(6px + 0.675em - 4px); }
 #case-tip a + a { margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--tk-land); }
 #case-tip span { color: var(--tk-muted); white-space: nowrap; }
 #case-tip a:hover { text-decoration: underline; }

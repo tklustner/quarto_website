@@ -2,6 +2,8 @@
 title: "The war-risk screen: Gleaning signal from noise in maritime conflict shipping"
 author: Tim Klustner
 date: 2026-09-18
+countries: [Yemen]
+category: Security
 bibliography: references.bib
 csl: https://www.zotero.org/styles/nature
 ---

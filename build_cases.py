@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Write the list on the Cases page from the writeups' front matter. Quarto runs this before every render (_quarto.yml).
 
-A case is a writeup with `countries: [...]` and `category:`. Every writeup in papers/ is a case; one in work/ is a case
-when it has both lines. Country names are those of the map file (Natural Earth). An error stops the render."""
+Every writeup in papers/ and work/ is a case and needs `countries: [...]` and `category:`. Country names are those of the
+map file (Natural Earth). An error stops the render."""
 import difflib
 import json
 import re
@@ -14,7 +14,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PAGE = ROOT / "papers/index.qmd"
 MAP = ROOT / "charts/assets/globe/countries-110m.json"
-CATEGORIES = ["Compliance", "Supply chain", "Land use", "Security"]  # owner, 2026-12-30: words a buyer knows
+CATEGORIES = ["Compliance", "Supply chain", "Land use", "Security", "Monitoring"]  # owner, 2026-12-30: a buyer's words
+INSTRUMENT = {"Monitoring"}  # these cases test what a sensor can detect, not a claim: the second color
+KEY = """<div id="case-globe">
+<p id="case-key"><span>Is the claim right?</span> <span class="instrument">Could the satellite detect it?</span></p>
+</div>"""
 OFF_SITE = {"index", "skivu"}
 MARKED = re.compile(r"(<!-- cases:start -->\n).*?(<!-- cases:end -->)", re.S)
 
@@ -25,12 +29,10 @@ def field(front, name):
 
 
 def read_case(path, known):
-    """(case, errors) for one writeup; case is None when the writeup is not a case."""
+    """(case, errors) for one writeup."""
     front = path.read_text().split("---", 2)[1]
     where = path.relative_to(ROOT)
     countries, category = field(front, "countries"), field(front, "category")
-    if not countries and not category and where.parts[0] == "work":
-        return None, []
     if not countries or not category:
         return None, [f"{where}: a case needs `countries: [...]` and `category:`"]
     names = [n.strip() for n in countries.strip("[]").split(",")]
@@ -44,7 +46,8 @@ def read_case(path, known):
 
 def entry(case):
     title = escape(case["title"].replace("'", "’"), quote=False)
-    return (f'<li><a href="{case["href"]}" data-countries="{escape("|".join(case["countries"]))}">'
+    kind = ' class="instrument"' if case["category"] in INSTRUMENT else ""
+    return (f'<li><a{kind} href="{case["href"]}" data-countries="{escape("|".join(case["countries"]))}">'
             f'<span class="case-title">{title}</span>'
             f'<small>{case["date"]:%B %Y} | <span class="case-category">{case["category"]}</span></small></a></li>')
 
@@ -57,8 +60,8 @@ def main():
     errors = [e for _, es in read for e in es]
     if errors:
         sys.exit("build_cases failed:\n  " + "\n  ".join(errors))
-    cases = sorted((c for c, _ in read if c), key=lambda c: c["date"], reverse=True)
-    block = "\n".join(["```{=html}", '<div id="cases">', '<div id="case-globe"></div>', "<ul>", *map(entry, cases),
+    cases = sorted((c for c, _ in read), key=lambda c: c["date"], reverse=True)
+    block = "\n".join(["```{=html}", '<div id="cases">', KEY, "<ul>", *map(entry, cases),
                        "</ul>", "</div>", '<div id="case-tip" hidden></div>', "```", ""])
     old = PAGE.read_text()
     new, n = MARKED.subn(lambda m: m[1] + block + m[2], old)

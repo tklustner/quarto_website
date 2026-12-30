@@ -13,6 +13,7 @@
         link,
         name: link.querySelector(".case-title").textContent.split(": ")[0],
         category: link.querySelector(".case-category").textContent,
+        instrument: link.classList.contains("instrument"),
         countries: link.dataset.countries.split("|"),
     }));
     const land = topojson.merge(world, world.objects.countries.geometries);
@@ -25,10 +26,12 @@
         for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
         return parent.appendChild(node);
     };
-    const svg = add(document.getElementById("case-globe"), "svg", {
+    const host = document.getElementById("case-globe");
+    const svg = add(host, "svg", {
         viewBox: "0 0 440 440", role: "img",
         "aria-label": "Globe with the country of each case shaded. The list beside it holds the same cases.",
     });
+    host.prepend(svg);  // above the color key
     const projection = d3.geoOrthographic().translate([220, 220]).scale(216).clipAngle(90);
     const path = d3.geoPath(projection);
     const disc = add(svg, "g", {});  // the round shape alone, without the corners of the drawing
@@ -36,7 +39,10 @@
     const ground = add(disc, "path", { class: "land" });
     // An unseen shape with a wide edge sits under each country, so that a small one is easy to point at.
     for (const shape of shapes) shape.target = add(disc, "path", { class: "target" });
-    for (const shape of shapes) shape.mark = add(disc, "path", { class: "case" });
+    for (const shape of shapes) {
+        // A country with a claim case stays blue; its tip shows the color of each case.
+        shape.mark = add(disc, "path", { class: shape.cases.every(c => c.instrument) ? "case instrument" : "case" });
+    }
 
     let yaw = -HOME;
     const draw = () => {
@@ -61,6 +67,7 @@
             const line = document.createElement("a");
             const category = document.createElement("span");
             line.href = c.link.href;
+            line.classList.toggle("instrument", c.instrument);
             category.textContent = `| ${c.category}`;
             line.append(c.name, " ", category);
             return line;
