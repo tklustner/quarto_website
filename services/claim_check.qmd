@@ -19,7 +19,7 @@ For one claim, I find a second record that is collected in a different way: anot
 
 A concise memo with maps and charts, a 60-minute walkthrough, and one revision round. The memo gives:
 
-- one of three answers: the claim holds, it does not hold, or public records cannot settle it;
+- one of three answers: the data shows what the claim says, it shows something else, or public records cannot settle it;
 - the recount, with its range and the source of each number;
 - the test behind each explanation, and which ones remain;
 - if the answer is unsettled, the record that would settle it.
