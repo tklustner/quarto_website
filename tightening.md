@@ -10,9 +10,9 @@ Internal doc, not a site page (excluded in `_quarto.yml`). Open gaps only; a clo
 
 ## If picking next
 
-Written 2026-12-30, after the Cases reel. After a change to About, Cases or Data Visualizations, run `globe_steps.mjs` (command in its header); look at the pictures in one view with `tile.py`; ship with `ship_site.py` (both in `claude_skills/tools/`).
+Written 2026-12-30, after the older figures. A chart of an older paper is drawn with `archived_projects/site_figure.py` (scripts backed up in `proposal_forge/archive/site_figures/`). After a change to About, Cases or Data Visualizations, run `globe_steps.mjs` (command in its header); look at the pictures in one view with `tile.py`; ship with `ship_site.py` (both in `claude_skills/tools/`).
 
-1. The yes-or-no item: [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
+1. The yes-or-no items: [site-figures-short](tightening.md#site-figures-short) (Honduras Figure 1 first) and [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
 2. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
 
 ## Open
@@ -39,7 +39,7 @@ The tin, Cameroon, SAR footprint, Honduras (Figures 2 and 4), Afghanistan (Figur
 - **Radar image grids:** the font is Gill Sans, set in `composite.py`. `build_fig_b.py` and `build_fig_overview.py` need Earth Engine: state the image count first. The Alsen berm composite is also 1524 px wide, under the 1800 px minimum, so the Data Visualizations page does not show it.
 - **Rocky-footprint charts:** some shades are near house values but not equal, and the cell-size chart uses gold. The Myanmar "Dump" color is gold too.
 - **Cameroon orientation map:** made in QGIS, in the old font. Its N10 is gold; the charts draw the N10 in light red.
-- **Seven older figures with no build script** (searched 2026-12-30). Event data: Mexico in `archived_projects/mich_guer/data`, North Shan in `script_builder/data/n_shan_conflict_2018_25.xlsx`. Recommendation:
+- **Seven older figures not redrawn** (searched 2026-12-30). Event data: Mexico in `archived_projects/mich_guer/data`, North Shan in `script_builder/data/n_shan_conflict_2018_25.xlsx`. Recommendation:
   - Rebuild four maps: Honduras Figure 1 (QGIS project and layers in `archived_projects/hond_palm_oil/data`), Mexico Figure 1 (roads and avocado data to download), North Shan Figure 1 (opium zones not found), and North Shan Figure 2 (animation).
   - Leave three: Afghanistan Figure 2 (UNODC's own map), and North Shan Figures 6 and 7 (imagery and poppy classes not found).
 
