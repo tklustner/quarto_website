@@ -1,0 +1,86 @@
+# The main numbers of each paper, tied to the data they come from. check_numbers.py recounts them before every render
+# and stops when the page prints something else (owner, 2026-12-30). Five for every paper dated after 2026-12-30: the
+# ones a reader would repeat. When it stops, find out which side is wrong; do not edit an entry to match the page.
+#
+# page       the source file of the page
+# text       words from the page, with {} where the number goes ({:,.0f} 7,408 | {:.0f} 90 | {:.2f} 1.28); they must
+#            stand in the page once, so take enough words
+# file       a CSV, from this folder. The data itself, or a result file that a tested script writes
+# where      the rows: column = value
+# column     the column with the number
+# stat       count, sum, mean, min, or max, when several rows match
+# fall_from  other rows: the number is then the percent fall from them to `where`
+
+[[number]]
+page = "papers/afg.md"
+text = "in 2022 to {:,.0f} ha by 2025"
+file = "../archived_projects/afg_opium_ban/data/raw/cultivation_manual.csv"
+where = { province = "Helmand", harvest_year = 2025 }
+column = "cultivation_ha"
+
+[[number]]
+page = "papers/afg.md"
+text = "cultivation falls by {:.0f}% with two recorded events"
+file = "../archived_projects/afg_opium_ban/data/raw/cultivation_manual.csv"
+where = { province = "Helmand", harvest_year = 2025 }
+fall_from = { province = "Helmand", harvest_year = 2022 }
+column = "cultivation_ha"
+
+[[number]]
+page = "papers/afg.md"
+text = "then returned to {:,.0f} ha in 2024"
+file = "../archived_projects/afg_opium_ban/data/raw/cultivation_manual.csv"
+where = { province = "Badakhshan", harvest_year = 2024 }
+column = "cultivation_ha"
+
+[[number]]
+page = "papers/afg.md"
+text = "Its pre-ban range is {:,.0f}–8,310 ha"
+file = "../archived_projects/afg_opium_ban/data/raw/cultivation_preban.csv"
+where = { province = "Badakhshan" }
+column = "cultivation_ha"
+stat = "min"
+
+[[number]]
+page = "papers/afg.md"
+text = "than random placement predicts (R = {:.2f})"
+file = "../archived_projects/afg_opium_ban/afg_calibration/badakhshan_enforcement_spatial.csv"
+where = { province = "Badakhshan" }
+column = "clark_evans_r"
+
+[[number]]
+page = "papers/punjab_haryana_state_line/punjab_haryana_state_line.md"
+text = "From 2021 to 2026, Punjab's official fire count falls {:.0f}%"
+file = "../proposal_forge/briefs/punjab_haryana_cases.csv"
+where = { season = "paddy", state = "Punjab", year = 2026 }
+fall_from = { season = "paddy", state = "Punjab", year = 2021 }
+column = "fires"
+
+[[number]]
+page = "papers/punjab_haryana_state_line/punjab_haryana_state_line.md"
+text = "falls even further than Punjab's: {:.0f}%"
+file = "../proposal_forge/briefs/punjab_haryana_cases.csv"
+where = { season = "paddy", state = "Haryana", year = 2026 }
+fall_from = { season = "paddy", state = "Haryana", year = 2021 }
+column = "fires"
+
+[[number]]
+page = "papers/punjab_haryana_state_line/punjab_haryana_state_line.md"
+text = "within 3 km on the same day. In 2026, {:.0f}% do"
+file = "../proposal_forge/briefs/punjab_paper/results.csv"
+where = { section = "match", key = "Punjab 2026" }
+column = "value"
+
+[[number]]
+page = "papers/punjab_haryana_state_line/punjab_haryana_state_line.md"
+text = "the late share goes from {:.0f}% to 98%"
+file = "../proposal_forge/briefs/punjab_paper/results.csv"
+where = { section = "autumn", key = "Punjab 2021" }
+column = "value"
+
+[[number]]
+page = "papers/punjab_haryana_state_line/punjab_haryana_state_line.md"
+text = "from 16:00 on in Punjab in 2021, and {:,.0f} in 2026"
+file = "../proposal_forge/briefs/punjab_paper/results.csv"
+where = { section = "large", key = "Punjab 2026, from 16:00" }
+column = "value"

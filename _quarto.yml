@@ -10,6 +10,8 @@ project:
     - build_services.py
     # Stops the render when a list or figure entry breaks the layout rules.
     - check_layout.py
+    # Recounts each paper's main numbers from its data (numbers.toml), and stops the render on a mismatch.
+    - check_numbers.py
   post-render:
     # Gives the stylesheet and the globe scripts a new address when they change, so no browser keeps an old copy.
     - stamp_assets.py
