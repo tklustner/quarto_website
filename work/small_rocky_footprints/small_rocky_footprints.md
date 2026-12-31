@@ -101,6 +101,8 @@ For a 1.7 dB fall detected half the time, a building 10 dB brighter than its sur
 
 This study does not find one decibel value that holds for every building. Instead, whether a loss is detected depends on the pixel's noise and on how much brighter the building is than its surroundings. If the ground left after a loss matches the surroundings, the loss is detected half the time only where the building's contrast with them is at least its pixel's limit (@fig-loss). This rule can be tested on labeled damage maps because neither the contrast nor the limit needs a damage label. Missed detections should concentrate where contrast is under the limit.
 
+[Our earlier test](/work/sar_blindness/sar_blindness.html) averages seven sites over 150 m circles, where the limit is footprint size. At one pixel, it is contrast against noise.
+
 ## 'No change detected'
 
 Requiring two tracks to agree misses most changes that appear on only one. With 2 dB injected into one track, the stronger track detects it 49% of the time; this rate is 15% when requiring detection on both tracks, with the same rate of false alarms. Averaging the two tracks detects the 2 dB injection 38% of the time. When both tracks carry the 2 dB change, all three ways of combining the tracks detect it on 72–83% of dates. The average is highest. Taking the stronger track is a form of Ballinger's rule ([Appendix A5](#a5)).[@ballinger2024]
