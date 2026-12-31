@@ -18,7 +18,7 @@ Less than two years[@unnews2023opium] after the February 2021 coup, Myanmar surp
 A spatial-temporal analysis of conflict, opium production areas, and road networks reveals three key trends:
 
 1. **Since 2021, violence has shifted away from opium-producing areas:** The proportion of conflict events occurring within 5 km of the China-Myanmar border rose from 4.8% pre-coup to 22.1% post-coup – a nearly fourfold increase. Over the same period, conflict events occurring near opium-growing areas declined by approximately 19%, underscoring the growing strategic importance of cross-border supply routes and contested customs points over remote production zones.
-2. **Post-2022, conflict events became nearly four times as lethal:** This development coincides with EAOs’ increasing[@orf2024drone] use of drones, IEDs, and heavy weaponry, alongside the Tatmadaw’s escalating[@unnews2023scorched] reliance on indiscriminate shelling and airstrikes as opposition offensives eroded its battlefield position.
+2. **Since 2022, conflict events have been 2.5 times as lethal as in 2018–2021:** This development coincides with EAOs’ increasing[@orf2024drone] use of drones, IEDs, and heavy weaponry, alongside the Tatmadaw’s escalating[@unnews2023scorched] reliance on indiscriminate shelling and airstrikes as opposition offensives eroded its battlefield position.
 3. **Transit corridors to the Chinese border, particularly NR3 northbound, attract sustained fighting:** Although the share of violence along NR3 fell slightly from 43.9% to 37.4%, fighting has become more spatially dispersed, reflecting a broader strategy by opposition forces to stretch military resources and contest control across multiple fronts.
 
 The findings reveal that while opium production remains a major feature of in North Shan, its relationship to violence is evolving. Armed groups increasingly prioritize strategic infrastructure over remote cultivation zones, and opium production itself appears vulnerable to disruption where alternative livelihoods and governance structures are introduced. However, without systemic changes to address rural economic precarity, narcotics economies are likely to persist, sustaining instability even as control over territory shifts.
@@ -49,25 +49,25 @@ The roughly 19% decrease in cultivation zone-adjacent conflict (from 35.4% in 20
 
 In this context, the October 2023 launch of Operation 1027 by the Three Brotherhood Alliance – comprising the Arakan Army (AA), Ta’ang National Liberation Army (TNLA), and Myanmar National Democratic Alliance Army (MNDAA)– reshaped the military landscape in North Shan.[@iiss2023op1027] Backed[@rfa2024nug] by the National Unity Government (NUG) and adopting increasingly sophisticated tactics, the offensive expanded anti-coup resistance while intensifying its overall lethality. As of early 2025, the Alliance controls more than 40[@moesettnyeinchan2025mapping] towns across northern Myanmar. Figure 3 captures the scale of Operation 1027 in the sharp spike in conflict events and fatalities at the end of 2023, with monthly death rates nearly quadrupling compared to previous highs during its initial months.
 
-*Figure 3: Conflict Events & Fatalities in North Shan State (2018-2025)*
+*Figure 3*
 
-![](/charts/assets/nshan_conflict_trends_2018-2025.png)
+![](/charts/assets/nshan_conflict_trends_2018-2025.png){fig-alt="Line chart of conflict events and deaths a month in North Shan State, January 2018 to March 2025. Events rise to about 200 a month after the coup of 1 February 2021. Events peak at 487 in November 2023, after Operation 1027 began on 27 October 2023, and deaths peak at 461 in July 2024."}
 
-While Figure 3 shows conflict events spiked following the 2021 coup, Figure 4 indicates violence in North Shan became consistently lethal only beginning in 2023. Fatalities per event nearly doubled between 2021 and 2022, reaching nearly one fatality per event through 2024– a striking escalation from the pre-2022 baseline of 43%. Operation 1027, reflected in the sharp spike in conflict incidents at the end of 2024, marked a turning point: EAOs adopted advanced battlefield tactics, including drone strikes[@aljazeera2023assaults] and coordinated offensives, overwhelming many Tatmadaw positions.
+While Figure 3 shows conflict events spiked following the 2021 coup, Figure 4 indicates violence in North Shan became consistently lethal only beginning in 2022. Fatalities per event more than doubled between 2021 and 2022, reaching nearly one fatality per event through 2024– a striking escalation from the pre-2022 baseline of 0.39. Operation 1027, reflected in the sharp spike in conflict incidents at the end of 2023, marked a turning point: EAOs adopted advanced battlefield tactics, including drone strikes[@aljazeera2023assaults] and coordinated offensives, overwhelming many Tatmadaw positions.
 
 In response, the Tatmadaw resorted[@acled2024myanmar] to indiscriminate airstrikes, artillery shelling, and scorched-earth tactics, dramatically escalating civilian casualties without successfully reversing EAO territorial gains. Together, Figures 3 and 4 underscore this spiraling lethality, highlighting the growing destructiveness of the conflict and the increasing urgency of a negotiated ceasefire to halt the rising death toll.
 
-*Figure 4: Shifts in Conflict Tactics and Lethality in North Shan State (2018–2025)*
+*Figure 4*
 
-![](/charts/assets/nshan_conflict_tactics.png)
+![](/charts/assets/nshan_conflict_tactics.png){fig-alt="Three stacked charts by year, 2018 to March 2025, for ordnance and small arms in North Shan: events, deaths, and deaths per event. Ordnance events rise from 114 in 2022 to 500 in 2023 and 562 in 2024. Deaths per event, over all events, rise from 0.39 in 2021 to 0.95 in 2022, 1.02 in 2023, and 0.99 in 2024."}
 
 Event analysis disaggregated by actor (Figure 5) suggests that the Tatmadaw’s increasing reliance on ordnance attacks is the primary driver of this lethality surge. Since 2022, fatalities per military ordnance event have risen more than tenfold, crossing the threshold of one death per attack. In contrast, opposition forces’ ordnance lethality has declined slightly over the same period, even amid their expanded 2024 offensives – a divergence that underscores the Tatmadaw’s escalating disregard for civilian life.
 
 These developments have devastated civilian communities. As Operation 1027 forced the military onto the defensive, regime soldiers – many unpaid and collapsing in morale – have lashed out[@reliefweb2024drone] with violence. Following the March 2025 7.7-magnitude earthquake that shattered much of the military’s heartland, the Tatmadaw shredded its own three-week humanitarian ceasefire, carrying out at least 61[@stratnews2025ceasefire] bombing attacks on civilians. Some assaults reportedly used adapted “near-silent”[@unnews2025quake] paragliders to strike villages under cover of darkness, further demonstrating the military’s overt reliance on terror tactics against an already battered population.
 
-*Figure 5: Ordnance Attack Share and Fatalities by Actor, North Shan State (2022–2025)*
+*Figure 5*
 
-![](/charts/assets/nshan_ordnance_dyad_stackedBar.png)
+![](/charts/assets/nshan_ordnance_dyad_stackedBar.png){fig-alt="Two bar charts by year, 2022 to March 2025: ordnance attacks and deaths per attack, for the military and for opposition and unidentified groups in North Shan. Military attacks rise from 38 in 2022 to 456 in 2024, and deaths per military attack from 0.11 to 1.07 in 2025. For the other groups, deaths per attack are 0.79 in 2022 and 0.72 in 2025."}
 
 **V. Opium Production and Conflict in North Shan State: Dynamics and Responses**
 
