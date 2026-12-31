@@ -10,10 +10,10 @@ Internal doc, not a site page (excluded in `_quarto.yml`). Open gaps only; a clo
 
 ## If picking next
 
-Written 2026-12-30, after the older figures. A chart of an older paper is drawn with `archived_projects/site_figure.py` (scripts backed up in `proposal_forge/archive/site_figures/`). After a change to About, Cases or Data Visualizations, run `globe_steps.mjs` (command in its header); look at the pictures in one view with `tile.py`; ship with `ship_site.py` (both in `claude_skills/tools/`).
+Written 2026-12-31, after the Honduras source check. A chart of an older paper is drawn with `archived_projects/site_figure.py` (scripts backed up in `proposal_forge/archive/site_figures/`). After a change to About, Cases or Data Visualizations, run `globe_steps.mjs` (command in its header); look at the pictures in one view with `tile.py`; ship with `ship_site.py` (both in `claude_skills/tools/`).
 
 1. The yes-or-no items: [site-figures-short](tightening.md#site-figures-short) (Honduras Figure 1 first) and [paper-dates-june-2025](tightening.md#paper-dates-june-2025).
-2. Corrections to the published papers are cards on the [papers board](../proposal_forge/briefs/papers_board.toml): d1 (the same question as [camcar-road-input](tightening.md#camcar-road-input)), then s4 (Alsen's row) and s3 (Man Maw).
+2. Corrections to the published papers are cards on the [papers board](../proposal_forge/briefs/papers_board.toml): d1 (the same question as [camcar-road-input](tightening.md#camcar-road-input)), d4 (one more Honduras sentence, 5 min), then s4 (Alsen's row) and s3 (Man Maw).
 3. [legacy-alt-text](tightening.md#legacy-alt-text): draft alt text for the older figures, approved in one table.
 
 ## Open

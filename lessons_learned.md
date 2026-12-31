@@ -35,6 +35,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 - 2026-12-30 (About, Cases reel). Rerun a failed test on the version that worked. The long account: lesson 38. [look: Red alarm]
 - 2026-12-30 (older figures). To check an old claim, redraw its chart. The long account: lesson 39. [look: Faded chart]
 - 2026-12-30 (papers macro read). Before you trust a best match, shuffle the data. The long account: lesson 40. [compare: Lucky match]
+- 2026-12-31 (Honduras source check). When two facts share a name, check the join. The long account: lesson 33. [conclude: Shared name]
 
 ## A. House conventions
 
@@ -140,7 +141,7 @@ One sentence per session, synthesized at "close out" (root `CLAUDE.md`, step 8).
 
 32. **A page and its stylesheet are cached apart, so a visitor can hold an old one of the first and a new one of the second.** On 2026-12-30 the owner saw a button with no outline while the live files were right. The likely cause (not confirmed in the owner's browser): the new stylesheet used a color that only the new page's theme file defined. Give such a value a fallback (`var(--tk-button, currentColor)`), and check a style change in a clean browser before you call it a cache problem. GitHub Pages keeps files for 10 minutes.
 
-33. **A citation shows where to look, not that the claim is there.** On 2026-12-30 the passages checked in the Honduras paper held 10 errors, one of them a clause that its cited article does not contain. Open each cited page and find the sentence before publication. The long account is in `proposal_forge/lessons_learned.md`, 2026-12-30.
+33. **A citation shows where to look, not that the claim is there.** On 2026-12-30 the passages checked in the Honduras paper held 10 errors, one of them a clause that its cited article does not contain. Open each cited page and find the sentence before publication. The long account is in `proposal_forge/lessons_learned.md`, 2026-12-30. The full check of 2026-12-30 and 12-31 found two kinds of slip that a cited page does not show by itself. One is a join: the sources tied each of two armed groups to the same company, and the paper wrote that one group came from the other. The other is the counter: an outside monitor counted the evictions, and the paper called the count the state's own record. For each such sentence, find the source that states the link itself, and name who counted. If no source states the link, write it as a suggestion. This stops holding for a join that the paper tests with its own data: there the test carries it.
 
 34. **Color goes to what the chart does not already name.** On 2026-12-30 one palette rule (a red per place) was carried to all four Cameroon charts. In the trend reversals chart each panel title already names the place, so the reds repeated it, and forest loss and rain looked the same; the owner asked for a color per metric. For each chart, list what the panels, rows and labels name, then give color to the comparison the title makes. This stops holding when a reader must follow one thing across charts that sit side by side: there, keep one color for it.
 
